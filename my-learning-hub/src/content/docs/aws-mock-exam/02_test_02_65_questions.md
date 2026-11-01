@@ -133,11 +133,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Amazon S3</div>
-  <div class="exam-option-item">**B)** Amazon CloudFront</div>
-  <div class="exam-option-item">**C)** AWS Global Accelerator</div>
-  <div class="exam-option-item">**D)** Amazon API Gateway</div>
-  <div class="exam-option-item">**E)** AWS Direct Connect</div>
+  <div class="exam-option-item">A) Amazon S3</div>
+  <div class="exam-option-item">B) Amazon CloudFront</div>
+  <div class="exam-option-item">C) AWS Global Accelerator</div>
+  <div class="exam-option-item">D) Amazon API Gateway</div>
+  <div class="exam-option-item">E) AWS Direct Connect</div>
 </div>
 
 <details class="exam-answer-details">
@@ -192,10 +192,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** AWS Security Token Service (AWS STS)</div>
-  <div class="exam-option-item">**B)** Amazon Cognito Identity Pools</div>
-  <div class="exam-option-item">**C)** AWS Key Management Service (AWS KMS)</div>
-  <div class="exam-option-item">**D)** IAM User Access Keys with an inline permission boundary</div>
+  <div class="exam-option-item">A) AWS Security Token Service (AWS STS)</div>
+  <div class="exam-option-item">B) Amazon Cognito Identity Pools</div>
+  <div class="exam-option-item">C) AWS Key Management Service (AWS KMS)</div>
+  <div class="exam-option-item">D) IAM User Access Keys with an inline permission boundary</div>
 </div>
 
 <details class="exam-answer-details">
@@ -249,10 +249,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Host the website on Amazon S3 with static website hosting enabled, and configure an Amazon CloudFront distribution to cache and serve the content globally</div>
-  <div class="exam-option-item">**B)** Deploy the website on an Auto Scaling group of Amazon EC2 instances behind an Application Load Balancer</div>
-  <div class="exam-option-item">**C)** Store the HTML, CSS, and JS files in Amazon EFS, and mount the filesystem to an Amazon ECS cluster running AWS Fargate tasks</div>
-  <div class="exam-option-item">**D)** Host the website on an Amazon S3 bucket and use AWS Global Accelerator to route web traffic directly to the bucket</div>
+  <div class="exam-option-item">A) Host the website on Amazon S3 with static website hosting enabled, and configure an Amazon CloudFront distribution to cache and serve the content globally</div>
+  <div class="exam-option-item">B) Deploy the website on an Auto Scaling group of Amazon EC2 instances behind an Application Load Balancer</div>
+  <div class="exam-option-item">C) Store the HTML, CSS, and JS files in Amazon EFS, and mount the filesystem to an Amazon ECS cluster running AWS Fargate tasks</div>
+  <div class="exam-option-item">D) Host the website on an Amazon S3 bucket and use AWS Global Accelerator to route web traffic directly to the bucket</div>
 </div>
 
 <details class="exam-answer-details">
@@ -306,10 +306,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Amazon DynamoDB with provisioned capacity mode</div>
-  <div class="exam-option-item">**B)** Amazon Aurora Serverless v2</div>
-  <div class="exam-option-item">**C)** Amazon DocumentDB (with MongoDB compatibility)</div>
-  <div class="exam-option-item">**D)** Amazon RDS for PostgreSQL</div>
+  <div class="exam-option-item">A) Amazon DynamoDB with provisioned capacity mode</div>
+  <div class="exam-option-item">B) Amazon Aurora Serverless v2</div>
+  <div class="exam-option-item">C) Amazon DocumentDB (with MongoDB compatibility)</div>
+  <div class="exam-option-item">D) Amazon RDS for PostgreSQL</div>
 </div>
 
 <details class="exam-answer-details">
@@ -363,10 +363,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Migrate the embedded NoSQL database to an Amazon DynamoDB table</div>
-  <div class="exam-option-item">**B)** Deploy a MongoDB cluster on Amazon EC2 instances across multiple Availability Zones</div>
-  <div class="exam-option-item">**C)** Migrate the database to Amazon Aurora Multi-Master</div>
-  <div class="exam-option-item">**D)** Install Apache Cassandra on an Amazon EMR cluster</div>
+  <div class="exam-option-item">A) Migrate the embedded NoSQL database to an Amazon DynamoDB table</div>
+  <div class="exam-option-item">B) Deploy a MongoDB cluster on Amazon EC2 instances across multiple Availability Zones</div>
+  <div class="exam-option-item">C) Migrate the database to Amazon Aurora Multi-Master</div>
+  <div class="exam-option-item">D) Install Apache Cassandra on an Amazon EMR cluster</div>
 </div>
 
 <details class="exam-answer-details">
@@ -420,11 +420,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Establish a second AWS Direct Connect connection from a different Direct Connect location</div>
-  <div class="exam-option-item">**B)** Set up an AWS Site-to-Site VPN over the internet to VPC-1 as a backup connection</div>
-  <div class="exam-option-item">**C)** Add a second peering connection between VPC-1 and VPC-2</div>
-  <div class="exam-option-item">**D)** Configure AWS Transit Gateway and delete the Direct Connect connection</div>
-  <div class="exam-option-item">**E)** Create an internet gateway in VPC-1 and configure NAT gateways in VPC-2</div>
+  <div class="exam-option-item">A) Establish a second AWS Direct Connect connection from a different Direct Connect location</div>
+  <div class="exam-option-item">B) Set up an AWS Site-to-Site VPN over the internet to VPC-1 as a backup connection</div>
+  <div class="exam-option-item">C) Add a second peering connection between VPC-1 and VPC-2</div>
+  <div class="exam-option-item">D) Configure AWS Transit Gateway and delete the Direct Connect connection</div>
+  <div class="exam-option-item">E) Create an internet gateway in VPC-1 and configure NAT gateways in VPC-2</div>
 </div>
 
 <details class="exam-answer-details">
@@ -481,10 +481,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Use Amazon Rekognition to detect inappropriate content, and configure an Interface VPC Endpoint (AWS PrivateLink) for Amazon Rekognition</div>
-  <div class="exam-option-item">**B)** Build a custom convolutional neural network (CNN) model using Amazon SageMaker and deploy it on an EC2 instance inside the private subnet</div>
-  <div class="exam-option-item">**C)** Use Amazon Comprehend with a Gateway VPC Endpoint to analyze image metadata</div>
-  <div class="exam-option-item">**D)** Create an AWS Lambda function that downloads the images from S3 and calls an external open-source image moderation API over a NAT Gateway</div>
+  <div class="exam-option-item">A) Use Amazon Rekognition to detect inappropriate content, and configure an Interface VPC Endpoint (AWS PrivateLink) for Amazon Rekognition</div>
+  <div class="exam-option-item">B) Build a custom convolutional neural network (CNN) model using Amazon SageMaker and deploy it on an EC2 instance inside the private subnet</div>
+  <div class="exam-option-item">C) Use Amazon Comprehend with a Gateway VPC Endpoint to analyze image metadata</div>
+  <div class="exam-option-item">D) Create an AWS Lambda function that downloads the images from S3 and calls an external open-source image moderation API over a NAT Gateway</div>
 </div>
 
 <details class="exam-answer-details">
@@ -539,10 +539,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Store the credentials in AWS Secrets Manager and configure automatic secret rotation using an AWS Lambda function</div>
-  <div class="exam-option-item">**B)** Store the credentials in AWS Systems Manager Parameter Store as standard parameters and set up a cron job on an EC2 instance to rotate them</div>
-  <div class="exam-option-item">**C)** Encrypt the credentials with AWS KMS and store them directly inside the container environment variables in the ECS task definition</div>
-  <div class="exam-option-item">**D)** Store credentials in an Amazon S3 bucket with default encryption and use an S3 Event Notification to trigger rotation</div>
+  <div class="exam-option-item">A) Store the credentials in AWS Secrets Manager and configure automatic secret rotation using an AWS Lambda function</div>
+  <div class="exam-option-item">B) Store the credentials in AWS Systems Manager Parameter Store as standard parameters and set up a cron job on an EC2 instance to rotate them</div>
+  <div class="exam-option-item">C) Encrypt the credentials with AWS KMS and store them directly inside the container environment variables in the ECS task definition</div>
+  <div class="exam-option-item">D) Store credentials in an Amazon S3 bucket with default encryption and use an S3 Event Notification to trigger rotation</div>
 </div>
 
 <details class="exam-answer-details">
@@ -596,10 +596,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Use AWS Database Migration Service (AWS DMS) to perform a full load plus ongoing change data capture (CDC) into the Amazon S3 target</div>
-  <div class="exam-option-item">**B)** Write a custom Python script using mysqldump to export CSV files to S3, scheduled with cron</div>
-  <div class="exam-option-item">**C)** Use AWS Glue Elastic Views to mirror the MySQL tables to Amazon S3</div>
-  <div class="exam-option-item">**D)** Configure Amazon Kinesis Data Firehose to connect directly to MySQL binary logs and deliver to S3</div>
+  <div class="exam-option-item">A) Use AWS Database Migration Service (AWS DMS) to perform a full load plus ongoing change data capture (CDC) into the Amazon S3 target</div>
+  <div class="exam-option-item">B) Write a custom Python script using mysqldump to export CSV files to S3, scheduled with cron</div>
+  <div class="exam-option-item">C) Use AWS Glue Elastic Views to mirror the MySQL tables to Amazon S3</div>
+  <div class="exam-option-item">D) Configure Amazon Kinesis Data Firehose to connect directly to MySQL binary logs and deliver to S3</div>
 </div>
 
 <details class="exam-answer-details">
@@ -653,11 +653,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Amazon CloudWatch</div>
-  <div class="exam-option-item">**B)** Amazon Simple Notification Service (Amazon SNS)</div>
-  <div class="exam-option-item">**C)** Amazon Simple Queue Service (Amazon SQS)</div>
-  <div class="exam-option-item">**D)** AWS CloudTrail</div>
-  <div class="exam-option-item">**E)** Amazon Simple Email Service (Amazon SES)</div>
+  <div class="exam-option-item">A) Amazon CloudWatch</div>
+  <div class="exam-option-item">B) Amazon Simple Notification Service (Amazon SNS)</div>
+  <div class="exam-option-item">C) Amazon Simple Queue Service (Amazon SQS)</div>
+  <div class="exam-option-item">D) AWS CloudTrail</div>
+  <div class="exam-option-item">E) Amazon Simple Email Service (Amazon SES)</div>
 </div>
 
 <details class="exam-answer-details">
@@ -714,10 +714,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Create a Gateway VPC Endpoint for Amazon DynamoDB in the VPC, and use AWS Backup to schedule automated cross-account backups</div>
-  <div class="exam-option-item">**B)** Configure an Internet Gateway with a NAT Gateway and set up a Lambda function to export DynamoDB tables to S3 in another account</div>
-  <div class="exam-option-item">**C)** Set up a VPC Peering connection to DynamoDB and use DynamoDB on-demand backup with manual cross-account copy</div>
-  <div class="exam-option-item">**D)** Deploy an Interface VPC Endpoint for DAX and write a custom script running in an EC2 instance to backup DAX clusters</div>
+  <div class="exam-option-item">A) Create a Gateway VPC Endpoint for Amazon DynamoDB in the VPC, and use AWS Backup to schedule automated cross-account backups</div>
+  <div class="exam-option-item">B) Configure an Internet Gateway with a NAT Gateway and set up a Lambda function to export DynamoDB tables to S3 in another account</div>
+  <div class="exam-option-item">C) Set up a VPC Peering connection to DynamoDB and use DynamoDB on-demand backup with manual cross-account copy</div>
+  <div class="exam-option-item">D) Deploy an Interface VPC Endpoint for DAX and write a custom script running in an EC2 instance to backup DAX clusters</div>
 </div>
 
 <details class="exam-answer-details">
@@ -773,10 +773,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Create an Amazon SQS queue. Assign an IAM Task Role to the first ECS task with permissions to put objects in the S3 input bucket and send messages to SQS. Assign an IAM Task Role to the second ECS task with permissions to receive/delete messages from SQS, get objects from the input bucket, and put objects in the output bucket.</div>
-  <div class="exam-option-item">**B)** Create an Amazon SNS topic. Attach an IAM Execution Role to the ECS container instances granting admin access to S3 and SNS.</div>
-  <div class="exam-option-item">**C)** Create an Amazon MQ broker. Embed AWS credentials inside the Docker container image of both ECS tasks.</div>
-  <div class="exam-option-item">**D)** Create an Amazon Kinesis Data Firehose delivery stream and configure S3 bucket policies to allow public write access.</div>
+  <div class="exam-option-item">A) Create an Amazon SQS queue. Assign an IAM Task Role to the first ECS task with permissions to put objects in the S3 input bucket and send messages to SQS. Assign an IAM Task Role to the second ECS task with permissions to receive/delete messages from SQS, get objects from the input bucket, and put objects in the output bucket.</div>
+  <div class="exam-option-item">B) Create an Amazon SNS topic. Attach an IAM Execution Role to the ECS container instances granting admin access to S3 and SNS.</div>
+  <div class="exam-option-item">C) Create an Amazon MQ broker. Embed AWS credentials inside the Docker container image of both ECS tasks.</div>
+  <div class="exam-option-item">D) Create an Amazon Kinesis Data Firehose delivery stream and configure S3 bucket policies to allow public write access.</div>
 </div>
 
 <details class="exam-answer-details">
@@ -834,10 +834,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Deploy a bastion host in the public subnet with a security group that allows inbound RDP traffic only from the company’s specific public corporate IP CIDR block, and configure private instances' security groups to only allow inbound RDP traffic originating from the bastion host's security group.</div>
-  <div class="exam-option-item">**B)** Deploy the bastion host in a private subnet with an Elastic IP address and open RDP port 3389 to 0.0.0.0/0.</div>
-  <div class="exam-option-item">**C)** Place the bastion host behind an Application Load Balancer in the public subnet with an open listener on port 3389.</div>
-  <div class="exam-option-item">**D)** Attach an Internet Gateway directly to each private instance and configure Windows Firewall rules.</div>
+  <div class="exam-option-item">A) Deploy a bastion host in the public subnet with a security group that allows inbound RDP traffic only from the company’s specific public corporate IP CIDR block, and configure private instances' security groups to only allow inbound RDP traffic originating from the bastion host's security group.</div>
+  <div class="exam-option-item">B) Deploy the bastion host in a private subnet with an Elastic IP address and open RDP port 3389 to 0.0.0.0/0.</div>
+  <div class="exam-option-item">C) Place the bastion host behind an Application Load Balancer in the public subnet with an open listener on port 3389.</div>
+  <div class="exam-option-item">D) Attach an Internet Gateway directly to each private instance and configure Windows Firewall rules.</div>
 </div>
 
 <details class="exam-answer-details">
@@ -893,10 +893,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Deploy an Amazon CloudFront distribution with the Amazon S3 bucket configured as the origin</div>
-  <div class="exam-option-item">**B)** Replicate the S3 bucket to every AWS region using S3 Cross-Region Replication (CRR)</div>
-  <div class="exam-option-item">**C)** Deploy an Amazon EC2 proxy fleet in every AWS region to cache the software updates</div>
-  <div class="exam-option-item">**D)** Set up AWS Direct Connect dedicated lines to all AWS Outposts remote locations</div>
+  <div class="exam-option-item">A) Deploy an Amazon CloudFront distribution with the Amazon S3 bucket configured as the origin</div>
+  <div class="exam-option-item">B) Replicate the S3 bucket to every AWS region using S3 Cross-Region Replication (CRR)</div>
+  <div class="exam-option-item">C) Deploy an Amazon EC2 proxy fleet in every AWS region to cache the software updates</div>
+  <div class="exam-option-item">D) Set up AWS Direct Connect dedicated lines to all AWS Outposts remote locations</div>
 </div>
 
 <details class="exam-answer-details">
@@ -950,10 +950,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Associate a secondary IPv4 CIDR block with the VPC, and create a new subnet using the new CIDR block</div>
-  <div class="exam-option-item">**B)** Modify the existing subnet's CIDR block mask to expand its range</div>
-  <div class="exam-option-item">**C)** Delete the IPv6 CIDR block and reallocate a larger IPv4 block</div>
-  <div class="exam-option-item">**D)** Create an Egress-Only Internet Gateway to expand IPv4 addresses</div>
+  <div class="exam-option-item">A) Associate a secondary IPv4 CIDR block with the VPC, and create a new subnet using the new CIDR block</div>
+  <div class="exam-option-item">B) Modify the existing subnet's CIDR block mask to expand its range</div>
+  <div class="exam-option-item">C) Delete the IPv6 CIDR block and reallocate a larger IPv4 block</div>
+  <div class="exam-option-item">D) Create an Egress-Only Internet Gateway to expand IPv4 addresses</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1007,10 +1007,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Enable Amazon GuardDuty with S3 Protection, and use AWS CloudTrail to log data events</div>
-  <div class="exam-option-item">**B)** Enable AWS Shield Advanced on the S3 bucket</div>
-  <div class="exam-option-item">**C)** Configure Amazon Inspector to scan S3 buckets daily</div>
-  <div class="exam-option-item">**D)** Create an Amazon SNS topic and subscribe S3 lifecycle events to it</div>
+  <div class="exam-option-item">A) Enable Amazon GuardDuty with S3 Protection, and use AWS CloudTrail to log data events</div>
+  <div class="exam-option-item">B) Enable AWS Shield Advanced on the S3 bucket</div>
+  <div class="exam-option-item">C) Configure Amazon Inspector to scan S3 buckets daily</div>
+  <div class="exam-option-item">D) Create an Amazon SNS topic and subscribe S3 lifecycle events to it</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1064,10 +1064,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** `x-amz-server-side-encryption: AES256`</div>
-  <div class="exam-option-item">**B)** `x-amz-server-side-encryption: aws:kms`</div>
-  <div class="exam-option-item">**C)** `x-amz-server-side-encryption-customer-algorithm: AES256`</div>
-  <div class="exam-option-item">**D)** `x-amz-encryption-type: SSE-S3`</div>
+  <div class="exam-option-item">A) `x-amz-server-side-encryption: AES256`</div>
+  <div class="exam-option-item">B) `x-amz-server-side-encryption: aws:kms`</div>
+  <div class="exam-option-item">C) `x-amz-server-side-encryption-customer-algorithm: AES256`</div>
+  <div class="exam-option-item">D) `x-amz-encryption-type: SSE-S3`</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1123,10 +1123,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Replace the Elastic Load Balancer with a Network Load Balancer (NLB) and associate Elastic IP addresses to each public subnet of the NLB</div>
-  <div class="exam-option-item">**B)** Configure an Application Load Balancer (ALB) and assign an Elastic IP address directly to the ALB</div>
-  <div class="exam-option-item">**C)** Deploy an Amazon CloudFront distribution in front of the Application Load Balancer</div>
-  <div class="exam-option-item">**D)** Configure Route 53 with latency-based routing to the EC2 instances</div>
+  <div class="exam-option-item">A) Replace the Elastic Load Balancer with a Network Load Balancer (NLB) and associate Elastic IP addresses to each public subnet of the NLB</div>
+  <div class="exam-option-item">B) Configure an Application Load Balancer (ALB) and assign an Elastic IP address directly to the ALB</div>
+  <div class="exam-option-item">C) Deploy an Amazon CloudFront distribution in front of the Application Load Balancer</div>
+  <div class="exam-option-item">D) Configure Route 53 with latency-based routing to the EC2 instances</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1180,10 +1180,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Order multiple AWS Snowball Edge Storage Optimized devices, copy the data locally, and ship the devices to AWS</div>
-  <div class="exam-option-item">**B)** Use AWS DataSync over the existing 100 Mbps internet connection</div>
-  <div class="exam-option-item">**C)** Set up an AWS Direct Connect 10 Gbps connection to perform the data migration</div>
-  <div class="exam-option-item">**D)** Use Amazon S3 Transfer Acceleration to upload the data over the 100 Mbps connection</div>
+  <div class="exam-option-item">A) Order multiple AWS Snowball Edge Storage Optimized devices, copy the data locally, and ship the devices to AWS</div>
+  <div class="exam-option-item">B) Use AWS DataSync over the existing 100 Mbps internet connection</div>
+  <div class="exam-option-item">C) Set up an AWS Direct Connect 10 Gbps connection to perform the data migration</div>
+  <div class="exam-option-item">D) Use Amazon S3 Transfer Acceleration to upload the data over the 100 Mbps connection</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1237,11 +1237,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** S3 Standard-IA has a retrieval fee per gigabyte of data retrieved</div>
-  <div class="exam-option-item">**B)** S3 Standard-IA has a minimum storage duration charge of 30 days</div>
-  <div class="exam-option-item">**C)** S3 Standard-IA has higher retrieval latency than S3 Standard</div>
-  <div class="exam-option-item">**D)** S3 Standard-IA stores data in only one Availability Zone</div>
-  <div class="exam-option-item">**E)** S3 Standard-IA does not support lifecycle transition to Glacier</div>
+  <div class="exam-option-item">A) S3 Standard-IA has a retrieval fee per gigabyte of data retrieved</div>
+  <div class="exam-option-item">B) S3 Standard-IA has a minimum storage duration charge of 30 days</div>
+  <div class="exam-option-item">C) S3 Standard-IA has higher retrieval latency than S3 Standard</div>
+  <div class="exam-option-item">D) S3 Standard-IA stores data in only one Availability Zone</div>
+  <div class="exam-option-item">E) S3 Standard-IA does not support lifecycle transition to Glacier</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1296,10 +1296,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Create two separate Amazon SQS queues: one for premium users and one for free users. Configure the EC2 instances to poll the premium queue first, and only poll the free queue when the premium queue is empty.</div>
-  <div class="exam-option-item">**B)** Convert the single SQS queue to an SQS FIFO queue with priority message attributes</div>
-  <div class="exam-option-item">**C)** Use a single SQS queue and set a higher Visibility Timeout for premium users' messages</div>
-  <div class="exam-option-item">**D)** Configure Amazon SNS with priority filtering directly to the EC2 instances</div>
+  <div class="exam-option-item">A) Create two separate Amazon SQS queues: one for premium users and one for free users. Configure the EC2 instances to poll the premium queue first, and only poll the free queue when the premium queue is empty.</div>
+  <div class="exam-option-item">B) Convert the single SQS queue to an SQS FIFO queue with priority message attributes</div>
+  <div class="exam-option-item">C) Use a single SQS queue and set a higher Visibility Timeout for premium users' messages</div>
+  <div class="exam-option-item">D) Configure Amazon SNS with priority filtering directly to the EC2 instances</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1356,10 +1356,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Attach an S3 VPC Endpoint Policy to the Gateway Endpoint that specifies the ARNs of only the trusted S3 buckets in the Resource element</div>
-  <div class="exam-option-item">**B)** Configure S3 Bucket Policies on all external untrusted S3 buckets in AWS</div>
-  <div class="exam-option-item">**C)** Configure Network Access Control Lists (NACLs) to block traffic to S3 IP ranges</div>
-  <div class="exam-option-item">**D)** Use AWS IAM permission boundaries on all S3 buckets</div>
+  <div class="exam-option-item">A) Attach an S3 VPC Endpoint Policy to the Gateway Endpoint that specifies the ARNs of only the trusted S3 buckets in the Resource element</div>
+  <div class="exam-option-item">B) Configure S3 Bucket Policies on all external untrusted S3 buckets in AWS</div>
+  <div class="exam-option-item">C) Configure Network Access Control Lists (NACLs) to block traffic to S3 IP ranges</div>
+  <div class="exam-option-item">D) Use AWS IAM permission boundaries on all S3 buckets</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1413,10 +1413,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** AWS Snowball Edge Storage Optimized</div>
-  <div class="exam-option-item">**B)** AWS Direct Connect</div>
-  <div class="exam-option-item">**C)** AWS DataSync over VPN</div>
-  <div class="exam-option-item">**D)** S3 Transfer Acceleration</div>
+  <div class="exam-option-item">A) AWS Snowball Edge Storage Optimized</div>
+  <div class="exam-option-item">B) AWS Direct Connect</div>
+  <div class="exam-option-item">C) AWS DataSync over VPN</div>
+  <div class="exam-option-item">D) S3 Transfer Acceleration</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1470,10 +1470,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Deploy Amazon RDS Proxy between the Lambda function and the RDS MySQL database instance</div>
-  <div class="exam-option-item">**B)** Increase the Amazon RDS instance storage size to add more IOPS</div>
-  <div class="exam-option-item">**C)** Migrate the database to an Amazon DynamoDB table with on-demand capacity</div>
-  <div class="exam-option-item">**D)** Increase the max_connections parameter in the RDS parameter group to 1,000,000</div>
+  <div class="exam-option-item">A) Deploy Amazon RDS Proxy between the Lambda function and the RDS MySQL database instance</div>
+  <div class="exam-option-item">B) Increase the Amazon RDS instance storage size to add more IOPS</div>
+  <div class="exam-option-item">C) Migrate the database to an Amazon DynamoDB table with on-demand capacity</div>
+  <div class="exam-option-item">D) Increase the max_connections parameter in the RDS parameter group to 1,000,000</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1527,10 +1527,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Amazon Route 53 with a Geolocation routing policy</div>
-  <div class="exam-option-item">**B)** Amazon Route 53 with a Geoproximity routing policy</div>
-  <div class="exam-option-item">**C)** AWS Global Accelerator with traffic dials</div>
-  <div class="exam-option-item">**D)** Amazon CloudFront with Lambda@Edge origin selection</div>
+  <div class="exam-option-item">A) Amazon Route 53 with a Geolocation routing policy</div>
+  <div class="exam-option-item">B) Amazon Route 53 with a Geoproximity routing policy</div>
+  <div class="exam-option-item">C) AWS Global Accelerator with traffic dials</div>
+  <div class="exam-option-item">D) Amazon CloudFront with Lambda@Edge origin selection</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1584,10 +1584,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Use Amazon Data Lifecycle Manager (Amazon DLM) to define lifecycle policies that automatically create EBS snapshots based on tags</div>
-  <div class="exam-option-item">**B)** Write a custom Python script using AWS SDK (boto3) and run it via an AWS Lambda function triggered by Amazon EventBridge daily</div>
-  <div class="exam-option-item">**C)** Set up a cron job inside each EC2 instance that runs the `aws ec2 create-snapshot` command</div>
-  <div class="exam-option-item">**D)** Use AWS Systems Manager Maintenance Windows to stop the EC2 instances and copy the EBS volumes to S3</div>
+  <div class="exam-option-item">A) Use Amazon Data Lifecycle Manager (Amazon DLM) to define lifecycle policies that automatically create EBS snapshots based on tags</div>
+  <div class="exam-option-item">B) Write a custom Python script using AWS SDK (boto3) and run it via an AWS Lambda function triggered by Amazon EventBridge daily</div>
+  <div class="exam-option-item">C) Set up a cron job inside each EC2 instance that runs the `aws ec2 create-snapshot` command</div>
+  <div class="exam-option-item">D) Use AWS Systems Manager Maintenance Windows to stop the EC2 instances and copy the EBS volumes to S3</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1641,10 +1641,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Install and configure the unified Amazon CloudWatch Agent on the EC2 instances to collect and publish OS-level swap space metrics to CloudWatch</div>
-  <div class="exam-option-item">**B)** Use standard Amazon CloudWatch EC2 metrics to view swap utilization</div>
-  <div class="exam-option-item">**C)** Enable AWS CloudTrail to monitor OS memory and swap allocation</div>
-  <div class="exam-option-item">**D)** Use Amazon Inspector to assess swap memory performance</div>
+  <div class="exam-option-item">A) Install and configure the unified Amazon CloudWatch Agent on the EC2 instances to collect and publish OS-level swap space metrics to CloudWatch</div>
+  <div class="exam-option-item">B) Use standard Amazon CloudWatch EC2 metrics to view swap utilization</div>
+  <div class="exam-option-item">C) Enable AWS CloudTrail to monitor OS memory and swap allocation</div>
+  <div class="exam-option-item">D) Use Amazon Inspector to assess swap memory performance</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1698,10 +1698,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Geoproximity routing policy</div>
-  <div class="exam-option-item">**B)** Geolocation routing policy</div>
-  <div class="exam-option-item">**C)** Latency routing policy</div>
-  <div class="exam-option-item">**D)** Weighted routing policy</div>
+  <div class="exam-option-item">A) Geoproximity routing policy</div>
+  <div class="exam-option-item">B) Geolocation routing policy</div>
+  <div class="exam-option-item">C) Latency routing policy</div>
+  <div class="exam-option-item">D) Weighted routing policy</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1755,10 +1755,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Create an AWS Glue ETL job to transform the CSV files into Apache Parquet format and schedule it to run daily</div>
-  <div class="exam-option-item">**B)** Launch an Amazon EMR cluster with Apache Spark and write a script to convert the files</div>
-  <div class="exam-option-item">**C)** Deploy an Auto Scaling group of Amazon EC2 instances running custom Python code to convert the files</div>
-  <div class="exam-option-item">**D)** Configure Amazon Athena to convert the files on the fly during each query</div>
+  <div class="exam-option-item">A) Create an AWS Glue ETL job to transform the CSV files into Apache Parquet format and schedule it to run daily</div>
+  <div class="exam-option-item">B) Launch an Amazon EMR cluster with Apache Spark and write a script to convert the files</div>
+  <div class="exam-option-item">C) Deploy an Auto Scaling group of Amazon EC2 instances running custom Python code to convert the files</div>
+  <div class="exam-option-item">D) Configure Amazon Athena to convert the files on the fly during each query</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1812,10 +1812,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Use AWS Control Tower Account Factory to provision new accounts with pre-approved baselines</div>
-  <div class="exam-option-item">**B)** Write custom AWS CloudFormation templates and an AWS Lambda script to create accounts using the AWS Organizations API</div>
-  <div class="exam-option-item">**C)** Manually create each account in AWS Organizations and deploy resources using the AWS CLI</div>
-  <div class="exam-option-item">**D)** Use AWS Systems Manager Automation runbooks to launch EC2 instances in each new account</div>
+  <div class="exam-option-item">A) Use AWS Control Tower Account Factory to provision new accounts with pre-approved baselines</div>
+  <div class="exam-option-item">B) Write custom AWS CloudFormation templates and an AWS Lambda script to create accounts using the AWS Organizations API</div>
+  <div class="exam-option-item">C) Manually create each account in AWS Organizations and deploy resources using the AWS CLI</div>
+  <div class="exam-option-item">D) Use AWS Systems Manager Automation runbooks to launch EC2 instances in each new account</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1869,10 +1869,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Use CloudFront Functions to inspect the user agent `Accept` header, rewrite the request URL to WebP or JPEG, and modify the response headers</div>
-  <div class="exam-option-item">**B)** Set up an Auto Scaling group of EC2 instances behind CloudFront to inspect and rewrite headers</div>
-  <div class="exam-option-item">**C)** Use Amazon API Gateway with custom mapping templates to rewrite the image requests</div>
-  <div class="exam-option-item">**D)** Configure S3 Lifecycle rules to create WebP versions of images on demand</div>
+  <div class="exam-option-item">A) Use CloudFront Functions to inspect the user agent `Accept` header, rewrite the request URL to WebP or JPEG, and modify the response headers</div>
+  <div class="exam-option-item">B) Set up an Auto Scaling group of EC2 instances behind CloudFront to inspect and rewrite headers</div>
+  <div class="exam-option-item">C) Use Amazon API Gateway with custom mapping templates to rewrite the image requests</div>
+  <div class="exam-option-item">D) Configure S3 Lifecycle rules to create WebP versions of images on demand</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1926,11 +1926,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** The S3 bucket name must exactly match the domain name or subdomain configured in Route 53</div>
-  <div class="exam-option-item">**B)** In Route 53, create an Alias record that points to the Amazon S3 website endpoint</div>
-  <div class="exam-option-item">**C)** Enable S3 Transfer Acceleration on the bucket</div>
-  <div class="exam-option-item">**D)** Configure an Interface VPC Endpoint for Amazon S3</div>
-  <div class="exam-option-item">**E)** The S3 bucket must be configured with AWS KMS multi-Region keys</div>
+  <div class="exam-option-item">A) The S3 bucket name must exactly match the domain name or subdomain configured in Route 53</div>
+  <div class="exam-option-item">B) In Route 53, create an Alias record that points to the Amazon S3 website endpoint</div>
+  <div class="exam-option-item">C) Enable S3 Transfer Acceleration on the bucket</div>
+  <div class="exam-option-item">D) Configure an Interface VPC Endpoint for Amazon S3</div>
+  <div class="exam-option-item">E) The S3 bucket must be configured with AWS KMS multi-Region keys</div>
 </div>
 
 <details class="exam-answer-details">
@@ -1986,10 +1986,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** A Customer Gateway (CGW) device with a public, static IP address on-premises</div>
-  <div class="exam-option-item">**B)** A Virtual Private Gateway (VGW) attached to the on-premises router</div>
-  <div class="exam-option-item">**C)** An Internet Gateway configured on the on-premises network</div>
-  <div class="exam-option-item">**D)** An AWS Direct Connect Gateway</div>
+  <div class="exam-option-item">A) A Customer Gateway (CGW) device with a public, static IP address on-premises</div>
+  <div class="exam-option-item">B) A Virtual Private Gateway (VGW) attached to the on-premises router</div>
+  <div class="exam-option-item">C) An Internet Gateway configured on the on-premises network</div>
+  <div class="exam-option-item">D) An AWS Direct Connect Gateway</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2045,10 +2045,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Create a secondary Elastic Network Interface (ENI) with the private IPv4 address, attach it to the primary instance, and reattach it to a standby instance if the primary terminates</div>
-  <div class="exam-option-item">**B)** Configure an Elastic IP address and associate it with the private subnet's route table</div>
-  <div class="exam-option-item">**C)** Set up an Auto Scaling group with a dynamic scaling policy tracking memory</div>
-  <div class="exam-option-item">**D)** Attach an Internet Gateway to the private subnet</div>
+  <div class="exam-option-item">A) Create a secondary Elastic Network Interface (ENI) with the private IPv4 address, attach it to the primary instance, and reattach it to a standby instance if the primary terminates</div>
+  <div class="exam-option-item">B) Configure an Elastic IP address and associate it with the private subnet's route table</div>
+  <div class="exam-option-item">C) Set up an Auto Scaling group with a dynamic scaling policy tracking memory</div>
+  <div class="exam-option-item">D) Attach an Internet Gateway to the private subnet</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2100,11 +2100,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Loss of availability in the primary Availability Zone</div>
-  <div class="exam-option-item">**B)** Storage failure on the primary database instance</div>
-  <div class="exam-option-item">**C)** A read-heavy query load causing high CPU utilization</div>
-  <div class="exam-option-item">**D)** A user-initiated reboot without failover</div>
-  <div class="exam-option-item">**E)** A database table corruption</div>
+  <div class="exam-option-item">A) Loss of availability in the primary Availability Zone</div>
+  <div class="exam-option-item">B) Storage failure on the primary database instance</div>
+  <div class="exam-option-item">C) A read-heavy query load causing high CPU utilization</div>
+  <div class="exam-option-item">D) A user-initiated reboot without failover</div>
+  <div class="exam-option-item">E) A database table corruption</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2163,10 +2163,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** An Application Load Balancer (ALB) configured with HTTP/2 and gRPC protocol support</div>
-  <div class="exam-option-item">**B)** A Network Load Balancer (NLB) with a TCP listener</div>
-  <div class="exam-option-item">**C)** A Classic Load Balancer with SSL termination</div>
-  <div class="exam-option-item">**D)** An AWS Gateway Load Balancer (GWLB)</div>
+  <div class="exam-option-item">A) An Application Load Balancer (ALB) configured with HTTP/2 and gRPC protocol support</div>
+  <div class="exam-option-item">B) A Network Load Balancer (NLB) with a TCP listener</div>
+  <div class="exam-option-item">C) A Classic Load Balancer with SSL termination</div>
+  <div class="exam-option-item">D) An AWS Gateway Load Balancer (GWLB)</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2223,11 +2223,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Traffic throttling and rate limiting using token bucket algorithm to protect backend services</div>
-  <div class="exam-option-item">**B)** Support for API keys and Usage Plans to control access and track client usage</div>
-  <div class="exam-option-item">**C)** Relational database query caching and automatic indexing</div>
-  <div class="exam-option-item">**D)** Sub-millisecond distributed caching across physical storage devices</div>
-  <div class="exam-option-item">**E)** Automatic conversion of static HTML files to mobile application bundles</div>
+  <div class="exam-option-item">A) Traffic throttling and rate limiting using token bucket algorithm to protect backend services</div>
+  <div class="exam-option-item">B) Support for API keys and Usage Plans to control access and track client usage</div>
+  <div class="exam-option-item">C) Relational database query caching and automatic indexing</div>
+  <div class="exam-option-item">D) Sub-millisecond distributed caching across physical storage devices</div>
+  <div class="exam-option-item">E) Automatic conversion of static HTML files to mobile application bundles</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2283,11 +2283,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Set up an Application Load Balancer in front of the web application instances across multiple Availability Zones</div>
-  <div class="exam-option-item">**B)** Create an Auto Scaling group to automatically scale the EC2 instances based on demand</div>
-  <div class="exam-option-item">**C)** Upgrade the existing EC2 instance to the largest instance size available</div>
-  <div class="exam-option-item">**D)** Add a secondary Elastic IP address to the single EC2 instance</div>
-  <div class="exam-option-item">**E)** Place the EC2 instance inside an Amazon SQS queue</div>
+  <div class="exam-option-item">A) Set up an Application Load Balancer in front of the web application instances across multiple Availability Zones</div>
+  <div class="exam-option-item">B) Create an Auto Scaling group to automatically scale the EC2 instances based on demand</div>
+  <div class="exam-option-item">C) Upgrade the existing EC2 instance to the largest instance size available</div>
+  <div class="exam-option-item">D) Add a secondary Elastic IP address to the single EC2 instance</div>
+  <div class="exam-option-item">E) Place the EC2 instance inside an Amazon SQS queue</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2343,10 +2343,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Publish all quote request messages to an Amazon SNS topic, and subscribe each Amazon SQS queue to the SNS topic using Amazon SNS Subscription Filter Policies</div>
-  <div class="exam-option-item">**B)** Create an Amazon Kinesis Data Stream and write custom Lambda functions to filter messages into each SQS queue</div>
-  <div class="exam-option-item">**C)** Publish messages directly to each SQS queue from the web application using separate hardcoded endpoints</div>
-  <div class="exam-option-item">**D)** Use Amazon EventBridge to route messages to SQS with 7-day retention rules</div>
+  <div class="exam-option-item">A) Publish all quote request messages to an Amazon SNS topic, and subscribe each Amazon SQS queue to the SNS topic using Amazon SNS Subscription Filter Policies</div>
+  <div class="exam-option-item">B) Create an Amazon Kinesis Data Stream and write custom Lambda functions to filter messages into each SQS queue</div>
+  <div class="exam-option-item">C) Publish messages directly to each SQS queue from the web application using separate hardcoded endpoints</div>
+  <div class="exam-option-item">D) Use Amazon EventBridge to route messages to SQS with 7-day retention rules</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2400,10 +2400,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Apply user-defined Cost Allocation Tags with the department name to the resources, activate the tags in the Billing and Cost Management console, and generate cost reports using AWS Cost Explorer</div>
-  <div class="exam-option-item">**B)** Use AWS Trusted Advisor to group resources by department</div>
-  <div class="exam-option-item">**C)** Deploy an Amazon QuickSight dashboard connected directly to the CloudWatch metrics of each resource</div>
-  <div class="exam-option-item">**D)** Configure AWS Budgets with an IAM policy denying resource deployment if untagged</div>
+  <div class="exam-option-item">A) Apply user-defined Cost Allocation Tags with the department name to the resources, activate the tags in the Billing and Cost Management console, and generate cost reports using AWS Cost Explorer</div>
+  <div class="exam-option-item">B) Use AWS Trusted Advisor to group resources by department</div>
+  <div class="exam-option-item">C) Deploy an Amazon QuickSight dashboard connected directly to the CloudWatch metrics of each resource</div>
+  <div class="exam-option-item">D) Configure AWS Budgets with an IAM policy denying resource deployment if untagged</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2460,10 +2460,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Enable AWS Config and use AWS managed rules to evaluate S3 bucket configurations and identify publicly accessible buckets</div>
-  <div class="exam-option-item">**B)** Use Amazon Inspector to scan all S3 buckets for open permissions</div>
-  <div class="exam-option-item">**C)** Configure AWS CloudTrail to write events to an Amazon OpenSearch cluster</div>
-  <div class="exam-option-item">**D)** Write a Python script deployed in an AWS Lambda function running every minute to inspect bucket ACLs</div>
+  <div class="exam-option-item">A) Enable AWS Config and use AWS managed rules to evaluate S3 bucket configurations and identify publicly accessible buckets</div>
+  <div class="exam-option-item">B) Use Amazon Inspector to scan all S3 buckets for open permissions</div>
+  <div class="exam-option-item">C) Configure AWS CloudTrail to write events to an Amazon OpenSearch cluster</div>
+  <div class="exam-option-item">D) Write a Python script deployed in an AWS Lambda function running every minute to inspect bucket ACLs</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2517,11 +2517,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Use AWS Organizations to centrally manage and govern all AWS accounts with consolidated billing</div>
-  <div class="exam-option-item">**B)** Use AWS IAM Identity Center (AWS Single Sign-On) integrated with the corporate directory service</div>
-  <div class="exam-option-item">**C)** Create individual IAM users with identical usernames and passwords in each AWS account</div>
-  <div class="exam-option-item">**D)** Deploy an AWS Directory Service Simple AD in every VPC</div>
-  <div class="exam-option-item">**E)** Use Amazon Cognito User Pools for AWS Management Console login</div>
+  <div class="exam-option-item">A) Use AWS Organizations to centrally manage and govern all AWS accounts with consolidated billing</div>
+  <div class="exam-option-item">B) Use AWS IAM Identity Center (AWS Single Sign-On) integrated with the corporate directory service</div>
+  <div class="exam-option-item">C) Create individual IAM users with identical usernames and passwords in each AWS account</div>
+  <div class="exam-option-item">D) Deploy an AWS Directory Service Simple AD in every VPC</div>
+  <div class="exam-option-item">E) Use Amazon Cognito User Pools for AWS Management Console login</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2574,10 +2574,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** The canonical name record (CNAME) for the database endpoint is automatically modified to point to the standby replica, which is promoted to become the new primary</div>
-  <div class="exam-option-item">**B)** The application must be manually reconfigured with the standby instance's IP address</div>
-  <div class="exam-option-item">**C)** RDS will terminate the primary instance and provision a new instance from the latest automated snapshot</div>
-  <div class="exam-option-item">**D)** The Read Replica is automatically converted into an Aurora cluster</div>
+  <div class="exam-option-item">A) The canonical name record (CNAME) for the database endpoint is automatically modified to point to the standby replica, which is promoted to become the new primary</div>
+  <div class="exam-option-item">B) The application must be manually reconfigured with the standby instance's IP address</div>
+  <div class="exam-option-item">C) RDS will terminate the primary instance and provision a new instance from the latest automated snapshot</div>
+  <div class="exam-option-item">D) The Read Replica is automatically converted into an Aurora cluster</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2631,11 +2631,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Security Group rules: Ensure the database security group allows inbound traffic on the database port from the web application's security group, and outbound traffic is allowed from the web application</div>
-  <div class="exam-option-item">**B)** Network Access Control Lists (NACLs): Ensure the NACLs for both subnets allow inbound and outbound traffic between the subnet CIDR blocks</div>
-  <div class="exam-option-item">**C)** Attach an Internet Gateway to the VPC and add routes in both subnet route tables</div>
-  <div class="exam-option-item">**D)** Configure a VPC Peering connection between the two subnets</div>
-  <div class="exam-option-item">**E)** Deploy a NAT Gateway in the database subnet</div>
+  <div class="exam-option-item">A) Security Group rules: Ensure the database security group allows inbound traffic on the database port from the web application's security group, and outbound traffic is allowed from the web application</div>
+  <div class="exam-option-item">B) Network Access Control Lists (NACLs): Ensure the NACLs for both subnets allow inbound and outbound traffic between the subnet CIDR blocks</div>
+  <div class="exam-option-item">C) Attach an Internet Gateway to the VPC and add routes in both subnet route tables</div>
+  <div class="exam-option-item">D) Configure a VPC Peering connection between the two subnets</div>
+  <div class="exam-option-item">E) Deploy a NAT Gateway in the database subnet</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2691,11 +2691,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Enable Server-Side Encryption with AWS KMS keys (SSE-KMS)</div>
-  <div class="exam-option-item">**B)** Use Client-Side Encryption to encrypt data before uploading it to Amazon S3</div>
-  <div class="exam-option-item">**C)** Enable S3 Object Lock in Compliance Mode</div>
-  <div class="exam-option-item">**D)** Configure an S3 Lifecycle rule to transition objects to S3 Glacier</div>
-  <div class="exam-option-item">**E)** Enable Cross-Region Replication (CRR) on the S3 bucket</div>
+  <div class="exam-option-item">A) Enable Server-Side Encryption with AWS KMS keys (SSE-KMS)</div>
+  <div class="exam-option-item">B) Use Client-Side Encryption to encrypt data before uploading it to Amazon S3</div>
+  <div class="exam-option-item">C) Enable S3 Object Lock in Compliance Mode</div>
+  <div class="exam-option-item">D) Configure an S3 Lifecycle rule to transition objects to S3 Glacier</div>
+  <div class="exam-option-item">E) Enable Cross-Region Replication (CRR) on the S3 bucket</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2751,10 +2751,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Deploy AWS Storage Gateway Tape Gateway (VTL) and store the virtual tapes in Amazon S3 Glacier Deep Archive</div>
-  <div class="exam-option-item">**B)** Deploy AWS Storage Gateway Volume Gateway and store snapshots in Amazon S3 Standard</div>
-  <div class="exam-option-item">**C)** Use AWS DataSync to copy files directly to Amazon EFS</div>
-  <div class="exam-option-item">**D)** Ship physical magnetic tapes to AWS using AWS Snowball Edge</div>
+  <div class="exam-option-item">A) Deploy AWS Storage Gateway Tape Gateway (VTL) and store the virtual tapes in Amazon S3 Glacier Deep Archive</div>
+  <div class="exam-option-item">B) Deploy AWS Storage Gateway Volume Gateway and store snapshots in Amazon S3 Standard</div>
+  <div class="exam-option-item">C) Use AWS DataSync to copy files directly to Amazon EFS</div>
+  <div class="exam-option-item">D) Ship physical magnetic tapes to AWS using AWS Snowball Edge</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2808,10 +2808,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Store the reports in Amazon S3 Standard and use Amazon CloudFront to distribute the files globally with low latency</div>
-  <div class="exam-option-item">**B)** Store the reports in an Amazon EFS filesystem and mount it across all regions</div>
-  <div class="exam-option-item">**C)** Store the reports in Amazon EBS Provisioned IOPS volumes and replicate with EBS snapshots</div>
-  <div class="exam-option-item">**D)** Store the reports in Amazon S3 Glacier Flexible Retrieval and use S3 Transfer Acceleration</div>
+  <div class="exam-option-item">A) Store the reports in Amazon S3 Standard and use Amazon CloudFront to distribute the files globally with low latency</div>
+  <div class="exam-option-item">B) Store the reports in an Amazon EFS filesystem and mount it across all regions</div>
+  <div class="exam-option-item">C) Store the reports in Amazon EBS Provisioned IOPS volumes and replicate with EBS snapshots</div>
+  <div class="exam-option-item">D) Store the reports in Amazon S3 Glacier Flexible Retrieval and use S3 Transfer Acceleration</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2865,11 +2865,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Use Amazon Simple Queue Service (Amazon SQS) to decouple application components across AWS and on-premises</div>
-  <div class="exam-option-item">**B)** Use Amazon Simple Notification Service (Amazon SNS) to publish messages that both AWS and on-premises applications can subscribe to</div>
-  <div class="exam-option-item">**C)** Use Amazon DynamoDB Streams directly connected to on-premises file system via NFS</div>
-  <div class="exam-option-item">**D)** Deploy an AWS Storage Gateway File Gateway to act as a message broker</div>
-  <div class="exam-option-item">**E)** Use Amazon VPC Peering between the on-premises network and the VPC</div>
+  <div class="exam-option-item">A) Use Amazon Simple Queue Service (Amazon SQS) to decouple application components across AWS and on-premises</div>
+  <div class="exam-option-item">B) Use Amazon Simple Notification Service (Amazon SNS) to publish messages that both AWS and on-premises applications can subscribe to</div>
+  <div class="exam-option-item">C) Use Amazon DynamoDB Streams directly connected to on-premises file system via NFS</div>
+  <div class="exam-option-item">D) Deploy an AWS Storage Gateway File Gateway to act as a message broker</div>
+  <div class="exam-option-item">E) Use Amazon VPC Peering between the on-premises network and the VPC</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2926,10 +2926,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Configure an Amazon Route 53 Failover Routing Policy with Route 53 Health Checks monitoring the primary environment</div>
-  <div class="exam-option-item">**B)** Set up an Application Load Balancer to balance traffic 50/50 across both regions</div>
-  <div class="exam-option-item">**C)** Use AWS Global Accelerator with endpoint weights set to 0 and 100</div>
-  <div class="exam-option-item">**D)** Configure an Amazon CloudFront distribution with an origin group set to round-robin</div>
+  <div class="exam-option-item">A) Configure an Amazon Route 53 Failover Routing Policy with Route 53 Health Checks monitoring the primary environment</div>
+  <div class="exam-option-item">B) Set up an Application Load Balancer to balance traffic 50/50 across both regions</div>
+  <div class="exam-option-item">C) Use AWS Global Accelerator with endpoint weights set to 0 and 100</div>
+  <div class="exam-option-item">D) Configure an Amazon CloudFront distribution with an origin group set to round-robin</div>
 </div>
 
 <details class="exam-answer-details">
@@ -2983,11 +2983,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** EBS volumes support seamless encryption using AWS KMS keys without any impact on performance, satisfying compliance needs</div>
-  <div class="exam-option-item">**B)** EBS Provisioned IOPS SSD (io2 Block Express) volumes deliver up to 256,000 IOPS and 99.999% durability, and support Elastic Volumes for live modifications without downtime</div>
-  <div class="exam-option-item">**C)** A single EBS volume can be attached concurrently to hundreds of EC2 instances across different AWS regions</div>
-  <div class="exam-option-item">**D)** EBS volumes provide automatic multi-region active-active replication natively</div>
-  <div class="exam-option-item">**E)** EBS volumes can be accessed directly from on-premises servers over NFS</div>
+  <div class="exam-option-item">A) EBS volumes support seamless encryption using AWS KMS keys without any impact on performance, satisfying compliance needs</div>
+  <div class="exam-option-item">B) EBS Provisioned IOPS SSD (io2 Block Express) volumes deliver up to 256,000 IOPS and 99.999% durability, and support Elastic Volumes for live modifications without downtime</div>
+  <div class="exam-option-item">C) A single EBS volume can be attached concurrently to hundreds of EC2 instances across different AWS regions</div>
+  <div class="exam-option-item">D) EBS volumes provide automatic multi-region active-active replication natively</div>
+  <div class="exam-option-item">E) EBS volumes can be accessed directly from on-premises servers over NFS</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3042,11 +3042,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Create an organization in AWS Organizations and invite the existing AWS accounts to join</div>
-  <div class="exam-option-item">**B)** Set up AWS IAM Identity Center (AWS Single Sign-On) and connect it with the existing corporate directory service</div>
-  <div class="exam-option-item">**C)** Deploy an Amazon Cognito User Pool in each AWS account</div>
-  <div class="exam-option-item">**D)** Create cross-account IAM users with long-term access keys in the master account</div>
-  <div class="exam-option-item">**E)** Configure AWS Resource Access Manager (RAM) to share IAM credentials</div>
+  <div class="exam-option-item">A) Create an organization in AWS Organizations and invite the existing AWS accounts to join</div>
+  <div class="exam-option-item">B) Set up AWS IAM Identity Center (AWS Single Sign-On) and connect it with the existing corporate directory service</div>
+  <div class="exam-option-item">C) Deploy an Amazon Cognito User Pool in each AWS account</div>
+  <div class="exam-option-item">D) Create cross-account IAM users with long-term access keys in the master account</div>
+  <div class="exam-option-item">E) Configure AWS Resource Access Manager (RAM) to share IAM credentials</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3101,11 +3101,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** The default cooldown period for a simple scaling policy is 300 seconds</div>
-  <div class="exam-option-item">**B)** The cooldown period ensures that the Auto Scaling group does not launch or terminate additional EC2 instances before the previous scaling activity takes effect and the metrics stabilize</div>
-  <div class="exam-option-item">**C)** The cooldown period applies to Target Tracking scaling policies by default</div>
-  <div class="exam-option-item">**D)** During a cooldown period, Auto Scaling completely ignores all CloudWatch alarms permanently</div>
-  <div class="exam-option-item">**E)** The cooldown period only applies to scale-out activities and never to scale-in activities</div>
+  <div class="exam-option-item">A) The default cooldown period for a simple scaling policy is 300 seconds</div>
+  <div class="exam-option-item">B) The cooldown period ensures that the Auto Scaling group does not launch or terminate additional EC2 instances before the previous scaling activity takes effect and the metrics stabilize</div>
+  <div class="exam-option-item">C) The cooldown period applies to Target Tracking scaling policies by default</div>
+  <div class="exam-option-item">D) During a cooldown period, Auto Scaling completely ignores all CloudWatch alarms permanently</div>
+  <div class="exam-option-item">E) The cooldown period only applies to scale-out activities and never to scale-in activities</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3160,10 +3160,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Subscribe to AWS Shield Advanced and associate it with the Application Load Balancer</div>
-  <div class="exam-option-item">**B)** Rely exclusively on default AWS Shield Standard</div>
-  <div class="exam-option-item">**C)** Deploy an open-source firewall on an EC2 instance in front of the ALB</div>
-  <div class="exam-option-item">**D)** Configure a Network ACL rule blocking all UDP traffic to the instances</div>
+  <div class="exam-option-item">A) Subscribe to AWS Shield Advanced and associate it with the Application Load Balancer</div>
+  <div class="exam-option-item">B) Rely exclusively on default AWS Shield Standard</div>
+  <div class="exam-option-item">C) Deploy an open-source firewall on an EC2 instance in front of the ALB</div>
+  <div class="exam-option-item">D) Configure a Network ACL rule blocking all UDP traffic to the instances</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3220,10 +3220,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Create an IAM role with the necessary permissions and attach it to the EC2 instance via an EC2 Instance Profile</div>
-  <div class="exam-option-item">**B)** Store AWS IAM access keys inside the application configuration file on the EC2 instance</div>
-  <div class="exam-option-item">**C)** Pass the access key ID and secret access key as EC2 user data during launch</div>
-  <div class="exam-option-item">**D)** Create a dedicated IAM user and embed the credentials into an environment variable in the operating system</div>
+  <div class="exam-option-item">A) Create an IAM role with the necessary permissions and attach it to the EC2 instance via an EC2 Instance Profile</div>
+  <div class="exam-option-item">B) Store AWS IAM access keys inside the application configuration file on the EC2 instance</div>
+  <div class="exam-option-item">C) Pass the access key ID and secret access key as EC2 user data during launch</div>
+  <div class="exam-option-item">D) Create a dedicated IAM user and embed the credentials into an environment variable in the operating system</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3277,10 +3277,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Stream the video feeds into Amazon Kinesis Video Streams, use Amazon Rekognition Video to detect faces against a collection of authorized personnel, and trigger an Amazon SNS notification to send SMS alerts</div>
-  <div class="exam-option-item">**B)** Store video recordings directly in Amazon S3 and use Amazon Transcribe to listen for unauthorized intruders</div>
-  <div class="exam-option-item">**C)** Stream video to Amazon Kinesis Data Streams and use Amazon Comprehend to analyze human faces</div>
-  <div class="exam-option-item">**D)** Use Amazon Polly to broadcast voice warnings through the security cameras</div>
+  <div class="exam-option-item">A) Stream the video feeds into Amazon Kinesis Video Streams, use Amazon Rekognition Video to detect faces against a collection of authorized personnel, and trigger an Amazon SNS notification to send SMS alerts</div>
+  <div class="exam-option-item">B) Store video recordings directly in Amazon S3 and use Amazon Transcribe to listen for unauthorized intruders</div>
+  <div class="exam-option-item">C) Stream video to Amazon Kinesis Data Streams and use Amazon Comprehend to analyze human faces</div>
+  <div class="exam-option-item">D) Use Amazon Polly to broadcast voice warnings through the security cameras</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3336,10 +3336,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Deploy AWS WAF on the Application Load Balancer and enable AWS Managed Rules for SQL database inspection and Common Rule Set</div>
-  <div class="exam-option-item">**B)** Enable AWS Shield Standard on the EC2 instances</div>
-  <div class="exam-option-item">**C)** Configure Network ACLs to block port 80 and 443</div>
-  <div class="exam-option-item">**D)** Set up an Amazon GuardDuty detector to terminate instances under attack</div>
+  <div class="exam-option-item">A) Deploy AWS WAF on the Application Load Balancer and enable AWS Managed Rules for SQL database inspection and Common Rule Set</div>
+  <div class="exam-option-item">B) Enable AWS Shield Standard on the EC2 instances</div>
+  <div class="exam-option-item">C) Configure Network ACLs to block port 80 and 443</div>
+  <div class="exam-option-item">D) Set up an Amazon GuardDuty detector to terminate instances under attack</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3393,11 +3393,11 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Assign an IAM Role to the Amazon EC2 instances with least-privilege permissions to access S3 and Redshift</div>
-  <div class="exam-option-item">**B)** Require Multi-Factor Authentication (MFA) and use short-lived credentials for system administrators</div>
-  <div class="exam-option-item">**C)** Generate long-term IAM access keys for the EC2 instances and store them in an S3 bucket</div>
-  <div class="exam-option-item">**D)** Share the AWS root account credentials with the lead system administrator</div>
-  <div class="exam-option-item">**E)** Disable Security Groups on EC2 instances to simplify administrator access</div>
+  <div class="exam-option-item">A) Assign an IAM Role to the Amazon EC2 instances with least-privilege permissions to access S3 and Redshift</div>
+  <div class="exam-option-item">B) Require Multi-Factor Authentication (MFA) and use short-lived credentials for system administrators</div>
+  <div class="exam-option-item">C) Generate long-term IAM access keys for the EC2 instances and store them in an S3 bucket</div>
+  <div class="exam-option-item">D) Share the AWS root account credentials with the lead system administrator</div>
+  <div class="exam-option-item">E) Disable Security Groups on EC2 instances to simplify administrator access</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3452,10 +3452,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Use Amazon EMR with Presto/Spark and integrate a custom decryption provider to query data in Amazon S3</div>
-  <div class="exam-option-item">**B)** Use Amazon Athena directly on the encrypted S3 objects</div>
-  <div class="exam-option-item">**C)** Use Amazon Redshift Spectrum without decrypting the data</div>
-  <div class="exam-option-item">**D)** Use AWS Glue DataBrew to visualize the encrypted raw objects</div>
+  <div class="exam-option-item">A) Use Amazon EMR with Presto/Spark and integrate a custom decryption provider to query data in Amazon S3</div>
+  <div class="exam-option-item">B) Use Amazon Athena directly on the encrypted S3 objects</div>
+  <div class="exam-option-item">C) Use Amazon Redshift Spectrum without decrypting the data</div>
+  <div class="exam-option-item">D) Use AWS Glue DataBrew to visualize the encrypted raw objects</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3507,10 +3507,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Use Amazon Route 53 with a Failover Routing Policy, configure the primary record to point to the dynamic web app's Application Load Balancer with a health check, and configure the secondary record to point to an Amazon S3 bucket hosting a static error/maintenance website</div>
-  <div class="exam-option-item">**B)** Configure Route 53 Weighted routing policy with 100 weight to the ALB and 0 weight to S3</div>
-  <div class="exam-option-item">**C)** Use an Elastic Load Balancer to redirect HTTP 500 errors to an S3 bucket</div>
-  <div class="exam-option-item">**D)** Deploy AWS Global Accelerator with automatic fallback to an on-premises web server</div>
+  <div class="exam-option-item">A) Use Amazon Route 53 with a Failover Routing Policy, configure the primary record to point to the dynamic web app's Application Load Balancer with a health check, and configure the secondary record to point to an Amazon S3 bucket hosting a static error/maintenance website</div>
+  <div class="exam-option-item">B) Configure Route 53 Weighted routing policy with 100 weight to the ALB and 0 weight to S3</div>
+  <div class="exam-option-item">C) Use an Elastic Load Balancer to redirect HTTP 500 errors to an S3 bucket</div>
+  <div class="exam-option-item">D) Deploy AWS Global Accelerator with automatic fallback to an on-premises web server</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3567,10 +3567,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Deploy an AWS Storage Gateway File Gateway on-premises to seamlessly copy historical data to Amazon S3, and use S3 Lifecycle policies to transition the data to Amazon S3 Glacier Deep Archive</div>
-  <div class="exam-option-item">**B)** Use AWS Snowball devices weekly to ship historical records to Amazon S3 Standard</div>
-  <div class="exam-option-item">**C)** Launch an Amazon EC2 instance with attached EBS volumes and use rsync over VPN</div>
-  <div class="exam-option-item">**D)** Configure Amazon FSx for Windows File Server connected to on-premises Active Directory</div>
+  <div class="exam-option-item">A) Deploy an AWS Storage Gateway File Gateway on-premises to seamlessly copy historical data to Amazon S3, and use S3 Lifecycle policies to transition the data to Amazon S3 Glacier Deep Archive</div>
+  <div class="exam-option-item">B) Use AWS Snowball devices weekly to ship historical records to Amazon S3 Standard</div>
+  <div class="exam-option-item">C) Launch an Amazon EC2 instance with attached EBS volumes and use rsync over VPN</div>
+  <div class="exam-option-item">D) Configure Amazon FSx for Windows File Server connected to on-premises Active Directory</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3626,10 +3626,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Migrate the containerized applications to Amazon Elastic Kubernetes Service (Amazon EKS)</div>
-  <div class="exam-option-item">**B)** Migrate the containerized applications to Amazon Elastic Container Service (Amazon ECS)</div>
-  <div class="exam-option-item">**C)** Deploy the containers directly on an Auto Scaling group of Amazon EC2 instances running Docker Swarm</div>
-  <div class="exam-option-item">**D)** Deploy the application using AWS Elastic Beanstalk Multicontainer Docker environment</div>
+  <div class="exam-option-item">A) Migrate the containerized applications to Amazon Elastic Kubernetes Service (Amazon EKS)</div>
+  <div class="exam-option-item">B) Migrate the containerized applications to Amazon Elastic Container Service (Amazon ECS)</div>
+  <div class="exam-option-item">C) Deploy the containers directly on an Auto Scaling group of Amazon EC2 instances running Docker Swarm</div>
+  <div class="exam-option-item">D) Deploy the application using AWS Elastic Beanstalk Multicontainer Docker environment</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3683,10 +3683,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Store the data in Amazon S3 Standard with S3 Versioning enabled. Apply an S3 Object Lock policy in Compliance Mode with a retention period of 3 years. Use an S3 Lifecycle policy to transition objects after 3 years to Amazon S3 Glacier Flexible Retrieval (or Glacier Deep Archive).</div>
-  <div class="exam-option-item">**B)** Store the data in Amazon S3 One Zone-IA with MFA Delete enabled, and move to Glacier using manual scripts after 3 years</div>
-  <div class="exam-option-item">**C)** Store the data in Amazon EBS Provisioned IOPS volumes and take daily snapshots</div>
-  <div class="exam-option-item">**D)** Store the data in an Amazon S3 bucket with Object Lock in Governance Mode and transition to S3 Standard-IA after 3 years</div>
+  <div class="exam-option-item">A) Store the data in Amazon S3 Standard with S3 Versioning enabled. Apply an S3 Object Lock policy in Compliance Mode with a retention period of 3 years. Use an S3 Lifecycle policy to transition objects after 3 years to Amazon S3 Glacier Flexible Retrieval (or Glacier Deep Archive).</div>
+  <div class="exam-option-item">B) Store the data in Amazon S3 One Zone-IA with MFA Delete enabled, and move to Glacier using manual scripts after 3 years</div>
+  <div class="exam-option-item">C) Store the data in Amazon EBS Provisioned IOPS volumes and take daily snapshots</div>
+  <div class="exam-option-item">D) Store the data in an Amazon S3 bucket with Object Lock in Governance Mode and transition to S3 Standard-IA after 3 years</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3745,10 +3745,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Upload the financial records to an Amazon S3 Standard-Infrequent Access (S3 Standard-IA) bucket and enable S3 Object Lock in Compliance Mode (or Legal Hold)</div>
-  <div class="exam-option-item">**B)** Store the records in Amazon S3 Standard with S3 Versioning and MFA Delete only</div>
-  <div class="exam-option-item">**C)** Store the records in Amazon S3 Glacier Instant Retrieval and configure a bucket ACL denying delete</div>
-  <div class="exam-option-item">**D)** Upload records to Amazon S3 One Zone-IA with cross-account replication</div>
+  <div class="exam-option-item">A) Upload the financial records to an Amazon S3 Standard-Infrequent Access (S3 Standard-IA) bucket and enable S3 Object Lock in Compliance Mode (or Legal Hold)</div>
+  <div class="exam-option-item">B) Store the records in Amazon S3 Standard with S3 Versioning and MFA Delete only</div>
+  <div class="exam-option-item">C) Store the records in Amazon S3 Glacier Instant Retrieval and configure a bucket ACL denying delete</div>
+  <div class="exam-option-item">D) Upload records to Amazon S3 One Zone-IA with cross-account replication</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3803,10 +3803,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Configure an AWS Lambda function with an Amazon Kinesis event source mapping to process the images asynchronously in batches and store them in Amazon S3</div>
-  <div class="exam-option-item">**B)** Run an Amazon EMR cluster 24/7 to read from Kinesis Data Streams</div>
-  <div class="exam-option-item">**C)** Launch a fleet of On-Demand EC2 instances constantly polling Kinesis Data Streams</div>
-  <div class="exam-option-item">**D)** Configure Amazon Kinesis Data Firehose with an inline Lambda transformation with a 15-minute buffer interval</div>
+  <div class="exam-option-item">A) Configure an AWS Lambda function with an Amazon Kinesis event source mapping to process the images asynchronously in batches and store them in Amazon S3</div>
+  <div class="exam-option-item">B) Run an Amazon EMR cluster 24/7 to read from Kinesis Data Streams</div>
+  <div class="exam-option-item">C) Launch a fleet of On-Demand EC2 instances constantly polling Kinesis Data Streams</div>
+  <div class="exam-option-item">D) Configure Amazon Kinesis Data Firehose with an inline Lambda transformation with a 15-minute buffer interval</div>
 </div>
 
 <details class="exam-answer-details">
@@ -3862,10 +3862,10 @@ description: "AWS Certified Solutions Architect - Associate (SAA-C03) Mock Exam 
 </div>
 
 <div class="exam-options-list">
-  <div class="exam-option-item">**A)** Deploy AWS Network Firewall in dedicated firewall subnets in at least two Availability Zones. Configure VPC route tables to direct inbound internet traffic from the Internet Gateway to the Network Firewall endpoints before reaching the public subnets containing the Application Load Balancer. Place the EC2 Auto Scaling group in private application subnets, and place the Aurora Serverless DB cluster in separate private database subnets across at least two Availability Zones.</div>
-  <div class="exam-option-item">**B)** Deploy the ALB, EC2 instances, and Aurora Serverless database all inside the same public subnet and use AWS WAF on the ALB</div>
-  <div class="exam-option-item">**C)** Deploy an open-source proxy server on an EC2 instance in a single public subnet to filter all traffic</div>
-  <div class="exam-option-item">**D)** Place the ALB in private subnets, EC2 instances in public subnets, and database in private subnets across three Regions</div>
+  <div class="exam-option-item">A) Deploy AWS Network Firewall in dedicated firewall subnets in at least two Availability Zones. Configure VPC route tables to direct inbound internet traffic from the Internet Gateway to the Network Firewall endpoints before reaching the public subnets containing the Application Load Balancer. Place the EC2 Auto Scaling group in private application subnets, and place the Aurora Serverless DB cluster in separate private database subnets across at least two Availability Zones.</div>
+  <div class="exam-option-item">B) Deploy the ALB, EC2 instances, and Aurora Serverless database all inside the same public subnet and use AWS WAF on the ALB</div>
+  <div class="exam-option-item">C) Deploy an open-source proxy server on an EC2 instance in a single public subnet to filter all traffic</div>
+  <div class="exam-option-item">D) Place the ALB in private subnets, EC2 instances in public subnets, and database in private subnets across three Regions</div>
 </div>
 
 <details class="exam-answer-details">

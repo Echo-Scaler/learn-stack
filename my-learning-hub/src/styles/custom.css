@@ -2560,6 +2560,12 @@ header.header {
   border-color: rgba(255, 91, 0, 0.3);
 }
 
+:root[data-theme='dark'] .exam-option-item:hover {
+  background: rgba(255, 91, 0, 0.14);
+  border-color: rgba(255, 91, 0, 0.55);
+  color: #ffffff;
+}
+
 /* Accordion Details & Summary */
 details.exam-answer-details {
   border: 1px solid var(--sl-color-hairline);
@@ -2591,6 +2597,11 @@ details.exam-answer-details summary.exam-summary-btn::-webkit-details-marker {
 details.exam-answer-details summary.exam-summary-btn:hover {
   background: var(--sl-color-accent-low);
   color: var(--klook-orange);
+}
+
+:root[data-theme='dark'] details.exam-answer-details summary.exam-summary-btn:hover {
+  background: rgba(255, 91, 0, 0.14);
+  color: #ff8a4c;
 }
 
 details.exam-answer-details[open] summary.exam-summary-btn {

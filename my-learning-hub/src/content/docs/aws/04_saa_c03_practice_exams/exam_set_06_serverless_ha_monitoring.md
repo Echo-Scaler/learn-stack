@@ -22,10 +22,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q501
 **A company builds a REST API. They want to expose it without managing servers. The API should scale automatically and they pay only when the API is invoked. Which combination achieves this?**
 
-- **A)** EC2 with Nginx reverse proxy + Auto Scaling
-- **B)** Amazon API Gateway + AWS Lambda
-- **C)** ALB + ECS Fargate
-- **D)** EC2 + Elastic Beanstalk
+- A) EC2 with Nginx reverse proxy + Auto Scaling
+- B) Amazon API Gateway + AWS Lambda
+- C) ALB + ECS Fargate
+- D) EC2 + Elastic Beanstalk
 
 ---
 **✅ Correct Answer: B**
@@ -54,10 +54,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q502
 **A company processes order events asynchronously. Orders are placed in an SQS queue. Lambda processes each message. If processing fails, the message should be retried up to 3 times. After 3 failures, the failed message should be preserved for analysis. What should they configure?**
 
-- **A)** Increase Lambda timeout
-- **B)** Configure SQS Dead Letter Queue (DLQ) + SQS maxReceiveCount=3
-- **C)** Enable SQS FIFO queue
-- **D)** Enable Lambda reserved concurrency
+- A) Increase Lambda timeout
+- B) Configure SQS Dead Letter Queue (DLQ) + SQS maxReceiveCount=3
+- C) Enable SQS FIFO queue
+- D) Enable Lambda reserved concurrency
 
 ---
 **✅ Correct Answer: B**
@@ -85,10 +85,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q503
 **An e-commerce application uses SNS to publish "order_placed" events. Multiple downstream services need to process each order: inventory service, email service, and analytics service. All should receive EVERY event. What pattern should they implement?**
 
-- **A)** Single SQS queue — all services share one queue
-- **B)** SNS topic → Fan-out to 3 separate SQS queues (one per service)
-- **C)** Lambda directly processing events
-- **D)** EventBridge routing rules
+- A) Single SQS queue — all services share one queue
+- B) SNS topic → Fan-out to 3 separate SQS queues (one per service)
+- C) Lambda directly processing events
+- D) EventBridge routing rules
 
 ---
 **✅ Correct Answer: B**
@@ -120,10 +120,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q504
 **A company uses SQS to decouple applications. They need to ensure that a single message is processed EXACTLY ONCE and message order is preserved. Which SQS queue type should they use?**
 
-- **A)** SQS Standard Queue (best-effort ordering, at-least-once delivery)
-- **B)** SQS FIFO Queue (First-In-First-Out, exactly-once, ordered)
-- **C)** SQS Long Polling queue
-- **D)** SQS Extended Client Library
+- A) SQS Standard Queue (best-effort ordering, at-least-once delivery)
+- B) SQS FIFO Queue (First-In-First-Out, exactly-once, ordered)
+- C) SQS Long Polling queue
+- D) SQS Extended Client Library
 
 ---
 **✅ Correct Answer: B**
@@ -152,10 +152,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q505
 **A Lambda function takes 2 minutes to process a complex report. API Gateway has a 29-second timeout. A user triggers this via API. What is the BEST architecture for this use case?**
 
-- **A)** Increase Lambda timeout to 15 minutes
-- **B)** API Gateway → Lambda (enqueues job to SQS) → return 202 Accepted → separate Lambda processes from SQS → notify user via SQS/SNS/WebSocket when done
-- **C)** Use ALB instead of API Gateway (no timeout)
-- **D)** Increase API Gateway timeout
+- A) Increase Lambda timeout to 15 minutes
+- B) API Gateway → Lambda (enqueues job to SQS) → return 202 Accepted → separate Lambda processes from SQS → notify user via SQS/SNS/WebSocket when done
+- C) Use ALB instead of API Gateway (no timeout)
+- D) Increase API Gateway timeout
 
 ---
 **✅ Correct Answer: B**
@@ -183,10 +183,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q506
 **A company needs to run code whenever an EC2 instance state changes (e.g., from `running` to `stopped`). The code sends a Slack notification. What is the MOST event-driven, serverless approach?**
 
-- **A)** CloudWatch polling every minute checking instance state
-- **B)** Amazon EventBridge rule (EC2 state change event) → Lambda function → sends Slack message
-- **C)** CloudTrail log analysis with Athena
-- **D)** AWS Config rule + SNS notification
+- A) CloudWatch polling every minute checking instance state
+- B) Amazon EventBridge rule (EC2 state change event) → Lambda function → sends Slack message
+- C) CloudTrail log analysis with Athena
+- D) AWS Config rule + SNS notification
 
 ---
 **✅ Correct Answer: B**
@@ -214,10 +214,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q507
 **A company has an SQS queue receiving 1 million messages per day. Lambda processes messages from the queue. They notice Lambda is hitting concurrency limits. What should they do?**
 
-- **A)** Increase SQS message retention period
-- **B)** Configure Lambda event source mapping with a reserved concurrency limit + increase it; or use SQS Batch size to process multiple messages per Lambda invocation
-- **C)** Switch to SNS
-- **D)** Use DynamoDB instead of SQS
+- A) Increase SQS message retention period
+- B) Configure Lambda event source mapping with a reserved concurrency limit + increase it; or use SQS Batch size to process multiple messages per Lambda invocation
+- C) Switch to SNS
+- D) Use DynamoDB instead of SQS
 
 ---
 **✅ Correct Answer: B**
@@ -244,10 +244,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q508
 **A company uses Lambda functions. They want Lambda to access resources in a private VPC (RDS, ElastiCache). What must they configure?**
 
-- **A)** Attach an Elastic IP to Lambda
-- **B)** Configure VPC settings in Lambda: specify VPC ID, subnets, and security group
-- **C)** Create a VPC Peering between Lambda's VPC and the resource VPC
-- **D)** Lambda cannot access VPC resources
+- A) Attach an Elastic IP to Lambda
+- B) Configure VPC settings in Lambda: specify VPC ID, subnets, and security group
+- C) Create a VPC Peering between Lambda's VPC and the resource VPC
+- D) Lambda cannot access VPC resources
 
 ---
 **✅ Correct Answer: B**
@@ -275,10 +275,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q509
 **A company runs multiple microservices. Each service publishes events. Different services need to subscribe to different event types. They want centralized event routing with content-based filtering. Which service is BEST?**
 
-- **A)** SQS FIFO for all events
-- **B)** SNS with topic filtering
-- **C)** Amazon EventBridge with event buses and rules
-- **D)** SQS Standard for all events
+- A) SQS FIFO for all events
+- B) SNS with topic filtering
+- C) Amazon EventBridge with event buses and rules
+- D) SQS Standard for all events
 
 ---
 **✅ Correct Answer: C**
@@ -308,10 +308,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q510
 **A Lambda function is triggered by API Gateway. The function must access an external API with rate limiting (max 100 calls/second). 1000 concurrent Lambda invocations could exceed the rate limit. What is the BEST solution?**
 
-- **A)** Increase Lambda timeout to slow down execution
-- **B)** Use SQS queue between API Gateway and Lambda; Lambda processes at controlled rate using reserved concurrency limit
-- **C)** Add ElastiCache to cache responses
-- **D)** Use CloudFront to cache responses
+- A) Increase Lambda timeout to slow down execution
+- B) Use SQS queue between API Gateway and Lambda; Lambda processes at controlled rate using reserved concurrency limit
+- C) Add ElastiCache to cache responses
+- D) Use CloudFront to cache responses
 
 ---
 **✅ Correct Answer: B**
@@ -344,10 +344,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q511
 **What is Lambda "Provisioned Concurrency" and when should it be used?**
 
-- **A)** Maximum concurrent executions allowed
-- **B)** Pre-initialized execution environments to eliminate cold starts — for latency-sensitive applications
-- **C)** Number of requests Lambda can handle per second
-- **D)** Lambda memory allocation
+- A) Maximum concurrent executions allowed
+- B) Pre-initialized execution environments to eliminate cold starts — for latency-sensitive applications
+- C) Number of requests Lambda can handle per second
+- D) Lambda memory allocation
 
 **✅ B**
 
@@ -358,10 +358,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q512
 **A company uses SQS. They want to send the same message to multiple consumers without each consumer receiving a duplicate of another's processed messages. What is WRONG about this scenario?**
 
-- **A)** SQS supports fan-out to multiple consumers
-- **B)** SQS Standard = one message → one consumer only. For fan-out → use SNS Fan-out to multiple SQS queues
-- **C)** SQS FIFO supports multiple consumers
-- **D)** Use SQS Dead Letter Queue for fan-out
+- A) SQS supports fan-out to multiple consumers
+- B) SQS Standard = one message → one consumer only. For fan-out → use SNS Fan-out to multiple SQS queues
+- C) SQS FIFO supports multiple consumers
+- D) Use SQS Dead Letter Queue for fan-out
 
 **✅ B**
 
@@ -372,10 +372,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q513
 **What is SQS "Visibility Timeout"?**
 
-- **A)** Time a message stays in queue before expiring
-- **B)** Time a message is hidden from other consumers while being processed (default 30 seconds)
-- **C)** Time before DLQ transfer
-- **D)** Time SQS holds messages in memory
+- A) Time a message stays in queue before expiring
+- B) Time a message is hidden from other consumers while being processed (default 30 seconds)
+- C) Time before DLQ transfer
+- D) Time SQS holds messages in memory
 
 **✅ B**
 
@@ -386,10 +386,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q514
 **A company uses Step Functions. What is AWS Step Functions used for?**
 
-- **A)** Database query orchestration
-- **B)** Orchestrate multiple Lambda functions and AWS services in a workflow with error handling, retries, and parallel execution
-- **C)** EC2 Auto Scaling orchestration
-- **D)** Load balancing orchestration
+- A) Database query orchestration
+- B) Orchestrate multiple Lambda functions and AWS services in a workflow with error handling, retries, and parallel execution
+- C) EC2 Auto Scaling orchestration
+- D) Load balancing orchestration
 
 **✅ B**
 
@@ -400,10 +400,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q515
 **A company needs to process 10 million SQS messages per hour. What SQS feature reduces API call costs during low-traffic periods?**
 
-- **A)** SQS Short Polling
-- **B)** SQS Long Polling (WaitTimeSeconds=20)
-- **C)** SQS FIFO
-- **D)** SQS Dead Letter Queue
+- A) SQS Short Polling
+- B) SQS Long Polling (WaitTimeSeconds=20)
+- C) SQS FIFO
+- D) SQS Dead Letter Queue
 
 **✅ B**
 
@@ -414,10 +414,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q516
 **What is Lambda "Destination" vs DLQ (Dead Letter Queue)?**
 
-- **A)** They are identical
-- **B)** Lambda Destination = route success OR failure to SQS/SNS/EventBridge/Lambda. DLQ = only for failed async invocations to SQS/SNS
-- **C)** DLQ supports more services
-- **D)** Destination only for synchronous invocations
+- A) They are identical
+- B) Lambda Destination = route success OR failure to SQS/SNS/EventBridge/Lambda. DLQ = only for failed async invocations to SQS/SNS
+- C) DLQ supports more services
+- D) Destination only for synchronous invocations
 
 **✅ B**
 
@@ -431,10 +431,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q517
 **A company uses EventBridge to route events. They need to replay all events from the past 7 days to re-process after a bug fix. What EventBridge feature enables this?**
 
-- **A)** EventBridge Pipes
-- **B)** EventBridge Archive and Replay
-- **C)** EventBridge Cross-Account
-- **D)** EventBridge Schema Registry
+- A) EventBridge Pipes
+- B) EventBridge Archive and Replay
+- C) EventBridge Cross-Account
+- D) EventBridge Schema Registry
 
 **✅ B**
 
@@ -445,10 +445,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q518
 **What is the maximum message size for SQS (without S3 extended client)?**
 
-- **A)** 64 KB
-- **B)** 256 KB
-- **C)** 1 MB
-- **D)** 10 MB
+- A) 64 KB
+- B) 256 KB
+- C) 1 MB
+- D) 10 MB
 
 **✅ B — 256 KB** (use SQS Extended Client Library for larger messages via S3)
 
@@ -457,10 +457,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q519
 **A company's Lambda function processes S3 events but fails when the payload is too large. What should they do?**
 
-- **A)** Increase Lambda memory
-- **B)** S3 event notification sends only metadata (key, bucket, size) to Lambda → Lambda reads actual file from S3
-- **C)** Increase SQS message size
-- **D)** Use EventBridge instead
+- A) Increase Lambda memory
+- B) S3 event notification sends only metadata (key, bucket, size) to Lambda → Lambda reads actual file from S3
+- C) Increase SQS message size
+- D) Use EventBridge instead
 
 **✅ B**
 
@@ -471,10 +471,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q520
 **A company uses SNS for notifications. They need to send email, SMS, and HTTP webhook from the same event. How does SNS support this?**
 
-- **A)** SNS supports only one subscriber type per topic
-- **B)** SNS supports multiple protocol subscribers: Email, SMS, HTTPS endpoint, SQS, Lambda, Kinesis Firehose — all on same topic
-- **C)** Need separate SNS topics per subscriber type
-- **D)** Use EventBridge for multi-protocol notifications
+- A) SNS supports only one subscriber type per topic
+- B) SNS supports multiple protocol subscribers: Email, SMS, HTTPS endpoint, SQS, Lambda, Kinesis Firehose — all on same topic
+- C) Need separate SNS topics per subscriber type
+- D) Use EventBridge for multi-protocol notifications
 
 **✅ B**
 
@@ -485,10 +485,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q521
 **What is AWS Lambda "SnapStart" used for?**
 
-- **A)** Snap EC2 instances for Lambda
-- **B)** Cache Lambda execution environment snapshot (especially for Java) to dramatically reduce cold start time
-- **C)** Snapshot Lambda code to S3
-- **D)** Auto-scale Lambda snapshots
+- A) Snap EC2 instances for Lambda
+- B) Cache Lambda execution environment snapshot (especially for Java) to dramatically reduce cold start time
+- C) Snapshot Lambda code to S3
+- D) Auto-scale Lambda snapshots
 
 **✅ B**
 
@@ -499,10 +499,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q522
 **A company needs Kinesis Data Streams for real-time data ingestion. What is the difference from SQS?**
 
-- **A)** Kinesis and SQS are identical
-- **B)** Kinesis: real-time streaming, multiple consumers, replay data (up to 7 days), ordered per shard. SQS: queuing, message deleted after processing, one consumer per message
-- **C)** SQS supports real-time analytics; Kinesis does not
-- **D)** Kinesis is for batch processing only
+- A) Kinesis and SQS are identical
+- B) Kinesis: real-time streaming, multiple consumers, replay data (up to 7 days), ordered per shard. SQS: queuing, message deleted after processing, one consumer per message
+- C) SQS supports real-time analytics; Kinesis does not
+- D) Kinesis is for batch processing only
 
 **✅ B**
 
@@ -516,10 +516,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q523
 **What is AWS AppSync primarily used for?**
 
-- **A)** REST API management
-- **B)** GraphQL API management with real-time subscriptions and offline data sync
-- **C)** Database synchronization
-- **D)** Application load balancing
+- A) REST API management
+- B) GraphQL API management with real-time subscriptions and offline data sync
+- C) Database synchronization
+- D) Application load balancing
 
 **✅ B**
 
@@ -530,10 +530,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q524
 **A company uses Lambda. They need to pass configuration values (database connection string, feature flags) without hardcoding. What is the BEST approach?**
 
-- **A)** Hardcode in Lambda code
-- **B)** Use Lambda Environment Variables (encrypted at rest with KMS)
-- **C)** Store in S3 and download at startup
-- **D)** Use Lambda layers
+- A) Hardcode in Lambda code
+- B) Use Lambda Environment Variables (encrypted at rest with KMS)
+- C) Store in S3 and download at startup
+- D) Use Lambda layers
 
 **✅ B**
 
@@ -544,10 +544,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q525
 **A company uses SQS FIFO with multiple consumers. They want to process messages from different customer accounts in parallel but maintain ordering per account. What DynamoDB feature... wait - what SQS FIFO feature helps?**
 
-- **A)** MessageGroupId = different per customer
-- **B)** MessageDeduplicationId = different per message
-- **C)** Queue visibility timeout
-- **D)** FIFO Content-Based Deduplication
+- A) MessageGroupId = different per customer
+- B) MessageDeduplicationId = different per message
+- C) Queue visibility timeout
+- D) FIFO Content-Based Deduplication
 
 **✅ A**
 
@@ -558,10 +558,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q526
 **A company runs Lambda to process DynamoDB Streams. A Lambda function failed midway. What happens to the DynamoDB stream records?**
 
-- **A)** They are deleted and lost
-- **B)** Lambda retries from the same sequence position in the stream until success or record expiry (24 hours)
-- **C)** Records go to DLQ immediately
-- **D)** Lambda continues with next batch, skipping failed batch
+- A) They are deleted and lost
+- B) Lambda retries from the same sequence position in the stream until success or record expiry (24 hours)
+- C) Records go to DLQ immediately
+- D) Lambda continues with next batch, skipping failed batch
 
 **✅ B**
 
@@ -572,10 +572,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q527
 **What is Lambda "Layer" used for?**
 
-- **A)** Networking layer configuration
-- **B)** Share common libraries, dependencies, and custom runtimes across multiple Lambda functions
-- **C)** Lambda concurrency management layer
-- **D)** Security layer for Lambda
+- A) Networking layer configuration
+- B) Share common libraries, dependencies, and custom runtimes across multiple Lambda functions
+- C) Lambda concurrency management layer
+- D) Security layer for Lambda
 
 **✅ B**
 
@@ -586,10 +586,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q528
 **A company's SQS queue has messages that occasionally exceed the 256 KB limit. What is the BEST solution?**
 
-- **A)** Split messages into smaller parts
-- **B)** Use SQS Extended Client Library: store large message payload in S3, SQS stores S3 reference
-- **C)** Use SNS instead
-- **D)** Increase SQS message size (not possible)
+- A) Split messages into smaller parts
+- B) Use SQS Extended Client Library: store large message payload in S3, SQS stores S3 reference
+- C) Use SNS instead
+- D) Increase SQS message size (not possible)
 
 **✅ B**
 
@@ -600,10 +600,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q529
 **A company wants to route EventBridge events to different destinations based on event content (e.g., "order.country == US" → US Lambda, "order.country == JP" → Japan Lambda). What EventBridge feature enables this?**
 
-- **A)** EventBridge Pipes
-- **B)** EventBridge Rules with Event Pattern filtering
-- **C)** EventBridge Scheduler
-- **D)** EventBridge Archive
+- A) EventBridge Pipes
+- B) EventBridge Rules with Event Pattern filtering
+- C) EventBridge Scheduler
+- D) EventBridge Archive
 
 **✅ B**
 
@@ -614,10 +614,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q530
 **A company uses Lambda to process images. Each image processing takes 5 seconds. At peak, 500 images arrive simultaneously. Lambda has 100 concurrent execution limit. What happens to the remaining 400?**
 
-- **A)** They are dropped immediately
-- **B)** They are throttled (429 error) if synchronous. If async (SQS trigger) → queued in SQS until Lambda capacity available
-- **C)** Lambda automatically scales to 500
-- **D)** They wait for 30 minutes
+- A) They are dropped immediately
+- B) They are throttled (429 error) if synchronous. If async (SQS trigger) → queued in SQS until Lambda capacity available
+- C) Lambda automatically scales to 500
+- D) They wait for 30 minutes
 
 **✅ B**
 
@@ -780,10 +780,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q601
 **A company needs a disaster recovery strategy for their web application. The application is hosted in us-east-1. They want to minimize both RTO (Recovery Time Objective) and RPO (Recovery Point Objective) but are willing to spend more. Which DR strategy provides the LOWEST RTO and RPO?**
 
-- **A)** Backup and Restore
-- **B)** Pilot Light
-- **C)** Warm Standby
-- **D)** Multi-Site Active-Active
+- A) Backup and Restore
+- B) Pilot Light
+- C) Warm Standby
+- D) Multi-Site Active-Active
 
 ---
 **✅ Correct Answer: D**
@@ -819,10 +819,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q602
 **A company's architecture requires a Recovery Point Objective (RPO) of 1 hour. What does RPO measure?**
 
-- **A)** How long it takes to recover the system after failure
-- **B)** The maximum acceptable amount of data loss measured in time (the age of data that must be recovered)
-- **C)** The number of replicas needed
-- **D)** The cost of recovery
+- A) How long it takes to recover the system after failure
+- B) The maximum acceptable amount of data loss measured in time (the age of data that must be recovered)
+- C) The number of replicas needed
+- D) The cost of recovery
 
 ---
 **✅ Correct Answer: B**
@@ -853,10 +853,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q603
 **A company uses Amazon CloudWatch. They want to receive an email alert whenever CPU utilization on any EC2 instance exceeds 80% for 5 consecutive minutes. What should they configure?**
 
-- **A)** CloudWatch Dashboard with email integration
-- **B)** CloudWatch Alarm on EC2 CPUUtilization metric → SNS topic → email subscription
-- **C)** CloudTrail with SNS notification
-- **D)** AWS Config rule for CPU monitoring
+- A) CloudWatch Dashboard with email integration
+- B) CloudWatch Alarm on EC2 CPUUtilization metric → SNS topic → email subscription
+- C) CloudTrail with SNS notification
+- D) AWS Config rule for CPU monitoring
 
 ---
 **✅ Correct Answer: B**
@@ -886,10 +886,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q604
 **A company uses Route 53 for DNS. They want traffic automatically routed to a secondary region when the primary region fails. Which Route 53 routing policy achieves this?**
 
-- **A)** Latency-based routing
-- **B)** Weighted routing (50/50 between regions)
-- **C)** Failover routing (primary + secondary with health checks)
-- **D)** Simple routing
+- A) Latency-based routing
+- B) Weighted routing (50/50 between regions)
+- C) Failover routing (primary + secondary with health checks)
+- D) Simple routing
 
 ---
 **✅ Correct Answer: C**
@@ -917,10 +917,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q605
 **A company operates a web application on ALB + EC2 Auto Scaling. What does the ALB health check do when an EC2 instance fails the check?**
 
-- **A)** ALB terminates the instance immediately
-- **B)** ALB stops routing traffic to the unhealthy instance; if ASG is configured with ELB health checks, ASG also terminates and replaces the instance
-- **C)** ALB redirects all traffic to another region
-- **D)** ALB sends an SNS notification only
+- A) ALB terminates the instance immediately
+- B) ALB stops routing traffic to the unhealthy instance; if ASG is configured with ELB health checks, ASG also terminates and replaces the instance
+- C) ALB redirects all traffic to another region
+- D) ALB sends an SNS notification only
 
 ---
 **✅ Correct Answer: B**
@@ -948,10 +948,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q606
 **A company wants to monitor their EC2 application memory usage. CloudWatch default metrics don't include memory. What is the CORRECT solution?**
 
-- **A)** Enable CloudWatch detailed monitoring for memory
-- **B)** Install CloudWatch Agent on EC2; configure to collect memory metrics; publish to CloudWatch as custom metrics
-- **C)** Use AWS Trusted Advisor for memory
-- **D)** Enable Enhanced Networking for memory visibility
+- A) Enable CloudWatch detailed monitoring for memory
+- B) Install CloudWatch Agent on EC2; configure to collect memory metrics; publish to CloudWatch as custom metrics
+- C) Use AWS Trusted Advisor for memory
+- D) Enable Enhanced Networking for memory visibility
 
 ---
 **✅ Correct Answer: B**
@@ -979,10 +979,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q607
 **A company needs to detect when an IAM policy change causes a security group to allow unrestricted SSH access (port 22 from 0.0.0.0/0). The detection should be near-real-time. What approach should they use?**
 
-- **A)** Daily manual security audit
-- **B)** AWS Config Rule `restricted-ssh` → non-compliant finding → EventBridge → SNS notification
-- **C)** CloudTrail log analysis once per week
-- **D)** AWS Inspector scan once per day
+- A) Daily manual security audit
+- B) AWS Config Rule `restricted-ssh` → non-compliant finding → EventBridge → SNS notification
+- C) CloudTrail log analysis once per week
+- D) AWS Inspector scan once per day
 
 ---
 **✅ Correct Answer: B**
@@ -1011,10 +1011,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q608
 **A company uses CloudWatch Logs. They need to search for ERROR patterns across multiple log groups and create a notification. What should they configure?**
 
-- **A)** Export all logs to S3 and use Athena
-- **B)** Create CloudWatch Logs Metric Filter on error pattern → CloudWatch Metric → CloudWatch Alarm → SNS notification
-- **C)** Enable CloudTrail for log search
-- **D)** Use AWS Config for log monitoring
+- A) Export all logs to S3 and use Athena
+- B) Create CloudWatch Logs Metric Filter on error pattern → CloudWatch Metric → CloudWatch Alarm → SNS notification
+- C) Enable CloudTrail for log search
+- D) Use AWS Config for log monitoring
 
 ---
 **✅ Correct Answer: B**
@@ -1042,10 +1042,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q609
 **A company needs their application to handle the failure of an entire AWS Availability Zone without downtime. What architecture achieves this?**
 
-- **A)** Deploy all resources in a single large AZ
-- **B)** Multi-AZ deployment: ALB spanning multiple AZs + Auto Scaling group across 2+ AZs + Multi-AZ RDS
-- **C)** Daily backups to another region
-- **D)** Use Reserved Instances for guaranteed availability
+- A) Deploy all resources in a single large AZ
+- B) Multi-AZ deployment: ALB spanning multiple AZs + Auto Scaling group across 2+ AZs + Multi-AZ RDS
+- C) Daily backups to another region
+- D) Use Reserved Instances for guaranteed availability
 
 ---
 **✅ Correct Answer: B**
@@ -1073,10 +1073,10 @@ description: "Note: ဤ Set တွင် Q501–Q700 (200 မေးခွန်�
 ## Q610
 **A company uses CloudWatch and wants to create a comprehensive operational dashboard showing EC2 CPU, RDS connections, Lambda errors, and SQS queue depth across multiple regions. What should they use?**
 
-- **A)** Separate CloudWatch dashboards per service
-- **B)** CloudWatch cross-region, cross-account dashboard with widgets from multiple regions and accounts
-- **C)** AWS Trusted Advisor consolidated view
-- **D)** AWS Config Aggregator dashboard
+- A) Separate CloudWatch dashboards per service
+- B) CloudWatch cross-region, cross-account dashboard with widgets from multiple regions and accounts
+- C) AWS Trusted Advisor consolidated view
+- D) AWS Config Aggregator dashboard
 
 ---
 **✅ Correct Answer: B**

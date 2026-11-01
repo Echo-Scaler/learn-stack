@@ -12,10 +12,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q301
 **A company stores user-uploaded images in S3. Images are frequently accessed for the first 30 days, rarely accessed for the next 60 days, and then almost never accessed afterward. They want automatic cost optimization. Which S3 feature should they configure?**
 
-- **A)** S3 Versioning with deletion
-- **B)** S3 Lifecycle Policy: Transition to S3-Standard-IA after 30 days → Glacier after 90 days
-- **C)** S3 Intelligent-Tiering (no lifecycle needed)
-- **D)** Manual move objects to Glacier
+- A) S3 Versioning with deletion
+- B) S3 Lifecycle Policy: Transition to S3-Standard-IA after 30 days → Glacier after 90 days
+- C) S3 Intelligent-Tiering (no lifecycle needed)
+- D) Manual move objects to Glacier
 
 ---
 **✅ Correct Answer: B or C**
@@ -48,10 +48,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q302
 **A company needs to store large amounts of archival data that is rarely retrieved. When retrieved, data can take up to 12 hours. They need the LOWEST STORAGE COST. Which S3 storage class should they choose?**
 
-- **A)** S3 Standard
-- **B)** S3 Standard-IA (Infrequent Access)
-- **C)** S3 Glacier Flexible Retrieval (formerly Glacier)
-- **D)** S3 Glacier Deep Archive
+- A) S3 Standard
+- B) S3 Standard-IA (Infrequent Access)
+- C) S3 Glacier Flexible Retrieval (formerly Glacier)
+- D) S3 Glacier Deep Archive
 
 ---
 **✅ Correct Answer: D**
@@ -87,10 +87,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q303
 **A company is concerned that developers might accidentally delete important files in an S3 bucket. They want to be able to recover deleted files for up to 30 days. What is the SIMPLEST solution?**
 
-- **A)** Create daily backups to another S3 bucket
-- **B)** Enable S3 Versioning — deleted objects become "delete markers" and previous versions are preserved
-- **C)** Enable S3 Object Lock Governance mode
-- **D)** Enable S3 Cross-Region Replication
+- A) Create daily backups to another S3 bucket
+- B) Enable S3 Versioning — deleted objects become "delete markers" and previous versions are preserved
+- C) Enable S3 Object Lock Governance mode
+- D) Enable S3 Cross-Region Replication
 
 ---
 **✅ Correct Answer: B**
@@ -119,10 +119,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q304
 **A company wants to access S3 objects only through their application, never directly via S3 URLs. All traffic should go through their domain. What should they configure?**
 
-- **A)** S3 Static Website with CloudFront
-- **B)** CloudFront with Origin Access Control (OAC) on a private S3 bucket
-- **C)** S3 Transfer Acceleration
-- **D)** S3 Presigned URLs for all objects
+- A) S3 Static Website with CloudFront
+- B) CloudFront with Origin Access Control (OAC) on a private S3 bucket
+- C) S3 Transfer Acceleration
+- D) S3 Presigned URLs for all objects
 
 ---
 **✅ Correct Answer: B**
@@ -150,10 +150,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q305
 **A company uploads 100 TB of data to S3 per month. They need to move this data from their on-premises data center to AWS S3. Uploading over the internet would take months. What is the FASTEST solution?**
 
-- **A)** AWS Direct Connect (1 Gbps link)
-- **B)** AWS Snowball Edge (Storage Optimized)
-- **C)** S3 Transfer Acceleration
-- **D)** AWS Site-to-Site VPN
+- A) AWS Direct Connect (1 Gbps link)
+- B) AWS Snowball Edge (Storage Optimized)
+- C) S3 Transfer Acceleration
+- D) AWS Site-to-Site VPN
 
 ---
 **✅ Correct Answer: B**
@@ -189,10 +189,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q306
 **A company needs to replicate S3 objects from us-east-1 to ap-northeast-1 for disaster recovery. New objects should be replicated automatically within 15 minutes (SLA required). Which feature meets this requirement?**
 
-- **A)** S3 Cross-Region Replication (CRR) with default settings
-- **B)** S3 Cross-Region Replication with S3 Replication Time Control (S3 RTC)
-- **C)** S3 Same-Region Replication (SRR)
-- **D)** S3 Batch Operations daily copy
+- A) S3 Cross-Region Replication (CRR) with default settings
+- B) S3 Cross-Region Replication with S3 Replication Time Control (S3 RTC)
+- C) S3 Same-Region Replication (SRR)
+- D) S3 Batch Operations daily copy
 
 ---
 **✅ Correct Answer: B**
@@ -220,10 +220,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q307
 **A company has a static website hosted on S3. Users in Asia report slow loading times. The company wants to improve performance globally. What should they implement?**
 
-- **A)** Move S3 bucket to ap-northeast-1 region
-- **B)** Enable CloudFront distribution with S3 as origin
-- **C)** Enable S3 Transfer Acceleration
-- **D)** Use Route 53 Latency Routing to different S3 buckets
+- A) Move S3 bucket to ap-northeast-1 region
+- B) Enable CloudFront distribution with S3 as origin
+- C) Enable S3 Transfer Acceleration
+- D) Use Route 53 Latency Routing to different S3 buckets
 
 ---
 **✅ Correct Answer: B**
@@ -251,10 +251,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q308
 **A company needs to allow partners to upload files directly to S3 without going through their application servers. Partners should only be able to upload specific file types and to a specific prefix. Which solution achieves this securely?**
 
-- **A)** Create IAM users for each partner
-- **B)** Generate S3 Pre-signed POST (pre-signed URL for upload) with conditions on content type and key prefix
-- **C)** Make the S3 bucket public with write access
-- **D)** Share the company's AWS access keys with partners
+- A) Create IAM users for each partner
+- B) Generate S3 Pre-signed POST (pre-signed URL for upload) with conditions on content type and key prefix
+- C) Make the S3 bucket public with write access
+- D) Share the company's AWS access keys with partners
 
 ---
 **✅ Correct Answer: B**
@@ -282,10 +282,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q309
 **A company needs to analyze their S3 access logs to find the top 10 most downloaded files. The logs are stored in S3. They want the SIMPLEST query solution without loading data to a separate database. Which service should they use?**
 
-- **A)** Load logs to RDS and run SQL queries
-- **B)** Use Amazon Athena to query S3 access logs directly using SQL
-- **C)** Download logs and use Excel
-- **D)** Use AWS Glue to ETL logs to Redshift
+- A) Load logs to RDS and run SQL queries
+- B) Use Amazon Athena to query S3 access logs directly using SQL
+- C) Download logs and use Excel
+- D) Use AWS Glue to ETL logs to Redshift
 
 ---
 **✅ Correct Answer: B**
@@ -314,10 +314,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q310
 **A company's application uploads a 5 GB file to S3. The upload fails midway. They want to retry without uploading the entire file again. Which S3 feature enables this?**
 
-- **A)** S3 Transfer Acceleration
-- **B)** S3 Multipart Upload
-- **C)** S3 Byte-Range Fetch
-- **D)** S3 Select
+- A) S3 Transfer Acceleration
+- B) S3 Multipart Upload
+- C) S3 Byte-Range Fetch
+- D) S3 Select
 
 ---
 **✅ Correct Answer: B**
@@ -350,10 +350,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q311
 **Which S3 storage class is designed for data accessed approximately once per month, with instant retrieval?**
 
-- **A)** S3 Standard
-- **B)** S3 Standard-IA (Infrequent Access)
-- **C)** S3 Glacier Instant Retrieval
-- **D)** S3 Glacier Deep Archive
+- A) S3 Standard
+- B) S3 Standard-IA (Infrequent Access)
+- C) S3 Glacier Instant Retrieval
+- D) S3 Glacier Deep Archive
 
 **✅ C**
 
@@ -364,10 +364,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q312
 **A company uses S3 and wants to reduce data retrieval costs by only downloading specific columns from large CSV files. Which S3 feature enables this?**
 
-- **A)** S3 Batch Operations
-- **B)** Amazon Athena
-- **C)** S3 Select
-- **D)** S3 Inventory
+- A) S3 Batch Operations
+- B) Amazon Athena
+- C) S3 Select
+- D) S3 Inventory
 
 **✅ C**
 
@@ -378,10 +378,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q313
 **What is the minimum object size requirement for S3 Standard-IA storage class?**
 
-- **A)** No minimum
-- **B)** 1 KB
-- **C)** 128 KB minimum (objects smaller than 128 KB charged as 128 KB)
-- **D)** 1 MB
+- A) No minimum
+- B) 1 KB
+- C) 128 KB minimum (objects smaller than 128 KB charged as 128 KB)
+- D) 1 MB
 
 **✅ C**
 
@@ -392,10 +392,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q314
 **A company has an EFS (Elastic File System) mounted on 100 EC2 instances. They need shared file storage that scales automatically. What is a KEY DIFFERENCE between EFS and EBS?**
 
-- **A)** EBS can be shared across instances; EFS cannot
-- **B)** EFS is multi-AZ accessible by multiple instances simultaneously; EBS is single-AZ, single-instance (except Multi-Attach io1/io2)
-- **C)** EFS is faster than EBS in all cases
-- **D)** EBS supports Linux and Windows; EFS supports Windows only
+- A) EBS can be shared across instances; EFS cannot
+- B) EFS is multi-AZ accessible by multiple instances simultaneously; EBS is single-AZ, single-instance (except Multi-Attach io1/io2)
+- C) EFS is faster than EBS in all cases
+- D) EBS supports Linux and Windows; EFS supports Windows only
 
 **✅ B**
 
@@ -408,10 +408,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q315
 **When should you use AWS Storage Gateway File Gateway?**
 
-- **A)** To accelerate S3 uploads
-- **B)** To allow on-premises applications to access S3 via NFS/SMB protocol with local caching
-- **C)** To create EBS volume backups
-- **D)** To sync files between S3 regions
+- A) To accelerate S3 uploads
+- B) To allow on-premises applications to access S3 via NFS/SMB protocol with local caching
+- C) To create EBS volume backups
+- D) To sync files between S3 regions
 
 **✅ B**
 
@@ -422,10 +422,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q316
 **A company has 1 PB of data to move to AWS. Internet upload would take years. What should they use?**
 
-- **A)** AWS Snowball Edge (80 TB each)
-- **B)** AWS Snowmobile (100 PB semi-truck)
-- **C)** AWS Direct Connect + S3
-- **D)** Multiple S3 Transfer Acceleration connections
+- A) AWS Snowball Edge (80 TB each)
+- B) AWS Snowmobile (100 PB semi-truck)
+- C) AWS Direct Connect + S3
+- D) Multiple S3 Transfer Acceleration connections
 
 **✅ A or B**
 
@@ -439,10 +439,10 @@ description: "A company stores user-uploaded images in S3. Images are frequently
 ## Q317
 **What is "S3 Object Ownership" and why is it important?**
 
-- **A)** Determines who pays for S3 storage
-- **B)** Controls whether bucket owner or object uploader owns objects (important for cross-account uploads and ACL management)
-- **C)** Determines S3 storage class
-- **D)** Controls S3 versioning
+- A) Determines who pays for S3 storage
+- B) Controls whether bucket owner or object uploader owns objects (important for cross-account uploads and ACL management)
+- C) Determines S3 storage class
+- D) Controls S3 versioning
 
 **✅ B**
 
@@ -456,10 +456,10 @@ Best practice: "Bucket owner enforced" + disable ACLs → use bucket policies on
 ## Q318
 **A company needs to share S3 data between two AWS accounts. Account A owns the bucket. Account B uploads objects. Account A cannot read Account B's objects. Why?**
 
-- **A)** Cross-account S3 is not possible
-- **B)** By default, object uploader (Account B) owns the object; Account A cannot read it without explicit permission
-- **C)** Account B's IAM role doesn't have enough permissions
-- **D)** S3 encryption prevents cross-account read
+- A) Cross-account S3 is not possible
+- B) By default, object uploader (Account B) owns the object; Account A cannot read it without explicit permission
+- C) Account B's IAM role doesn't have enough permissions
+- D) S3 encryption prevents cross-account read
 
 **✅ B**
 
@@ -471,10 +471,10 @@ Fix: Enable "Bucket Owner Enforced" (ACLs disabled) → bucket owner owns all ob
 ## Q319
 **Which S3 feature helps identify underutilized storage classes and access patterns to optimize costs?**
 
-- **A)** S3 Inventory
-- **B)** S3 Storage Lens
-- **C)** S3 Access Logs
-- **D)** Amazon Macie
+- A) S3 Inventory
+- B) S3 Storage Lens
+- C) S3 Access Logs
+- D) Amazon Macie
 
 **✅ B**
 
@@ -489,10 +489,10 @@ Fix: Enable "Bucket Owner Enforced" (ACLs disabled) → bucket owner owns all ob
 ## Q320
 **A company needs to host a static website with a custom domain (www.company.com) on S3. They use Route 53. What must be configured?**
 
-- **A)** EC2 instance for web hosting
-- **B)** S3 bucket name must match the domain name; enable static website hosting; create Route 53 Alias record pointing to S3 website endpoint
-- **C)** CloudFront is mandatory for S3 static websites
-- **D)** S3 bucket must be encrypted for website hosting
+- A) EC2 instance for web hosting
+- B) S3 bucket name must match the domain name; enable static website hosting; create Route 53 Alias record pointing to S3 website endpoint
+- C) CloudFront is mandatory for S3 static websites
+- D) S3 bucket must be encrypted for website hosting
 
 **✅ B**
 
@@ -507,10 +507,10 @@ Fix: Enable "Bucket Owner Enforced" (ACLs disabled) → bucket owner owns all ob
 ## Q321
 **What is the maximum single PUT object size in S3?**
 
-- **A)** 5 GB (must use multipart above 5 GB)
-- **B)** 100 GB
-- **C)** 1 TB
-- **D)** No limit
+- A) 5 GB (must use multipart above 5 GB)
+- B) 100 GB
+- C) 1 TB
+- D) No limit
 
 **✅ A**
 
@@ -521,10 +521,10 @@ Fix: Enable "Bucket Owner Enforced" (ACLs disabled) → bucket owner owns all ob
 ## Q322
 **A company wants to ensure S3 replication includes existing objects, not just new objects added after replication is configured. What should they use?**
 
-- **A)** Configure replication and wait for backfill
-- **B)** Use S3 Batch Operations with S3 Batch Replication to replicate existing objects
-- **C)** Copy objects manually using AWS CLI
-- **D)** Re-upload all objects to trigger replication
+- A) Configure replication and wait for backfill
+- B) Use S3 Batch Operations with S3 Batch Replication to replicate existing objects
+- C) Copy objects manually using AWS CLI
+- D) Re-upload all objects to trigger replication
 
 **✅ B**
 
@@ -535,10 +535,10 @@ Fix: Enable "Bucket Owner Enforced" (ACLs disabled) → bucket owner owns all ob
 ## Q323
 **An application reads a small portion of a large S3 object (e.g., specific bytes from a 10 GB file). What S3 feature reduces data transfer costs?**
 
-- **A)** S3 Select (for structured data like CSV)
-- **B)** S3 Byte-Range Fetch (range GET requests)
-- **C)** S3 Multipart Download
-- **D)** S3 Transfer Acceleration
+- A) S3 Select (for structured data like CSV)
+- B) S3 Byte-Range Fetch (range GET requests)
+- C) S3 Multipart Download
+- D) S3 Transfer Acceleration
 
 **✅ B**
 
@@ -549,10 +549,10 @@ Fix: Enable "Bucket Owner Enforced" (ACLs disabled) → bucket owner owns all ob
 ## Q324
 **A company wants to automatically delete S3 objects after 7 years to comply with data retention policies. What should they configure?**
 
-- **A)** Manual deletion script on a schedule
-- **B)** S3 Lifecycle Policy with Expiration action after 2555 days
-- **C)** S3 Object Lock with 7-year retention
-- **D)** S3 Versioning with delete markers
+- A) Manual deletion script on a schedule
+- B) S3 Lifecycle Policy with Expiration action after 2555 days
+- C) S3 Object Lock with 7-year retention
+- D) S3 Versioning with delete markers
 
 **✅ B**
 
@@ -567,10 +567,10 @@ Fix: Enable "Bucket Owner Enforced" (ACLs disabled) → bucket owner owns all ob
 ## Q325
 **A company uses EFS for shared storage. Their application runs in us-east-1 (2 AZs). They want the MOST cost-effective EFS solution for dev/test environments with occasional access.**
 
-- **A)** EFS Standard (Multi-AZ)
-- **B)** EFS One Zone (Single AZ)
-- **C)** EFS Standard-IA with One Zone
-- **D)** EFS Provisioned Throughput
+- A) EFS Standard (Multi-AZ)
+- B) EFS One Zone (Single AZ)
+- C) EFS Standard-IA with One Zone
+- D) EFS Provisioned Throughput
 
 **✅ B or C**
 
@@ -584,10 +584,10 @@ Fix: Enable "Bucket Owner Enforced" (ACLs disabled) → bucket owner owns all ob
 ## Q326
 **What happens to S3 replication when you delete an object in the source bucket (with versioning enabled)?**
 
-- **A)** The object is immediately deleted in the destination
-- **B)** By default, delete markers are NOT replicated; destination bucket still has the object
-- **C)** Both source and destination delete simultaneously
-- **D)** The object moves to Glacier in destination
+- A) The object is immediately deleted in the destination
+- B) By default, delete markers are NOT replicated; destination bucket still has the object
+- C) Both source and destination delete simultaneously
+- D) The object moves to Glacier in destination
 
 **✅ B**
 
@@ -599,10 +599,10 @@ Enable "Delete marker replication" option = delete markers ကိုပါ repli
 ## Q327
 **A company stores medical images in S3. Legal requires these images be kept for 10 years and must be tamper-proof. Which combination of S3 features should they use?**
 
-- **A)** S3 Versioning + lifecycle
-- **B)** S3 Object Lock (Compliance mode, 10-year retention) + S3 Glacier Deep Archive (cost savings)
-- **C)** S3 Cross-Region Replication + encryption
-- **D)** S3 Transfer Acceleration + MFA
+- A) S3 Versioning + lifecycle
+- B) S3 Object Lock (Compliance mode, 10-year retention) + S3 Glacier Deep Archive (cost savings)
+- C) S3 Cross-Region Replication + encryption
+- D) S3 Transfer Acceleration + MFA
 
 **✅ B**
 
@@ -616,10 +616,10 @@ Both combined = compliant + cost-effective
 ## Q328
 **What is the difference between S3 SSE-S3, SSE-KMS, and SSE-C encryption?**
 
-- **A)** All three are identical in security
-- **B)** SSE-S3: AWS manages keys (AES-256); SSE-KMS: Customer manages keys via KMS (audit trail, key rotation control); SSE-C: Customer provides key per request (AWS performs encryption, doesn't store key)
-- **C)** SSE-C is the most common choice
-- **D)** SSE-KMS is free while others cost money
+- A) All three are identical in security
+- B) SSE-S3: AWS manages keys (AES-256); SSE-KMS: Customer manages keys via KMS (audit trail, key rotation control); SSE-C: Customer provides key per request (AWS performs encryption, doesn't store key)
+- C) SSE-C is the most common choice
+- D) SSE-KMS is free while others cost money
 
 **✅ B**
 
@@ -635,10 +635,10 @@ Both combined = compliant + cost-effective
 ## Q329
 **A company uses S3 with server-side encryption (SSE-KMS). They notice high KMS API costs. What can they do to reduce KMS charges while maintaining encryption?**
 
-- **A)** Switch to SSE-S3 (no KMS API charges)
-- **B)** Use S3 Bucket Keys to reduce the number of KMS API calls by ~99%
-- **C)** Disable encryption
-- **D)** Use SSE-C instead
+- A) Switch to SSE-S3 (no KMS API charges)
+- B) Use S3 Bucket Keys to reduce the number of KMS API calls by ~99%
+- C) Disable encryption
+- D) Use SSE-C instead
 
 **✅ B**
 
@@ -653,10 +653,10 @@ Both combined = compliant + cost-effective
 ## Q330
 **An application needs to store and quickly retrieve small objects (< 1KB) with extremely low latency. S3 adds too much overhead for these tiny objects. Which service is BETTER suited?**
 
-- **A)** S3 with Transfer Acceleration
-- **B)** Amazon DynamoDB (for key-value style small objects)
-- **C)** S3 with Intelligent-Tiering
-- **D)** EFS with max throughput
+- A) S3 with Transfer Acceleration
+- B) Amazon DynamoDB (for key-value style small objects)
+- C) S3 with Intelligent-Tiering
+- D) EFS with max throughput
 
 **✅ B**
 

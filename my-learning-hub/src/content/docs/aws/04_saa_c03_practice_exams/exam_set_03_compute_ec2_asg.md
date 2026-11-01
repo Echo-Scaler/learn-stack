@@ -16,10 +16,10 @@ description: "ဖတ်နည်း: မေးခွန်း (English) → ရ�
 ## Q201
 **A company runs a web application on EC2 instances. Traffic is unpredictable — very high during business hours and near-zero at night. They want to optimize cost while maintaining performance. Which EC2 purchasing option BEST suits this need?**
 
-- **A)** Reserved Instances (1-year, All Upfront) for all instances
-- **B)** On-Demand Instances only for flexibility
-- **C)** A combination of Reserved Instances for baseline traffic + Auto Scaling with On-Demand or Spot for peak demand
-- **D)** Dedicated Hosts for the entire fleet
+- A) Reserved Instances (1-year, All Upfront) for all instances
+- B) On-Demand Instances only for flexibility
+- C) A combination of Reserved Instances for baseline traffic + Auto Scaling with On-Demand or Spot for peak demand
+- D) Dedicated Hosts for the entire fleet
 
 ---
 **✅ Correct Answer: C**
@@ -55,10 +55,10 @@ description: "ဖတ်နည်း: မေးခွန်း (English) → ရ�
 ## Q202
 **An e-commerce company is running a Flash Sale event. Traffic is expected to spike 10x normal load for 2 hours. The sale runs on a stateless web application. What is the MOST cost-effective approach to handle this spike?**
 
-- **A)** Pre-purchase 10x Reserved Instances permanently
-- **B)** Use Auto Scaling with Spot Instances for additional capacity during the spike, with fallback to On-Demand
-- **C)** Deploy a larger instance type (scale up) permanently
-- **D)** Use On-Demand Instances manually launched before the event
+- A) Pre-purchase 10x Reserved Instances permanently
+- B) Use Auto Scaling with Spot Instances for additional capacity during the spike, with fallback to On-Demand
+- C) Deploy a larger instance type (scale up) permanently
+- D) Use On-Demand Instances manually launched before the event
 
 ---
 **✅ Correct Answer: B**
@@ -90,10 +90,10 @@ Stateless = Spot termination OK (no session/data loss)
 ## Q203
 **A company runs a data processing job that takes 4 hours and must complete within a tight deadline. The job processes customer financial data and CANNOT be interrupted once started. Which EC2 purchasing option is BEST?**
 
-- **A)** Spot Instances — cheapest option
-- **B)** On-Demand Instances — no interruption risk
-- **C)** Reserved Instances — best discount
-- **D)** Spot Instances with Spot Block (defined duration)
+- A) Spot Instances — cheapest option
+- B) On-Demand Instances — no interruption risk
+- C) Reserved Instances — best discount
+- D) Spot Instances with Spot Block (defined duration)
 
 ---
 **✅ Correct Answer: B (or D)**
@@ -121,10 +121,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q204
 **A company needs to run highly optimized batch processing jobs that need access to GPU hardware. They want the LOWEST POSSIBLE COST. The jobs can be restarted if interrupted. Which approach is MOST cost-effective?**
 
-- **A)** Reserved GPU instances (3-year, All Upfront)
-- **B)** On-Demand GPU instances
-- **C)** Spot GPU instances (p3 or g4dn) with checkpointing enabled
-- **D)** Dedicated GPU Hosts
+- A) Reserved GPU instances (3-year, All Upfront)
+- B) On-Demand GPU instances
+- C) Spot GPU instances (p3 or g4dn) with checkpointing enabled
+- D) Dedicated GPU Hosts
 
 ---
 **✅ Correct Answer: C**
@@ -152,10 +152,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q205
 **A company has an Auto Scaling group with a desired capacity of 4 instances. Their scaling policy says: scale out by 2 when CPU > 80%, scale in when CPU < 30%. Currently CPU is 85%. How many instances will there be after scaling out?**
 
-- **A)** 5 instances
-- **B)** 6 instances
-- **C)** 8 instances
-- **D)** 4 instances (no change)
+- A) 5 instances
+- B) 6 instances
+- C) 8 instances
+- D) 4 instances (no change)
 
 ---
 **✅ Correct Answer: B**
@@ -187,10 +187,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q206
 **An Auto Scaling group needs to maintain exactly 5 instances at all times, regardless of load. What configuration achieves this?**
 
-- **A)** Set Min=5, Max=5, Desired=5
-- **B)** Set Min=1, Max=10, Desired=5 with Target Tracking policy
-- **C)** Set Min=5, Max=10, Desired=5 with no scaling policy
-- **D)** Set Min=0, Max=5, Desired=5 with schedule
+- A) Set Min=5, Max=5, Desired=5
+- B) Set Min=1, Max=10, Desired=5 with Target Tracking policy
+- C) Set Min=5, Max=10, Desired=5 with no scaling policy
+- D) Set Min=0, Max=5, Desired=5 with schedule
 
 ---
 **✅ Correct Answer: A**
@@ -214,10 +214,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q207
 **A company is running a stateful application on EC2. When Auto Scaling terminates instances, in-progress user sessions are lost. How should they solve this problem?**
 
-- **A)** Disable Auto Scaling to prevent termination
-- **B)** Store session data in a centralized external store (ElastiCache Redis or DynamoDB) and make the application stateless
-- **C)** Use Reserved Instances so instances are never terminated
-- **D)** Enable instance protection on all instances permanently
+- A) Disable Auto Scaling to prevent termination
+- B) Store session data in a centralized external store (ElastiCache Redis or DynamoDB) and make the application stateless
+- C) Use Reserved Instances so instances are never terminated
+- D) Enable instance protection on all instances permanently
 
 ---
 **✅ Correct Answer: B**
@@ -248,10 +248,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q208
 **A company runs a microservices application on EC2. They need to ensure that when a new AMI (Amazon Machine Image) is released, all instances in the Auto Scaling group are updated with zero downtime. What is the BEST approach?**
 
-- **A)** Terminate all instances and launch new ones with the new AMI
-- **B)** Update the Launch Template with the new AMI, then use ASG Instance Refresh with minimum healthy percentage set
-- **C)** Manually replace each instance one by one
-- **D)** Create a new ASG with the new AMI and switch traffic via DNS
+- A) Terminate all instances and launch new ones with the new AMI
+- B) Update the Launch Template with the new AMI, then use ASG Instance Refresh with minimum healthy percentage set
+- C) Manually replace each instance one by one
+- D) Create a new ASG with the new AMI and switch traffic via DNS
 
 ---
 **✅ Correct Answer: B**
@@ -279,10 +279,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q209
 **A company wants EC2 instances in an Auto Scaling group to automatically register with a load balancer when launched and deregister when terminated. What should they configure?**
 
-- **A)** Configure health checks on each EC2 instance manually
-- **B)** Attach the ALB Target Group to the Auto Scaling group during ASG configuration
-- **C)** Use CloudWatch alarms to trigger instance registration
-- **D)** Manually register instances with the load balancer after launch
+- A) Configure health checks on each EC2 instance manually
+- B) Attach the ALB Target Group to the Auto Scaling group during ASG configuration
+- C) Use CloudWatch alarms to trigger instance registration
+- D) Manually register instances with the load balancer after launch
 
 ---
 **✅ Correct Answer: B**
@@ -310,10 +310,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q210
 **A company's EC2 instances experience high CPU usage every day from 9 AM to 5 PM (business hours). The ASG currently scales based on CPU metric. They want to proactively have instances ready BEFORE the load increases. Which scaling policy should they implement?**
 
-- **A)** Target Tracking Scaling — reactive approach
-- **B)** Scheduled Scaling — pre-scale at 8:45 AM
-- **C)** Simple Scaling — alarm-based reactive
-- **D)** Step Scaling — reactive with multiple steps
+- A) Target Tracking Scaling — reactive approach
+- B) Scheduled Scaling — pre-scale at 8:45 AM
+- C) Simple Scaling — alarm-based reactive
+- D) Step Scaling — reactive with multiple steps
 
 ---
 **✅ Correct Answer: B**
@@ -344,10 +344,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q211
 **A company needs EC2 instances to be spread across multiple Availability Zones for high availability. They have a 4-instance Auto Scaling group. What is the DEFAULT placement behavior of ASG across AZs?**
 
-- **A)** ASG places all instances in one AZ until it's full
-- **B)** ASG automatically balances instances across specified AZs using the "Balance AZs" feature
-- **C)** ASG places instances randomly without considering AZ distribution
-- **D)** User must manually specify which AZ each instance goes to
+- A) ASG places all instances in one AZ until it's full
+- B) ASG automatically balances instances across specified AZs using the "Balance AZs" feature
+- C) ASG places instances randomly without considering AZ distribution
+- D) User must manually specify which AZ each instance goes to
 
 ---
 **✅ Correct Answer: B**
@@ -373,10 +373,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q212
 **A company uses EC2 instances with EBS volumes. They want to take point-in-time snapshots of production EBS volumes with minimal impact on production workload. Which approach is BEST?**
 
-- **A)** Stop the production EC2 instance, take the snapshot, then restart
-- **B)** Take EBS snapshots directly while the instance is running (snapshots are crash-consistent)
-- **C)** Copy the EBS data to S3 manually
-- **D)** Create a new EBS volume and copy data
+- A) Stop the production EC2 instance, take the snapshot, then restart
+- B) Take EBS snapshots directly while the instance is running (snapshots are crash-consistent)
+- C) Copy the EBS data to S3 manually
+- D) Create a new EBS volume and copy data
 
 ---
 **✅ Correct Answer: B**
@@ -405,10 +405,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q213
 **A company runs a database workload that requires high I/O performance and low latency. They need 32,000 IOPS consistently. Which EBS volume type should they choose?**
 
-- **A)** gp2 (General Purpose SSD)
-- **B)** gp3 (General Purpose SSD v2)
-- **C)** io1 or io2 (Provisioned IOPS SSD)
-- **D)** st1 (Throughput Optimized HDD)
+- A) gp2 (General Purpose SSD)
+- B) gp3 (General Purpose SSD v2)
+- C) io1 or io2 (Provisioned IOPS SSD)
+- D) st1 (Throughput Optimized HDD)
 
 ---
 **✅ Correct Answer: C**
@@ -444,10 +444,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q214
 **An EC2 instance needs to process messages from an SQS queue. The company wants to scale EC2 instances based on the number of messages in the queue. Which metric and scaling approach should they use?**
 
-- **A)** Auto Scaling with CPU Utilization metric
-- **B)** Auto Scaling with custom metric using `ApproximateNumberOfMessagesVisible` from SQS via CloudWatch
-- **C)** Manual scaling based on daily reports
-- **D)** Auto Scaling with network I/O metric
+- A) Auto Scaling with CPU Utilization metric
+- B) Auto Scaling with custom metric using `ApproximateNumberOfMessagesVisible` from SQS via CloudWatch
+- C) Manual scaling based on daily reports
+- D) Auto Scaling with network I/O metric
 
 ---
 **✅ Correct Answer: B**
@@ -476,10 +476,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q215
 **A web application runs on EC2 behind an ALB. Users sometimes see `503 Service Unavailable` errors. The ALB health checks show all instances as healthy. What might be causing this?**
 
-- **A)** The IAM role on EC2 instances has expired
-- **B)** ALB health check path is different from the actual application path, so instances show healthy but the application is actually failing
-- **C)** The EBS volume on EC2 is full
-- **D)** The VPC CIDR block has run out of IP addresses
+- A) The IAM role on EC2 instances has expired
+- B) ALB health check path is different from the actual application path, so instances show healthy but the application is actually failing
+- C) The EBS volume on EC2 is full
+- D) The VPC CIDR block has run out of IP addresses
 
 ---
 **✅ Correct Answer: B**
@@ -507,10 +507,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q216
 **A company needs to run a legacy application that requires a specific software license tied to the underlying physical server's MAC address. Which EC2 option supports this requirement?**
 
-- **A)** Reserved Instances
-- **B)** Spot Instances
-- **C)** Dedicated Hosts
-- **D)** Placement Groups
+- A) Reserved Instances
+- B) Spot Instances
+- C) Dedicated Hosts
+- D) Placement Groups
 
 ---
 **✅ Correct Answer: C**
@@ -539,10 +539,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q217
 **An application needs EC2 instances in the same AZ with extremely low network latency between instances (for HPC - High Performance Computing). Which placement group type achieves this?**
 
-- **A)** Spread Placement Group
-- **B)** Partition Placement Group
-- **C)** Cluster Placement Group
-- **D)** Default placement (no placement group)
+- A) Spread Placement Group
+- B) Partition Placement Group
+- C) Cluster Placement Group
+- D) Default placement (no placement group)
 
 ---
 **✅ Correct Answer: C**
@@ -578,10 +578,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q218
 **A company wants to deploy EC2 instances where each instance must be on separate physical hardware. A hardware failure should affect at most one instance. Which placement group achieves this?**
 
-- **A)** Cluster Placement Group
-- **B)** Partition Placement Group
-- **C)** Spread Placement Group
-- **D)** No placement group needed
+- A) Cluster Placement Group
+- B) Partition Placement Group
+- C) Spread Placement Group
+- D) No placement group needed
 
 ---
 **✅ Correct Answer: C**
@@ -609,10 +609,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q219
 **A company wants to move from a manual deployment process to automated deployments using User Data scripts on EC2. The User Data script installs software packages at launch. What is a limitation of EC2 User Data?**
 
-- **A)** User Data runs every time the instance reboots
-- **B)** User Data runs only on the FIRST BOOT by default (not on subsequent starts/reboots)
-- **C)** User Data scripts cannot include shell commands
-- **D)** User Data is limited to 4 KB of data
+- A) User Data runs every time the instance reboots
+- B) User Data runs only on the FIRST BOOT by default (not on subsequent starts/reboots)
+- C) User Data scripts cannot include shell commands
+- D) User Data is limited to 4 KB of data
 
 ---
 **✅ Correct Answer: B**
@@ -639,10 +639,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q220
 **A company needs to run a large ML training job on a GPU-optimized EC2 instance. The job takes 8 hours and uses a single GPU. They want the LOWEST COST for this type of recurring workload that runs once per week. Which purchasing option is BEST?**
 
-- **A)** On-Demand GPU instance each week
-- **B)** Reserved GPU Instance (1-year, All Upfront)
-- **C)** Spot GPU Instance for each run (with checkpointing)
-- **D)** Savings Plans (Compute Savings Plan)
+- A) On-Demand GPU instance each week
+- B) Reserved GPU Instance (1-year, All Upfront)
+- C) Spot GPU Instance for each run (with checkpointing)
+- D) Savings Plans (Compute Savings Plan)
 
 ---
 **✅ Correct Answer: C**
@@ -673,10 +673,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q221
 **What is the difference between vertical scaling (scale up) and horizontal scaling (scale out)?**
 
-- **A)** Vertical = more instances, Horizontal = larger instances
-- **B)** Vertical = larger instance size (e.g., t3.micro → m5.xlarge), Horizontal = more instances of same size
-- **C)** Both mean the same in AWS
-- **D)** Vertical = AWS managed, Horizontal = customer managed
+- A) Vertical = more instances, Horizontal = larger instances
+- B) Vertical = larger instance size (e.g., t3.micro → m5.xlarge), Horizontal = more instances of same size
+- C) Both mean the same in AWS
+- D) Vertical = AWS managed, Horizontal = customer managed
 
 **✅ B**
 
@@ -689,10 +689,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q222
 **An EC2 instance has an Elastic IP address. The instance is stopped (not terminated). What happens to the Elastic IP?**
 
-- **A)** The Elastic IP is automatically released
-- **B)** The Elastic IP remains associated but charges apply (~$0.005/hour for unattached EIP)
-- **C)** The Elastic IP is given to another instance automatically
-- **D)** The Elastic IP is converted to a standard public IP
+- A) The Elastic IP is automatically released
+- B) The Elastic IP remains associated but charges apply (~$0.005/hour for unattached EIP)
+- C) The Elastic IP is given to another instance automatically
+- D) The Elastic IP is converted to a standard public IP
 
 **✅ B**
 
@@ -703,10 +703,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q223
 **A company wants to run containers without managing EC2 infrastructure. Which ECS launch type eliminates server management?**
 
-- **A)** ECS on EC2 launch type
-- **B)** ECS Fargate launch type
-- **C)** ECS Spot launch type
-- **D)** ECS Reserved launch type
+- A) ECS on EC2 launch type
+- B) ECS Fargate launch type
+- C) ECS Spot launch type
+- D) ECS Reserved launch type
 
 **✅ B — ECS Fargate = serverless containers, no EC2 management needed**
 
@@ -717,10 +717,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q224
 **What is EC2 Instance Store and when should it be used?**
 
-- **A)** Persistent block storage similar to EBS
-- **B)** Temporary block storage (ephemeral) physically attached to host — fast but data lost on stop/terminate
-- **C)** Network-attached file storage
-- **D)** S3-backed object storage
+- A) Persistent block storage similar to EBS
+- B) Temporary block storage (ephemeral) physically attached to host — fast but data lost on stop/terminate
+- C) Network-attached file storage
+- D) S3-backed object storage
 
 **✅ B**
 
@@ -731,10 +731,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q225
 **A company has EC2 instances that are frequently stopped and started. They want to preserve the RAM contents across stops to reduce application startup time. Which feature enables this?**
 
-- **A)** EC2 Hibernate
-- **B)** EC2 Snapshot
-- **C)** EBS Persistence
-- **D)** EC2 User Data caching
+- A) EC2 Hibernate
+- B) EC2 Snapshot
+- C) EBS Persistence
+- D) EC2 User Data caching
 
 **✅ A — EC2 Hibernate saves RAM to EBS root volume, allowing instance to "resume" quickly**
 
@@ -745,10 +745,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q226
 **What is the maximum number of EC2 instances in a Spread Placement Group per AZ?**
 
-- **A)** No limit
-- **B)** 7 instances per AZ
-- **C)** 10 instances per AZ
-- **D)** 5 instances per AZ
+- A) No limit
+- B) 7 instances per AZ
+- C) 10 instances per AZ
+- D) 5 instances per AZ
 
 **✅ B — Maximum 7 instances per AZ in Spread Placement Group (each on separate rack)**
 
@@ -759,10 +759,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q227
 **An Auto Scaling group has instances in AZ-1 (3 instances) and AZ-2 (1 instance). A scale-in event occurs, reducing desired count by 1. Which instance is terminated by DEFAULT termination policy?**
 
-- **A)** The oldest instance
-- **B)** An instance from AZ-1 (overrepresented AZ), then the oldest launch configuration
-- **C)** A random instance
-- **D)** The most expensive instance
+- A) The oldest instance
+- B) An instance from AZ-1 (overrepresented AZ), then the oldest launch configuration
+- C) A random instance
+- D) The most expensive instance
 
 **✅ B**
 
@@ -776,10 +776,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q228
 **A company wants to use Spot Instances but prevent interruptions during a 2-hour processing window. What should they configure?**
 
-- **A)** Spot Instance with interruption notice disabled
-- **B)** Spot Fleet with capacity-optimized allocation strategy
-- **C)** On-Demand instances for the critical window
-- **D)** Spot Instance with 2-hour hibernation
+- A) Spot Instance with interruption notice disabled
+- B) Spot Fleet with capacity-optimized allocation strategy
+- C) On-Demand instances for the critical window
+- D) Spot Instance with 2-hour hibernation
 
 **✅ C — For truly uninterruptible workloads, On-Demand is safer. Spot cannot guarantee no interruption.**
 
@@ -790,10 +790,10 @@ Spot = Fault-tolerant batch only | On-Demand = time-critical, uninterruptible
 ## Q229
 **What metric does EC2 Auto Scaling's Target Tracking Scaling use by default for web applications?**
 
-- **A)** Memory utilization
-- **B)** CPU Utilization or ALBRequestCountPerTarget
-- **C)** Network I/O bytes
-- **D)** Disk read/write IOPS
+- A) Memory utilization
+- B) CPU Utilization or ALBRequestCountPerTarget
+- C) Network I/O bytes
+- D) Disk read/write IOPS
 
 **✅ B**
 
@@ -808,10 +808,10 @@ Custom metric (memory) = CloudWatch agent + custom metric ဖြင့် separa
 ## Q230
 **A company uses an AMI-based deployment. They create a "golden AMI" (pre-baked AMI) with all software pre-installed. What is the MAIN benefit of this approach?**
 
-- **A)** Reduces storage costs significantly
-- **B)** Enables faster instance launch times (no need to install software at boot via User Data)
-- **C)** Eliminates the need for Auto Scaling
-- **D)** Automatically updates software
+- A) Reduces storage costs significantly
+- B) Enables faster instance launch times (no need to install software at boot via User Data)
+- C) Eliminates the need for Auto Scaling
+- D) Automatically updates software
 
 **✅ B**
 
@@ -822,10 +822,10 @@ Custom metric (memory) = CloudWatch agent + custom metric ဖြင့် separa
 ## Q231
 **A company's EC2 instances crash when memory is exhausted. CloudWatch default metrics don't show memory usage. How can they monitor memory on EC2?**
 
-- **A)** Enable CloudWatch detailed monitoring
-- **B)** Install CloudWatch Agent on EC2 instances to publish custom memory metrics
-- **C)** Use AWS Trusted Advisor memory checks
-- **D)** Enable Enhanced Networking on instances
+- A) Enable CloudWatch detailed monitoring
+- B) Install CloudWatch Agent on EC2 instances to publish custom memory metrics
+- C) Use AWS Trusted Advisor memory checks
+- D) Enable Enhanced Networking on instances
 
 **✅ B**
 
@@ -836,10 +836,10 @@ Custom metric (memory) = CloudWatch agent + custom metric ဖြင့် separa
 ## Q232
 **What is the purpose of EC2 Launch Templates vs Launch Configurations?**
 
-- **A)** They are identical with different names
-- **B)** Launch Templates support versioning, mixed instance types, and more features; Launch Configurations are older and being deprecated
-- **C)** Launch Configurations are newer and recommended
-- **D)** Launch Templates are only for Fargate
+- A) They are identical with different names
+- B) Launch Templates support versioning, mixed instance types, and more features; Launch Configurations are older and being deprecated
+- C) Launch Configurations are newer and recommended
+- D) Launch Templates are only for Fargate
 
 **✅ B**
 
@@ -852,10 +852,10 @@ Custom metric (memory) = CloudWatch agent + custom metric ဖြင့် separa
 ## Q233
 **A company wants to run a job that processes 1 million records overnight. The job is stateless and each record is independent. Which EC2 approach provides BEST cost efficiency?**
 
-- **A)** 1 large On-Demand instance running all night
-- **B)** Spot Fleet with many smaller instances processing records in parallel
-- **C)** 10 Reserved Instances for 1 year
-- **D)** Lambda functions for each record
+- A) 1 large On-Demand instance running all night
+- B) Spot Fleet with many smaller instances processing records in parallel
+- C) 10 Reserved Instances for 1 year
+- D) Lambda functions for each record
 
 **✅ B**
 
@@ -866,10 +866,10 @@ Custom metric (memory) = CloudWatch agent + custom metric ဖြင့် separa
 ## Q234
 **A company needs to ensure their EC2 instances can access the internet for package updates but must not be accessible from the internet. The instances are in a private subnet. The solution should be HIGHLY AVAILABLE across AZs. What should they deploy?**
 
-- **A)** One NAT Gateway in one AZ
-- **B)** One NAT Gateway per AZ (multiple NAT Gateways)
-- **C)** NAT Instance (single)
-- **D)** Internet Gateway in private subnet
+- A) One NAT Gateway in one AZ
+- B) One NAT Gateway per AZ (multiple NAT Gateways)
+- C) NAT Instance (single)
+- D) Internet Gateway in private subnet
 
 **✅ B**
 
@@ -884,10 +884,10 @@ Single NAT GW = single point of failure for all AZs
 ## Q235
 **An EC2 instance is showing high network I/O but the application is single-threaded. What would MOST help?**
 
-- **A)** Enable Enhanced Networking (ENA) for higher bandwidth
-- **B)** Add more EBS volumes
-- **C)** Increase instance storage (Instance Store)
-- **D)** Change to a GPU instance type
+- A) Enable Enhanced Networking (ENA) for higher bandwidth
+- B) Add more EBS volumes
+- C) Increase instance storage (Instance Store)
+- D) Change to a GPU instance type
 
 **✅ A**
 
@@ -902,10 +902,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q236
 **A company needs to share an EBS volume between multiple EC2 instances simultaneously (like a shared block storage). Which feature enables this?**
 
-- **A)** EBS Multi-Attach for io1/io2 volumes
-- **B)** EBS snapshot sharing
-- **C)** EFS (Elastic File System) — though this is NFS not block storage
-- **D)** S3 for shared block storage
+- A) EBS Multi-Attach for io1/io2 volumes
+- B) EBS snapshot sharing
+- C) EFS (Elastic File System) — though this is NFS not block storage
+- D) S3 for shared block storage
 
 **✅ A**
 
@@ -919,10 +919,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q237
 **Which EC2 instance family is optimized for memory-intensive workloads like in-memory databases (Redis, SAP HANA)?**
 
-- **A)** C-family (Compute Optimized)
-- **B)** R-family (Memory Optimized) — e.g., r5, r6g
-- **C)** T-family (Burstable Performance)
-- **D)** G-family (GPU Accelerated)
+- A) C-family (Compute Optimized)
+- B) R-family (Memory Optimized) — e.g., r5, r6g
+- C) T-family (Burstable Performance)
+- D) G-family (GPU Accelerated)
 
 **✅ B**
 
@@ -939,10 +939,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q238
 **An application is experiencing cold start issues with Lambda — new Lambda instances take too long to initialize. What is the BEST approach to mitigate this?**
 
-- **A)** Increase Lambda memory allocation
-- **B)** Enable Lambda Provisioned Concurrency
-- **C)** Use a larger EC2 instance instead
-- **D)** Enable Lambda SnapStart
+- A) Increase Lambda memory allocation
+- B) Enable Lambda Provisioned Concurrency
+- C) Use a larger EC2 instance instead
+- D) Enable Lambda SnapStart
 
 **✅ B or D**
 
@@ -956,10 +956,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q239
 **A company needs to run a containerized workload on AWS. They want FULL CONTROL over the underlying EC2 infrastructure (custom OS, networking). Which service should they use?**
 
-- **A)** AWS Fargate (serverless containers)
-- **B)** Amazon ECS with EC2 launch type
-- **C)** AWS Lambda
-- **D)** AWS Batch (Fargate)
+- A) AWS Fargate (serverless containers)
+- B) Amazon ECS with EC2 launch type
+- C) AWS Lambda
+- D) AWS Batch (Fargate)
 
 **✅ B**
 
@@ -973,10 +973,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q240
 **A company has EC2 instances with 30% average CPU. They receive 90% of traffic during business hours (8 AM - 6 PM). What Auto Scaling policy combination provides the BEST performance and cost optimization?**
 
-- **A)** Target Tracking at 70% CPU only
-- **B)** Scheduled Scaling (scale up at 7:45 AM, scale down at 6:15 PM) + Target Tracking for dynamic scaling within business hours
-- **C)** Simple Scaling with 1-instance steps
-- **D)** Predictive Scaling only
+- A) Target Tracking at 70% CPU only
+- B) Scheduled Scaling (scale up at 7:45 AM, scale down at 6:15 PM) + Target Tracking for dynamic scaling within business hours
+- C) Simple Scaling with 1-instance steps
+- D) Predictive Scaling only
 
 **✅ B**
 
@@ -990,10 +990,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q241
 **What is the purpose of the EC2 "Cooldown Period" in Auto Scaling?**
 
-- **A)** Time to wait for instance to cool down after being terminated
-- **B)** Time period after a scaling activity during which the ASG does not launch or terminate more instances (prevents rapid scale oscillation)
-- **C)** Time until Reserved Instance commitment expires
-- **D)** Time for health checks to complete before routing traffic
+- A) Time to wait for instance to cool down after being terminated
+- B) Time period after a scaling activity during which the ASG does not launch or terminate more instances (prevents rapid scale oscillation)
+- C) Time until Reserved Instance commitment expires
+- D) Time for health checks to complete before routing traffic
 
 **✅ B**
 
@@ -1004,10 +1004,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q242
 **A company is running EC2 instances. They want to reduce their EC2 costs by up to 72% without any upfront commitment and with flexibility to change instance families. Which Savings Plan type should they choose?**
 
-- **A)** EC2 Instance Savings Plans (specific instance family commitment)
-- **B)** Compute Savings Plans (flexible — any instance family, region, OS)
-- **C)** SageMaker Savings Plans
-- **D)** Reserved Instances (Standard)
+- A) EC2 Instance Savings Plans (specific instance family commitment)
+- B) Compute Savings Plans (flexible — any instance family, region, OS)
+- C) SageMaker Savings Plans
+- D) Reserved Instances (Standard)
 
 **✅ B**
 
@@ -1021,10 +1021,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q243
 **What is EC2 Instance Metadata Service (IMDS) used for?**
 
-- **A)** Store application configuration files
-- **B)** Provide running EC2 instances access to metadata about themselves (instance ID, IAM role credentials, public IP, user data, etc.) via 169.254.169.254
-- **C)** Store persistent data
-- **D)** Provide DNS resolution
+- A) Store application configuration files
+- B) Provide running EC2 instances access to metadata about themselves (instance ID, IAM role credentials, public IP, user data, etc.) via 169.254.169.254
+- C) Store persistent data
+- D) Provide DNS resolution
 
 **✅ B**
 
@@ -1035,10 +1035,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q244
 **A company wants to deploy EC2 instances across MULTIPLE AWS accounts while sharing a single AMI. What feature enables this?**
 
-- **A)** Copy AMI to all accounts separately
-- **B)** AMI sharing — share AMI with specific AWS account IDs or make it public
-- **C)** AMI replication via S3
-- **D)** Use Marketplace AMI instead
+- A) Copy AMI to all accounts separately
+- B) AMI sharing — share AMI with specific AWS account IDs or make it public
+- C) AMI replication via S3
+- D) Use Marketplace AMI instead
 
 **✅ B**
 
@@ -1052,10 +1052,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q245
 **An EC2 instance must process exactly one message from an SQS queue and then terminate. What service orchestrates this efficiently?**
 
-- **A)** EC2 Auto Scaling with lifecycle hooks
-- **B)** AWS Batch — manages job queuing and EC2/Fargate provisioning
-- **C)** Lambda (if < 15 min processing time)
-- **D)** ECS task with SQS trigger
+- A) EC2 Auto Scaling with lifecycle hooks
+- B) AWS Batch — manages job queuing and EC2/Fargate provisioning
+- C) Lambda (if < 15 min processing time)
+- D) ECS task with SQS trigger
 
 **✅ B (or C depending on processing time)**
 
@@ -1068,10 +1068,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q246
 **Which EBS volume type provides the best price-to-performance ratio for general workloads and is the default for most EC2 instances?**
 
-- **A)** io2 (Provisioned IOPS)
-- **B)** gp3 (General Purpose SSD v3)
-- **C)** st1 (Throughput HDD)
-- **D)** sc1 (Cold HDD)
+- A) io2 (Provisioned IOPS)
+- B) gp3 (General Purpose SSD v3)
+- C) st1 (Throughput HDD)
+- D) sc1 (Cold HDD)
 
 **✅ B**
 
@@ -1086,10 +1086,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q247
 **What is the difference between EC2 "Stop" and EC2 "Terminate"?**
 
-- **A)** Both are the same operation
-- **B)** Stop = instance paused, EBS volume preserved, can restart; Terminate = instance and root EBS deleted permanently (unless delete on termination disabled)
-- **C)** Stop = terminates EC2, Terminate = just stops temporarily
-- **D)** Terminate preserves all EBS volumes automatically
+- A) Both are the same operation
+- B) Stop = instance paused, EBS volume preserved, can restart; Terminate = instance and root EBS deleted permanently (unless delete on termination disabled)
+- C) Stop = terminates EC2, Terminate = just stops temporarily
+- D) Terminate preserves all EBS volumes automatically
 
 **✅ B**
 
@@ -1103,10 +1103,10 @@ Enable: SR-IOV (Single Root I/O Virtualization) hardware virtualization
 ## Q248
 **A company wants to automatically replace unhealthy EC2 instances without human intervention. Which ASG feature provides this?**
 
-- **A)** ASG lifecycle hooks
-- **B)** ASG health checks (EC2 health check or ELB health check) + automatic replacement
-- **C)** AWS Systems Manager Automation
-- **D)** CloudWatch Alarm + SNS notification
+- A) ASG lifecycle hooks
+- B) ASG health checks (EC2 health check or ELB health check) + automatic replacement
+- C) AWS Systems Manager Automation
+- D) CloudWatch Alarm + SNS notification
 
 **✅ B**
 
@@ -1120,10 +1120,10 @@ Unhealthy → ASG terminates + replaces → **self-healing** infrastructure
 ## Q249
 **A company launches EC2 instances in a public subnet but they do NOT have a public IP. Can they access the internet?**
 
-- **A)** Yes — public subnet automatically gives internet access
-- **B)** No — without a public IP or Elastic IP, the instance has no internet access even in a public subnet
-- **C)** Yes — via the VPC CIDR
-- **D)** Yes — via S3 Gateway Endpoint
+- A) Yes — public subnet automatically gives internet access
+- B) No — without a public IP or Elastic IP, the instance has no internet access even in a public subnet
+- C) Yes — via the VPC CIDR
+- D) Yes — via S3 Gateway Endpoint
 
 **✅ B**
 
@@ -1137,10 +1137,10 @@ Unhealthy → ASG terminates + replaces → **self-healing** infrastructure
 ## Q250
 **A company needs a managed Kubernetes service to run containerized applications. They don't want to manage the Kubernetes control plane. Which AWS service should they use?**
 
-- **A)** Amazon ECS
-- **B)** Amazon EKS (Elastic Kubernetes Service)
-- **C)** AWS Fargate
-- **D)** AWS Lambda
+- A) Amazon ECS
+- B) Amazon EKS (Elastic Kubernetes Service)
+- C) AWS Fargate
+- D) AWS Lambda
 
 **✅ B**
 

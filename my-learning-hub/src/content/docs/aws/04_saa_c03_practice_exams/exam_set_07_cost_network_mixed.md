@@ -24,10 +24,10 @@ description: "ဤ Set တွင်:"
 ## Q701
 **A company has AWS costs that keep increasing each month. The CFO wants a report showing which services and teams are spending the most. What is the BEST tool for this analysis?**
 
-- **A)** AWS Trusted Advisor cost checks
-- **B)** AWS Cost Explorer with filter by service, account, and tags
-- **C)** CloudWatch billing metrics
-- **D)** AWS Budgets alerts
+- A) AWS Trusted Advisor cost checks
+- B) AWS Cost Explorer with filter by service, account, and tags
+- C) CloudWatch billing metrics
+- D) AWS Budgets alerts
 
 ---
 **✅ Correct Answer: B**
@@ -57,10 +57,10 @@ description: "ဤ Set တွင်:"
 ## Q702
 **A company wants to set a limit so that their monthly AWS bill never exceeds $10,000. If the forecast shows they will exceed this amount, they want an email alert. What should they configure?**
 
-- **A)** CloudWatch billing alarm
-- **B)** AWS Budgets with forecasted cost budget at $10,000 threshold → email SNS notification
-- **C)** AWS Cost Explorer alert
-- **D)** IAM policy to block spending above $10,000
+- A) CloudWatch billing alarm
+- B) AWS Budgets with forecasted cost budget at $10,000 threshold → email SNS notification
+- C) AWS Cost Explorer alert
+- D) IAM policy to block spending above $10,000
 
 ---
 **✅ Correct Answer: B**
@@ -88,10 +88,10 @@ description: "ဤ Set တွင်:"
 ## Q703
 **A company's EC2 instances show an average CPU utilization of only 15% over 3 months. AWS Trusted Advisor flags them as "low utilization." What cost optimization action is MOST appropriate?**
 
-- **A)** Terminate all instances immediately
-- **B)** Right-size instances to a smaller instance type using AWS Compute Optimizer recommendations
-- **C)** Move all instances to Spot
-- **D)** Add more instances to achieve better utilization
+- A) Terminate all instances immediately
+- B) Right-size instances to a smaller instance type using AWS Compute Optimizer recommendations
+- C) Move all instances to Spot
+- D) Add more instances to achieve better utilization
 
 ---
 **✅ Correct Answer: B**
@@ -119,10 +119,10 @@ description: "ဤ Set တွင်:"
 ## Q704
 **A company runs EC2 instances 24/7 for the last 2 years and plans to continue for 3 more years. What purchasing option provides MAXIMUM SAVINGS?**
 
-- **A)** On-Demand Instances
-- **B)** Standard Reserved Instances (3-year, All Upfront)
-- **C)** Spot Instances
-- **D)** Savings Plans (Compute, 3-year)
+- A) On-Demand Instances
+- B) Standard Reserved Instances (3-year, All Upfront)
+- C) Spot Instances
+- D) Savings Plans (Compute, 3-year)
 
 ---
 **✅ Correct Answer: B**
@@ -153,10 +153,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q705
 **A company has development environments that run Monday-Friday, 8 AM - 6 PM only. The rest of the time, the environments are idle but still running. How can they save costs?**
 
-- **A)** Use Spot Instances for dev environments
-- **B)** Set up AWS Lambda scheduled function (EventBridge) to stop instances at 6 PM and start at 8 AM on weekdays using EC2 API
-- **C)** Use Reserved Instances for dev environments
-- **D)** Delete dev environments every Friday
+- A) Use Spot Instances for dev environments
+- B) Set up AWS Lambda scheduled function (EventBridge) to stop instances at 6 PM and start at 8 AM on weekdays using EC2 API
+- C) Use Reserved Instances for dev environments
+- D) Delete dev environments every Friday
 
 ---
 **✅ Correct Answer: B**
@@ -184,10 +184,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q706
 **A company wants to analyze their S3 storage costs. They find 70% of data hasn't been accessed in 12+ months. What is the BEST immediate action?**
 
-- **A)** Delete all old data
-- **B)** Implement S3 Intelligent-Tiering or Lifecycle rules to move old data to Glacier Deep Archive
-- **C)** Compress all files to reduce size
-- **D)** Move all data to on-premises storage
+- A) Delete all old data
+- B) Implement S3 Intelligent-Tiering or Lifecycle rules to move old data to Glacier Deep Archive
+- C) Compress all files to reduce size
+- D) Move all data to on-premises storage
 
 ---
 **✅ Correct Answer: B**
@@ -215,10 +215,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q707
 **A company uses NAT Gateway for internet access from private subnets. Their data transfer costs through NAT Gateway are very high. What should they do to reduce costs?**
 
-- **A)** Replace NAT Gateway with NAT Instance (EC2)
-- **B)** Analyze traffic — use VPC endpoints for AWS service traffic (S3, DynamoDB) to avoid NAT charges; minimize internet data transfer
-- **C)** Enable CloudFront for all outbound traffic
-- **D)** Use fewer AZs to reduce NAT Gateway charges
+- A) Replace NAT Gateway with NAT Instance (EC2)
+- B) Analyze traffic — use VPC endpoints for AWS service traffic (S3, DynamoDB) to avoid NAT charges; minimize internet data transfer
+- C) Enable CloudFront for all outbound traffic
+- D) Use fewer AZs to reduce NAT Gateway charges
 
 ---
 **✅ Correct Answer: B**
@@ -246,10 +246,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q708
 **A company uses Amazon RDS and ElastiCache. They want to reduce database costs. The DBA suggests enabling ElastiCache in front of RDS. How does this reduce RDS costs?**
 
-- **A)** ElastiCache replaces RDS completely
-- **B)** Cache frequently-read data → fewer RDS queries → allows downsizing RDS instance (smaller RDS = lower cost)
-- **C)** ElastiCache provides free RDS storage
-- **D)** Caching increases RDS instance utilization
+- A) ElastiCache replaces RDS completely
+- B) Cache frequently-read data → fewer RDS queries → allows downsizing RDS instance (smaller RDS = lower cost)
+- C) ElastiCache provides free RDS storage
+- D) Caching increases RDS instance utilization
 
 ---
 **✅ Correct Answer: B**
@@ -278,10 +278,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q709
 **A company runs periodic batch jobs on EC2 that typically take 3-4 hours. The jobs are fault-tolerant and can be restarted. They currently use On-Demand instances. What is the MOST cost-effective alternative?**
 
-- **A)** Reserved Instances for batch jobs
-- **B)** Spot Instances (up to 90% cheaper, jobs can restart on interruption)
-- **C)** Dedicated Hosts for batch jobs
-- **D)** Savings Plans for batch jobs
+- A) Reserved Instances for batch jobs
+- B) Spot Instances (up to 90% cheaper, jobs can restart on interruption)
+- C) Dedicated Hosts for batch jobs
+- D) Savings Plans for batch jobs
 
 ---
 **✅ Correct Answer: B**
@@ -309,10 +309,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q710
 **A company uses multiple AWS accounts in an AWS Organization. Each account gets separate billing. How can they CONSOLIDATE billing for maximum savings and simplified payment?**
 
-- **A)** Create one master AWS account and merge all resources into it
-- **B)** Use AWS Organizations Consolidated Billing — all accounts' usage combines for volume discount tiers (reserved instance sharing, S3/data transfer)
-- **C)** Pay each account separately to maintain isolation
-- **D)** Use AWS Cost Anomaly Detection
+- A) Create one master AWS account and merge all resources into it
+- B) Use AWS Organizations Consolidated Billing — all accounts' usage combines for volume discount tiers (reserved instance sharing, S3/data transfer)
+- C) Pay each account separately to maintain isolation
+- D) Use AWS Cost Anomaly Detection
 
 ---
 **✅ Correct Answer: B**
@@ -684,10 +684,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q801
 **A company has two VPCs: VPC-A (10.0.0.0/16) and VPC-B (10.0.0.0/16). They want to connect them for inter-VPC communication. What is the problem with connecting these VPCs?**
 
-- **A)** VPC Peering doesn't support different regions
-- **B)** Overlapping CIDR blocks (both use 10.0.0.0/16) — VPC Peering requires non-overlapping CIDRs
-- **C)** You need AWS Direct Connect for VPC to VPC communication
-- **D)** VPC Peering requires a VPN connection first
+- A) VPC Peering doesn't support different regions
+- B) Overlapping CIDR blocks (both use 10.0.0.0/16) — VPC Peering requires non-overlapping CIDRs
+- C) You need AWS Direct Connect for VPC to VPC communication
+- D) VPC Peering requires a VPN connection first
 
 ---
 **✅ Correct Answer: B**
@@ -703,10 +703,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q802
 **A company has 50 VPCs and wants full mesh connectivity between all of them. Using VPC Peering would require 1225 peering connections. What is the better solution?**
 
-- **A)** Connect all 50 VPCs to one central VPC via VPC Peering (hub and spoke)
-- **B)** Use AWS Transit Gateway — attach all 50 VPCs, enable routing between them
-- **C)** Use VPN connections between all VPCs
-- **D)** Use Direct Connect for all VPC interconnection
+- A) Connect all 50 VPCs to one central VPC via VPC Peering (hub and spoke)
+- B) Use AWS Transit Gateway — attach all 50 VPCs, enable routing between them
+- C) Use VPN connections between all VPCs
+- D) Use Direct Connect for all VPC interconnection
 
 ---
 **✅ Correct Answer: B**
@@ -724,10 +724,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q803
 **A VPC has CIDR 10.0.0.0/16. A company creates a subnet with CIDR 10.0.1.0/24. How many usable IP addresses does this subnet have?**
 
-- **A)** 256
-- **B)** 254
-- **C)** 251
-- **D)** 248
+- A) 256
+- B) 254
+- C) 251
+- D) 248
 
 ---
 **✅ Correct Answer: C**
@@ -744,10 +744,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q804
 **A company has on-premises 172.16.0.0/12 network and AWS VPC 10.0.0.0/16. They connect via Direct Connect. On-premises machines need to resolve AWS private DNS names. What should they configure?**
 
-- **A)** Create a public Route 53 hosted zone
-- **B)** Route 53 Resolver Inbound Endpoint — allows on-premises DNS queries to be forwarded to Route 53 private zones
-- **C)** Add AWS DNS server to on-premises DNS
-- **D)** Enable VPC DNS hostnames only
+- A) Create a public Route 53 hosted zone
+- B) Route 53 Resolver Inbound Endpoint — allows on-premises DNS queries to be forwarded to Route 53 private zones
+- C) Add AWS DNS server to on-premises DNS
+- D) Enable VPC DNS hostnames only
 
 ---
 **✅ Correct Answer: B**
@@ -763,10 +763,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q805
 **A company uses VPC with private subnets. EC2 instances need to access S3 without internet. They use VPC Gateway Endpoint. After configuring the endpoint, EC2 still cannot access S3. What is likely missing?**
 
-- **A)** Security Group rule for S3
-- **B)** Route table entry for the S3 VPC endpoint in the private subnet's route table
-- **C)** IAM role on EC2
-- **D)** NACL rule for S3 CIDR
+- A) Security Group rule for S3
+- B) Route table entry for the S3 VPC endpoint in the private subnet's route table
+- C) IAM role on EC2
+- D) NACL rule for S3 CIDR
 
 ---
 **✅ Correct Answer: B**
@@ -1120,10 +1120,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q901
 **A company runs a 3-tier web application: web servers behind ALB, app servers, RDS MySQL. They experience a complete failure of us-east-1. To recover in us-west-2 (DR region), what should they use?**
 
-- **A)** Backup and restore (RPO: hours)
-- **B)** Pre-deployed warm standby in us-west-2 with RDS read replica (promotes on failover), ASG in us-west-2, Route 53 failover routing
-- **C)** Immediately launch new infrastructure from scratch in us-west-2
-- **D)** Call AWS Support for regional failover assistance
+- A) Backup and restore (RPO: hours)
+- B) Pre-deployed warm standby in us-west-2 with RDS read replica (promotes on failover), ASG in us-west-2, Route 53 failover routing
+- C) Immediately launch new infrastructure from scratch in us-west-2
+- D) Call AWS Support for regional failover assistance
 
 ---
 **✅ Correct Answer: B**
@@ -1139,10 +1139,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q902
 **A healthcare company stores patient data in AWS. They must comply with HIPAA. Which combination of services and configurations is required?**
 
-- **A)** Any AWS service, no special configuration needed
-- **B)** Use HIPAA-eligible services, enable encryption (at rest + transit), Business Associate Agreement (BAA) with AWS, CloudTrail for audit, VPC with private subnets
-- **C)** On-premises only; AWS is not HIPAA-compliant
-- **D)** Use only AWS GovCloud for HIPAA
+- A) Any AWS service, no special configuration needed
+- B) Use HIPAA-eligible services, enable encryption (at rest + transit), Business Associate Agreement (BAA) with AWS, CloudTrail for audit, VPC with private subnets
+- C) On-premises only; AWS is not HIPAA-compliant
+- D) Use only AWS GovCloud for HIPAA
 
 ---
 **✅ Correct Answer: B**
@@ -1159,10 +1159,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q903
 **An application receives file uploads. Files are processed by Lambda. Processing is idempotent but can fail. Failed files should be retried up to 5 times over 1 hour before moving to a DLQ. Which architecture achieves this?**
 
-- **A)** S3 → Lambda (direct) with Lambda retry
-- **B)** S3 → SQS (delay queue 12min between retries, maxReceiveCount=5) → Lambda → DLQ
-- **C)** S3 → Step Functions with retry logic
-- **D)** S3 → EventBridge → Lambda with Destinations
+- A) S3 → Lambda (direct) with Lambda retry
+- B) S3 → SQS (delay queue 12min between retries, maxReceiveCount=5) → Lambda → DLQ
+- C) S3 → Step Functions with retry logic
+- D) S3 → EventBridge → Lambda with Destinations
 
 ---
 **✅ Correct Answer: B**
@@ -1180,10 +1180,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q904
 **A company needs to migrate 200 TB of data from on-premises NAS to Amazon S3. They have 1 Gbps internet but need to complete in 2 weeks. Direct internet upload would take ~18 days. What should they use?**
 
-- **A)** Multiple simultaneous S3 multipart uploads via internet
-- **B)** AWS Snowball Edge (order 3 devices, each 80 TB) → load data → ship to AWS
-- **C)** AWS Direct Connect 10 Gbps temporary connection
-- **D)** S3 Transfer Acceleration
+- A) Multiple simultaneous S3 multipart uploads via internet
+- B) AWS Snowball Edge (order 3 devices, each 80 TB) → load data → ship to AWS
+- C) AWS Direct Connect 10 Gbps temporary connection
+- D) S3 Transfer Acceleration
 
 ---
 **✅ Correct Answer: B**
@@ -1199,10 +1199,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q905
 **A company wants to give an auditor read-only access to ALL services for security review. What is the BEST approach?**
 
-- **A)** Create an IAM user with AdministratorAccess and instruct auditor to only read
-- **B)** Create an IAM role with SecurityAudit + ReadOnlyAccess managed policies, let auditor assume the role with MFA required
-- **C)** Give auditor the root user credentials
-- **D)** Create an IAM user with ReadOnlyAccess and embed long-term credentials in auditor's config file
+- A) Create an IAM user with AdministratorAccess and instruct auditor to only read
+- B) Create an IAM role with SecurityAudit + ReadOnlyAccess managed policies, let auditor assume the role with MFA required
+- C) Give auditor the root user credentials
+- D) Create an IAM user with ReadOnlyAccess and embed long-term credentials in auditor's config file
 
 ---
 **✅ Correct Answer: B**
@@ -1219,10 +1219,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q906
 **A company's DynamoDB table has 10 million items. They need to implement a global search feature that finds items by any attribute (full-text search). DynamoDB doesn't support this natively. What should they add?**
 
-- **A)** Create a GSI for every attribute
-- **B)** Amazon OpenSearch Service — synchronize DynamoDB data via DynamoDB Streams → Lambda → OpenSearch
-- **C)** Amazon RDS with full-text indexes
-- **D)** Amazon Redshift for search queries
+- A) Create a GSI for every attribute
+- B) Amazon OpenSearch Service — synchronize DynamoDB data via DynamoDB Streams → Lambda → OpenSearch
+- C) Amazon RDS with full-text indexes
+- D) Amazon Redshift for search queries
 
 ---
 **✅ Correct Answer: B**
@@ -1238,10 +1238,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q907
 **A company serves ML models as APIs. Model inference takes 8 seconds. Users call the API synchronously and wait. Traffic = 100 RPS peak. What compute is BEST for model serving?**
 
-- **A)** Lambda (15-min timeout is sufficient)
-- **B)** EC2 GPU instances (g4dn) with Auto Scaling behind ALB
-- **C)** ECS Fargate containers behind ALB
-- **D)** AWS SageMaker Endpoints with Auto Scaling
+- A) Lambda (15-min timeout is sufficient)
+- B) EC2 GPU instances (g4dn) with Auto Scaling behind ALB
+- C) ECS Fargate containers behind ALB
+- D) AWS SageMaker Endpoints with Auto Scaling
 
 ---
 **✅ Correct Answer: D**
@@ -1259,10 +1259,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q908
 **A startup wants to build a mobile app with user authentication, backend APIs, and data storage. They want fully managed services with minimal operational overhead. What combination is MOST appropriate?**
 
-- **A)** EC2 + RDS + custom auth
-- **B)** AWS Amplify + Cognito (auth) + API Gateway + Lambda + DynamoDB
-- **C)** On-premises server + MongoDB
-- **D)** Elastic Beanstalk + MySQL
+- A) EC2 + RDS + custom auth
+- B) AWS Amplify + Cognito (auth) + API Gateway + Lambda + DynamoDB
+- C) On-premises server + MongoDB
+- D) Elastic Beanstalk + MySQL
 
 ---
 **✅ Correct Answer: B**
@@ -1279,10 +1279,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q909
 **A company has a Lambda function that runs every 5 minutes to check an external API and update DynamoDB. The function sometimes fails. They want automatic retry with exponential backoff. What should they use?**
 
-- **A)** Lambda with SQS trigger for scheduling
-- **B)** EventBridge Scheduler (cron: every 5 minutes) → Lambda → if fails → EventBridge Retry Policy with exponential backoff
-- **C)** Lambda can retry on its own via a loop
-- **D)** AWS Step Functions with wait state
+- A) Lambda with SQS trigger for scheduling
+- B) EventBridge Scheduler (cron: every 5 minutes) → Lambda → if fails → EventBridge Retry Policy with exponential backoff
+- C) Lambda can retry on its own via a loop
+- D) AWS Step Functions with wait state
 
 ---
 **✅ Correct Answer: B**
@@ -1297,10 +1297,10 @@ Maximum Savings hierarchy: RI 3yr All-Upfront > Savings Plans > RI 1yr > On-Dema
 ## Q910
 **A company's application needs to process 10,000 SQS messages per second. Each message processing takes 200ms. How many Lambda concurrent executions are needed?**
 
-- **A)** 10,000
-- **B)** 2,000 (10,000 msg/s × 0.2s per message)
-- **C)** 1,000
-- **D)** 5,000
+- A) 10,000
+- B) 2,000 (10,000 msg/s × 0.2s per message)
+- C) 1,000
+- D) 5,000
 
 ---
 **✅ Correct Answer: B**

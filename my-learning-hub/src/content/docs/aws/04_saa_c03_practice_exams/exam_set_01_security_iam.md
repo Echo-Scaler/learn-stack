@@ -20,10 +20,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q001
 **A company stores sensitive customer data in an S3 bucket. They want to ensure that all objects uploaded to the bucket must be encrypted at rest, and any upload attempt without encryption should be automatically rejected. Which S3 bucket policy condition should they use to enforce this requirement?**
 
-- **A)** `aws:SecureTransport`
-- **B)** `s3:x-amz-server-side-encryption`
-- **C)** `aws:RequestedRegion`
-- **D)** `s3:prefix`
+- A) `aws:SecureTransport`
+- B) `s3:x-amz-server-side-encryption`
+- C) `aws:RequestedRegion`
+- D) `s3:prefix`
 
 ---
 **✅ Correct Answer: B**
@@ -50,10 +50,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q002
 **A developer accidentally committed AWS access keys to a public GitHub repository. The keys belong to an IAM user with administrative access. What is the MOST critical immediate action that should be taken?**
 
-- **A)** Delete the GitHub repository immediately to prevent further exposure
-- **B)** Rotate (deactivate old and create new) the compromised access keys immediately
-- **C)** Enable MFA on the IAM user account as quickly as possible
-- **D)** Contact AWS Support to notify them of the incident
+- A) Delete the GitHub repository immediately to prevent further exposure
+- B) Rotate (deactivate old and create new) the compromised access keys immediately
+- C) Enable MFA on the IAM user account as quickly as possible
+- D) Contact AWS Support to notify them of the incident
 
 ---
 **✅ Correct Answer: B**
@@ -80,10 +80,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q003
 **A company has EC2 instances that need to read objects from an S3 bucket. The security team requires that no AWS credentials should be stored on the EC2 instances. Which solution meets this requirement with the LEAST operational overhead?**
 
-- **A)** Create an IAM user, generate access keys, and store them in environment variables on the EC2 instance
-- **B)** Create an IAM role with S3 read permissions and attach it to the EC2 instance as an instance profile
-- **C)** Store the access keys in AWS Secrets Manager and retrieve them in the application code at runtime
-- **D)** Create an IAM user and embed the credentials in the application's configuration file
+- A) Create an IAM user, generate access keys, and store them in environment variables on the EC2 instance
+- B) Create an IAM role with S3 read permissions and attach it to the EC2 instance as an instance profile
+- C) Store the access keys in AWS Secrets Manager and retrieve them in the application code at runtime
+- D) Create an IAM user and embed the credentials in the application's configuration file
 
 ---
 **✅ Correct Answer: B**
@@ -110,10 +110,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q004
 **A large enterprise has 50 AWS accounts managed under AWS Organizations. The security team wants to centrally enforce a policy that prevents any account from creating EC2 instances outside of the `ap-northeast-1` and `us-east-1` regions. Which approach BEST meets this requirement?**
 
-- **A)** Create an IAM Deny policy in each of the 50 accounts manually
-- **B)** Enable AWS Config in all accounts and create a rule to detect instances outside approved regions
-- **C)** Create a Service Control Policy (SCP) at the AWS Organizations root level with `aws:RequestedRegion` condition
-- **D)** Use AWS CloudTrail to monitor and alert when instances are launched in unapproved regions
+- A) Create an IAM Deny policy in each of the 50 accounts manually
+- B) Enable AWS Config in all accounts and create a rule to detect instances outside approved regions
+- C) Create a Service Control Policy (SCP) at the AWS Organizations root level with `aws:RequestedRegion` condition
+- D) Use AWS CloudTrail to monitor and alert when instances are launched in unapproved regions
 
 ---
 **✅ Correct Answer: C**
@@ -141,10 +141,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q005
 **A company wants to require MFA authentication specifically when users attempt to perform destructive actions like `ec2:TerminateInstances` and `s3:DeleteBucket`. Regular read-only operations should not require MFA. How should this be implemented?**
 
-- **A)** Enable MFA on the root AWS account only
-- **B)** Configure AWS Config to check MFA status before allowing API calls
-- **C)** Attach an IAM policy with a `Condition` block that uses `aws:MultiFactorAuthPresent: true` for specific destructive actions
-- **D)** Use AWS CloudTrail to audit MFA usage and send alerts when non-MFA actions occur
+- A) Enable MFA on the root AWS account only
+- B) Configure AWS Config to check MFA status before allowing API calls
+- C) Attach an IAM policy with a `Condition` block that uses `aws:MultiFactorAuthPresent: true` for specific destructive actions
+- D) Use AWS CloudTrail to audit MFA usage and send alerts when non-MFA actions occur
 
 ---
 **✅ Correct Answer: C**
@@ -181,10 +181,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q006
 **A financial company needs a dedicated private network connection from their on-premises data center to AWS. They require consistent network performance with low latency, high bandwidth (10 Gbps), and the connection must NOT use the public internet. Which service should they choose?**
 
-- **A)** AWS Site-to-Site VPN over the internet
-- **B)** AWS Direct Connect with a dedicated hosted connection
-- **C)** AWS Transit Gateway with VPN attachment
-- **D)** VPC Peering with on-premises network
+- A) AWS Site-to-Site VPN over the internet
+- B) AWS Direct Connect with a dedicated hosted connection
+- C) AWS Transit Gateway with VPN attachment
+- D) VPC Peering with on-premises network
 
 ---
 **✅ Correct Answer: B**
@@ -212,10 +212,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q007
 **An application on EC2 in a private subnet needs to access DynamoDB. The company's security policy strictly prohibits any traffic from traversing the public internet. The solution must be cost-effective. What is the BEST solution?**
 
-- **A)** Set up a NAT Gateway in a public subnet and configure the route table
-- **B)** Create a VPC Gateway Endpoint for DynamoDB
-- **C)** Create a VPC Interface Endpoint (PrivateLink) for DynamoDB
-- **D)** Attach an Internet Gateway to the private subnet
+- A) Set up a NAT Gateway in a public subnet and configure the route table
+- B) Create a VPC Gateway Endpoint for DynamoDB
+- C) Create a VPC Interface Endpoint (PrivateLink) for DynamoDB
+- D) Attach an Internet Gateway to the private subnet
 
 ---
 **✅ Correct Answer: B**
@@ -244,10 +244,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q008
 **A company needs to maintain a complete audit trail of all API calls made within their AWS account. They need to know WHO made a call, WHEN, from WHICH IP address, and WHAT resources were affected. Which AWS service provides this capability?**
 
-- **A)** Amazon CloudWatch Metrics and Dashboards
-- **B)** AWS Config with configuration history
-- **C)** AWS CloudTrail with CloudTrail Lake
-- **D)** Amazon GuardDuty threat intelligence
+- A) Amazon CloudWatch Metrics and Dashboards
+- B) AWS Config with configuration history
+- C) AWS CloudTrail with CloudTrail Lake
+- D) Amazon GuardDuty threat intelligence
 
 ---
 **✅ Correct Answer: C**
@@ -281,10 +281,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q009
 **A company recently discovered that their S3 bucket containing sensitive PII (Personally Identifiable Information) data was inadvertently made public. They want to implement an automated solution to detect future S3 misconfiguration and identify sensitive data exposure across all buckets. Which service should they primarily use?**
 
-- **A)** AWS Shield Advanced for data protection
-- **B)** Amazon Macie for automated sensitive data discovery and security assessment
-- **C)** AWS WAF to block unauthorized S3 access
-- **D)** Amazon GuardDuty for infrastructure threat detection
+- A) AWS Shield Advanced for data protection
+- B) Amazon Macie for automated sensitive data discovery and security assessment
+- C) AWS WAF to block unauthorized S3 access
+- D) Amazon GuardDuty for infrastructure threat detection
 
 ---
 **✅ Correct Answer: B**
@@ -316,10 +316,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q010
 **A company needs to store database passwords, API keys, and TLS certificates securely. The passwords must be automatically rotated every 30 days for their RDS MySQL database, and the application should always retrieve the current valid password. Which AWS service BEST meets these requirements?**
 
-- **A)** AWS Systems Manager Parameter Store (Standard tier)
-- **B)** AWS Secrets Manager with built-in RDS rotation
-- **C)** AWS Key Management Service (KMS)
-- **D)** Store in an encrypted S3 bucket with server-side encryption
+- A) AWS Systems Manager Parameter Store (Standard tier)
+- B) AWS Secrets Manager with built-in RDS rotation
+- C) AWS Key Management Service (KMS)
+- D) Store in an encrypted S3 bucket with server-side encryption
 
 ---
 **✅ Correct Answer: B**
@@ -352,10 +352,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q011
 **A company wants to proactively identify software vulnerabilities (CVEs) in their EC2 instances and Docker images stored in Amazon ECR before deploying to production. The solution should work continuously and automatically. Which service should they use?**
 
-- **A)** AWS Shield Advanced vulnerability scanning
-- **B)** Amazon Inspector automated vulnerability management
-- **C)** Amazon GuardDuty malware protection
-- **D)** AWS Trusted Advisor security checks
+- A) AWS Shield Advanced vulnerability scanning
+- B) Amazon Inspector automated vulnerability management
+- C) Amazon GuardDuty malware protection
+- D) AWS Trusted Advisor security checks
 
 ---
 **✅ Correct Answer: B**
@@ -393,10 +393,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q012
 **A company hosts a web application behind an Application Load Balancer. They want to protect the application from common web attacks including SQL injection, cross-site scripting (XSS), and malicious bots. The solution should be able to block specific IP addresses and set rate limits. Which service should they deploy?**
 
-- **A)** AWS Shield Standard (free tier) for all attack types
-- **B)** AWS Network Firewall for Layer 7 protection
-- **C)** AWS WAF (Web Application Firewall) with managed rule groups
-- **D)** VPC Security Groups with custom rules
+- A) AWS Shield Standard (free tier) for all attack types
+- B) AWS Network Firewall for Layer 7 protection
+- C) AWS WAF (Web Application Firewall) with managed rule groups
+- D) VPC Security Groups with custom rules
 
 ---
 **✅ Correct Answer: C**
@@ -430,10 +430,10 @@ description: "ဖတ်နည်းညွှန်ကြားချက်:"
 ## Q013
 **An IAM user is a member of two IAM groups. Group-A has an attached policy with `Allow` on `s3:GetObject`. Group-B has an attached policy with an explicit `Deny` on `s3:GetObject`. Additionally, the user has an inline policy with `Allow` on `s3:GetObject`. What is the EFFECTIVE permission for this user on `s3:GetObject`?**
 
-- **A)** Allow — because multiple Allow policies override a single Deny
-- **B)** Deny — because explicit Deny always takes precedence over Allow regardless of source
-- **C)** Allow — because inline policies have higher priority than group policies
-- **D)** It depends on which group policy was evaluated first by IAM
+- A) Allow — because multiple Allow policies override a single Deny
+- B) Deny — because explicit Deny always takes precedence over Allow regardless of source
+- C) Allow — because inline policies have higher priority than group policies
+- D) It depends on which group policy was evaluated first by IAM
 
 ---
 **✅ Correct Answer: B**
@@ -467,10 +467,10 @@ IAM Policy Evaluation = **Deny > Allow > Implicit Deny**
 ## Q014
 **A company wants to use their own encryption keys to encrypt data stored in AWS services (S3, RDS, EBS), but they want AWS to manage the cryptographic operations and key storage. They need full control over key rotation policy and key usage auditing. Which KMS key type should they use?**
 
-- **A)** AWS Owned Keys (free, AWS fully manages)
-- **B)** AWS Managed Keys (aws/s3, aws/rds — AWS manages automatically)
-- **C)** Customer Managed Keys (CMK — customer creates and controls)
-- **D)** AWS CloudHSM hardware keys
+- A) AWS Owned Keys (free, AWS fully manages)
+- B) AWS Managed Keys (aws/s3, aws/rds — AWS manages automatically)
+- C) Customer Managed Keys (CMK — customer creates and controls)
+- D) AWS CloudHSM hardware keys
 
 ---
 **✅ Correct Answer: C**
@@ -508,10 +508,10 @@ IAM Policy Evaluation = **Deny > Allow > Implicit Deny**
 ## Q015
 **A company in Account A wants to grant access to their S3 bucket for an application running in Account B. The solution should not require creating IAM users or sharing credentials between accounts. What is the MOST secure approach?**
 
-- **A)** Make the S3 bucket publicly accessible and share the bucket URL
-- **B)** Create an IAM user in Account A and share the access key with the Account B team
-- **C)** Add a bucket policy in Account A granting access to Account B's IAM role ARN, and create a policy in Account B allowing `sts:AssumeRole`
-- **D)** Generate a pre-signed URL in Account A and share it with Account B
+- A) Make the S3 bucket publicly accessible and share the bucket URL
+- B) Create an IAM user in Account A and share the access key with the Account B team
+- C) Add a bucket policy in Account A granting access to Account B's IAM role ARN, and create a policy in Account B allowing `sts:AssumeRole`
+- D) Generate a pre-signed URL in Account A and share it with Account B
 
 ---
 **✅ Correct Answer: C**
@@ -544,10 +544,10 @@ IAM Policy Evaluation = **Deny > Allow > Implicit Deny**
 ## Q016
 **A company enabled Amazon GuardDuty in their AWS account. GuardDuty detected a finding: `UnauthorizedAccess:EC2/SSHBruteForce`. The security team wants to automatically isolate the affected EC2 instance when this type of finding is triggered. Which automation approach is BEST?**
 
-- **A)** Manually check GuardDuty every hour and take action if needed
-- **B)** Configure GuardDuty to automatically terminate the EC2 instance
-- **C)** Create an Amazon EventBridge rule triggered by GuardDuty findings that invokes a Lambda function to modify the instance's Security Group
-- **D)** Enable AWS Config auto-remediation for GuardDuty findings
+- A) Manually check GuardDuty every hour and take action if needed
+- B) Configure GuardDuty to automatically terminate the EC2 instance
+- C) Create an Amazon EventBridge rule triggered by GuardDuty findings that invokes a Lambda function to modify the instance's Security Group
+- D) Enable AWS Config auto-remediation for GuardDuty findings
 
 ---
 **✅ Correct Answer: C**
@@ -579,10 +579,10 @@ IAM Policy Evaluation = **Deny > Allow > Implicit Deny**
 ## Q017
 **An organization needs to enforce that ALL IAM users in their AWS account must have MFA enabled before they can perform any actions (other than setting up MFA themselves). Which implementation approach correctly achieves this?**
 
-- **A)** Enable MFA in the IAM console settings to require MFA for all users globally
-- **B)** Attach a policy to all users or a group that `Deny`s all actions when `aws:MultiFactorAuthPresent` is `false`, with an exception allowing MFA setup actions
-- **C)** Use AWS Config to audit users without MFA and send SNS notifications
-- **D)** Create an SCP to require MFA at the AWS Organizations level
+- A) Enable MFA in the IAM console settings to require MFA for all users globally
+- B) Attach a policy to all users or a group that `Deny`s all actions when `aws:MultiFactorAuthPresent` is `false`, with an exception allowing MFA setup actions
+- C) Use AWS Config to audit users without MFA and send SNS notifications
+- D) Create an SCP to require MFA at the AWS Organizations level
 
 ---
 **✅ Correct Answer: B**
@@ -626,10 +626,10 @@ Key: `BoolIfExists` ကို use ဖြစ်ပြီး (key absent ဖြစ
 ## Q018
 **A company uses Microsoft Azure Active Directory (Azure AD) as their identity provider with SAML 2.0 protocol. They want employees to use their existing Azure AD credentials to access multiple AWS accounts without creating separate IAM users in each account. Which solution meets these requirements?**
 
-- **A)** Create an IAM user for each employee in every AWS account they need
-- **B)** Configure AWS IAM Identity Center (SSO) with Azure AD as the external identity provider
-- **C)** Set up Amazon Cognito User Pools with Azure AD federation
-- **D)** Use AWS Directory Service for Microsoft Active Directory (Managed Microsoft AD)
+- A) Create an IAM user for each employee in every AWS account they need
+- B) Configure AWS IAM Identity Center (SSO) with Azure AD as the external identity provider
+- C) Set up Amazon Cognito User Pools with Azure AD federation
+- D) Use AWS Directory Service for Microsoft Active Directory (Managed Microsoft AD)
 
 ---
 **✅ Correct Answer: B**
@@ -663,10 +663,10 @@ Key: `BoolIfExists` ကို use ဖြစ်ပြီး (key absent ဖြစ
 ## Q019
 **A company has EC2 instances in private subnets that need to download operating system patches and software updates from the internet. At the same time, these instances must NOT be directly reachable from the internet. What should be configured in the VPC?**
 
-- **A)** Attach an Internet Gateway directly to the private subnet's route table
-- **B)** Deploy a NAT Gateway in a public subnet and add a route `0.0.0.0/0 → NAT Gateway` in the private subnet's route table
-- **C)** Set up VPC Peering with an internet-connected VPC
-- **D)** Assign Elastic IP addresses to each private instance
+- A) Attach an Internet Gateway directly to the private subnet's route table
+- B) Deploy a NAT Gateway in a public subnet and add a route `0.0.0.0/0 → NAT Gateway` in the private subnet's route table
+- C) Set up VPC Peering with an internet-connected VPC
+- D) Assign Elastic IP addresses to each private instance
 
 ---
 **✅ Correct Answer: B**
@@ -700,10 +700,10 @@ Key: `BoolIfExists` ကို use ဖြစ်ပြီး (key absent ဖြစ
 ## Q020
 **A company uses AWS Organizations. Their security team needs to ensure that developers in member accounts cannot disable AWS CloudTrail logging under any circumstances, even if they have administrator access to their account. Which control achieves this?**
 
-- **A)** IAM policy in each account denying `cloudtrail:StopLogging`
-- **B)** Create an SCP at the organization root with a `Deny` on `cloudtrail:StopLogging` and `cloudtrail:DeleteTrail`
-- **C)** Enable CloudTrail log file validation to detect tampering
-- **D)** Configure AWS Config rule `cloud-trail-enabled` with auto-remediation
+- A) IAM policy in each account denying `cloudtrail:StopLogging`
+- B) Create an SCP at the organization root with a `Deny` on `cloudtrail:StopLogging` and `cloudtrail:DeleteTrail`
+- C) Enable CloudTrail log file validation to detect tampering
+- D) Configure AWS Config rule `cloud-trail-enabled` with auto-remediation
 
 ---
 **✅ Correct Answer: B**
@@ -739,10 +739,10 @@ SCP = Guardrail (preventive) vs Config = Detective control
 ## Q021
 **A healthcare company stores patient records in Amazon S3. They must ensure data is encrypted both during transmission AND when stored at rest, to comply with HIPAA regulations. Which combination of configurations achieves BOTH requirements?**
 
-- **A)** Enable S3 Versioning and configure Server-Side Encryption (SSE-S3)
-- **B)** Configure an S3 bucket policy that denies requests where `aws:SecureTransport` is `false`, AND enable default S3 encryption (SSE-KMS)
-- **C)** Enable S3 Transfer Acceleration and configure cross-region replication with encryption
-- **D)** Use S3 Intelligent-Tiering with encryption enabled on individual objects
+- A) Enable S3 Versioning and configure Server-Side Encryption (SSE-S3)
+- B) Configure an S3 bucket policy that denies requests where `aws:SecureTransport` is `false`, AND enable default S3 encryption (SSE-KMS)
+- C) Enable S3 Transfer Acceleration and configure cross-region replication with encryption
+- D) Use S3 Intelligent-Tiering with encryption enabled on individual objects
 
 ---
 **✅ Correct Answer: B**
@@ -779,10 +779,10 @@ SCP = Guardrail (preventive) vs Config = Detective control
 ## Q022
 **A company exposes REST APIs through Amazon API Gateway backed by Lambda functions. They are concerned about API abuse, DDoS attacks, and SQL injection attempts in API payloads. What is the MOST comprehensive defense strategy?**
 
-- **A)** Configure only AWS Shield Standard (free tier) on API Gateway
-- **B)** Deploy AWS WAF with managed rule groups attached to API Gateway, configure API Gateway throttling, and enable AWS Shield Advanced
-- **C)** Use Network ACLs and Security Groups to filter API traffic
-- **D)** Set Lambda concurrency limits to handle traffic spikes
+- A) Configure only AWS Shield Standard (free tier) on API Gateway
+- B) Deploy AWS WAF with managed rule groups attached to API Gateway, configure API Gateway throttling, and enable AWS Shield Advanced
+- C) Use Network ACLs and Security Groups to filter API traffic
+- D) Set Lambda concurrency limits to handle traffic spikes
 
 ---
 **✅ Correct Answer: B**
@@ -814,10 +814,10 @@ API protection layers: **WAF (L7) + Throttling (rate) + Shield (DDoS)** = compre
 ## Q023
 **A company uses AWS KMS Customer Managed Keys (CMK) to encrypt S3 data. They want to ensure the key material is automatically refreshed annually without disrupting access to existing encrypted data and without changing the Key ID or ARN. What should they configure?**
 
-- **A)** Delete the current CMK and create a new one annually
-- **B)** Enable automatic key rotation on the CMK in KMS
-- **C)** Switch to an AWS Managed Key which rotates automatically more frequently
-- **D)** Manually re-encrypt all S3 data with a new key every year
+- A) Delete the current CMK and create a new one annually
+- B) Enable automatic key rotation on the CMK in KMS
+- C) Switch to an AWS Managed Key which rotates automatically more frequently
+- D) Manually re-encrypt all S3 data with a new key every year
 
 ---
 **✅ Correct Answer: B**
@@ -852,10 +852,10 @@ New data → New key material encrypt
 ## Q024
 **A financial institution must comply with PCI-DSS regulations requiring that encryption keys be managed in dedicated hardware that is under their SOLE control, with NO possibility of AWS personnel accessing the keys. Which service meets this requirement?**
 
-- **A)** AWS KMS with Customer Managed Keys (CMK)
-- **B)** AWS CloudHSM with customer-managed cluster
-- **C)** AWS Secrets Manager with KMS encryption
-- **D)** S3 Server-Side Encryption with Customer-Provided Keys (SSE-C)
+- A) AWS KMS with Customer Managed Keys (CMK)
+- B) AWS CloudHSM with customer-managed cluster
+- C) AWS Secrets Manager with KMS encryption
+- D) S3 Server-Side Encryption with Customer-Provided Keys (SSE-C)
 
 ---
 **✅ Correct Answer: B**
@@ -894,10 +894,10 @@ New data → New key material encrypt
 ## Q025
 **A company stores sensitive audit logs in S3 for 7 years to comply with financial regulations. They must ensure that logs cannot be deleted or modified during this period — not even by the AWS account root user or administrators. Which S3 feature should they implement?**
 
-- **A)** Enable S3 Versioning to preserve previous versions
-- **B)** Configure an S3 bucket policy to `Deny` the `s3:DeleteObject` action
-- **C)** Enable S3 Object Lock in `Compliance` mode with a 7-year retention period
-- **D)** Enable MFA Delete on the S3 bucket
+- A) Enable S3 Versioning to preserve previous versions
+- B) Configure an S3 bucket policy to `Deny` the `s3:DeleteObject` action
+- C) Enable S3 Object Lock in `Compliance` mode with a 7-year retention period
+- D) Enable MFA Delete on the S3 bucket
 
 ---
 **✅ Correct Answer: C**
@@ -929,10 +929,10 @@ New data → New key material encrypt
 ## Q026
 **An IAM role in Account A (development account) needs to access an S3 bucket in Account B (production account). The development team should not have permanent access — only temporary credentials should be used. Which configuration achieves this cross-account access?**
 
-- **A)** Create an IAM user in Account B and give the credentials to the development team in Account A
-- **B)** In Account B: Create a role with a trust policy allowing Account A. In Account A: Create a policy allowing the principal to call `sts:AssumeRole` targeting the Account B role ARN
-- **C)** Set up VPC Peering between Account A and Account B VPCs
-- **D)** Use AWS Organizations to merge Account A and Account B into one account
+- A) Create an IAM user in Account B and give the credentials to the development team in Account A
+- B) In Account B: Create a role with a trust policy allowing Account A. In Account A: Create a policy allowing the principal to call `sts:AssumeRole` targeting the Account B role ARN
+- C) Set up VPC Peering between Account A and Account B VPCs
+- D) Use AWS Organizations to merge Account A and Account B into one account
 
 ---
 **✅ Correct Answer: B**
@@ -971,10 +971,10 @@ Temporary credentials → audit trail in CloudTrail (who assumed role, when, fro
 ## Q027
 **A company needs to track configuration changes to their AWS resources over time and automatically check whether resources comply with their security policies. For example, they want to detect if an S3 bucket becomes publicly accessible or if a Security Group allows unrestricted SSH access. Which service provides these capabilities?**
 
-- **A)** AWS CloudTrail for API call monitoring
-- **B)** AWS Config with managed Config Rules
-- **C)** Amazon CloudWatch Events for resource monitoring
-- **D)** AWS Trusted Advisor for best practice checks
+- A) AWS CloudTrail for API call monitoring
+- B) AWS Config with managed Config Rules
+- C) Amazon CloudWatch Events for resource monitoring
+- D) AWS Trusted Advisor for best practice checks
 
 ---
 **✅ Correct Answer: B**
@@ -1011,10 +1011,10 @@ Temporary credentials → audit trail in CloudTrail (who assumed role, when, fro
 ## Q028
 **A company's e-commerce website experiences bot attacks and credential stuffing attempts. Attackers use automated scripts to try thousands of username/password combinations on the login page. The application runs behind an ALB. Which solution BEST addresses this?**
 
-- **A)** Increase EC2 instance size to handle the additional load from bot traffic
-- **B)** Deploy AWS WAF with the Bot Control managed rule group and rate-based rules attached to the ALB
-- **C)** Enable AWS Shield Advanced on the ALB
-- **D)** Add more EC2 instances to the Auto Scaling group
+- A) Increase EC2 instance size to handle the additional load from bot traffic
+- B) Deploy AWS WAF with the Bot Control managed rule group and rate-based rules attached to the ALB
+- C) Enable AWS Shield Advanced on the ALB
+- D) Add more EC2 instances to the Auto Scaling group
 
 ---
 **✅ Correct Answer: B**
@@ -1045,10 +1045,10 @@ Temporary credentials → audit trail in CloudTrail (who assumed role, when, fro
 ## Q029
 **A company uses AWS Organizations with 30 member accounts. Due to data sovereignty regulations, ALL resources must be created only in `ap-northeast-1` (Tokyo) and `ap-southeast-1` (Singapore) regions. How should the company enforce this restriction across all accounts?**
 
-- **A)** Create IAM policies with region conditions in each of the 30 accounts separately
-- **B)** Create an SCP at the AWS Organizations root or OU level using `aws:RequestedRegion` condition to deny all actions outside the two approved regions
-- **C)** Configure VPC endpoints in only the approved regions
-- **D)** Enable AWS Config rules to detect resources in unapproved regions
+- A) Create IAM policies with region conditions in each of the 30 accounts separately
+- B) Create an SCP at the AWS Organizations root or OU level using `aws:RequestedRegion` condition to deny all actions outside the two approved regions
+- C) Configure VPC endpoints in only the approved regions
+- D) Enable AWS Config rules to detect resources in unapproved regions
 
 ---
 **✅ Correct Answer: B**
@@ -1089,10 +1089,10 @@ Pattern: `StringNotEquals` → deny all regions NOT in the approved list
 ## Q030
 **A company wants to implement defense-in-depth security for their web application VPC. The architect wants multiple security layers at different levels. Which combination represents the MOST comprehensive defense-in-depth strategy?**
 
-- **A)** Security Groups on each EC2 instance with strict rules
-- **B)** Network ACLs on subnets with explicit deny rules
-- **C)** Security Groups (instance-level, stateful) + Network ACLs (subnet-level, stateless) + AWS WAF (application-level) + AWS Shield (DDoS protection)
-- **D)** AWS WAF only, as it provides the most advanced protection
+- A) Security Groups on each EC2 instance with strict rules
+- B) Network ACLs on subnets with explicit deny rules
+- C) Security Groups (instance-level, stateful) + Network ACLs (subnet-level, stateless) + AWS WAF (application-level) + AWS Shield (DDoS protection)
+- D) AWS WAF only, as it provides the most advanced protection
 
 ---
 **✅ Correct Answer: C**
@@ -1138,10 +1138,10 @@ SG vs NACL:
 ## Q031
 **A company uses Amazon Cognito for their consumer mobile app. They want users to log in using their existing Google accounts. After authentication, users should receive temporary AWS credentials to directly access their personal S3 folder. Which Cognito components achieve this?**
 
-- **A)** Cognito User Pool only, with built-in username/password authentication
-- **B)** Cognito User Pool with Google as a social identity provider + Cognito Identity Pool to exchange tokens for AWS credentials
-- **C)** IAM Identity Center configured with Google as IdP
-- **D)** Amazon Cognito Sync for data synchronization
+- A) Cognito User Pool only, with built-in username/password authentication
+- B) Cognito User Pool with Google as a social identity provider + Cognito Identity Pool to exchange tokens for AWS credentials
+- C) IAM Identity Center configured with Google as IdP
+- D) Amazon Cognito Sync for data synchronization
 
 ---
 **✅ Correct Answer: B**
@@ -1172,10 +1172,10 @@ SG vs NACL:
 ## Q032
 **A company's EC2 instances in a private subnet need to access S3 and DynamoDB without internet connectivity. They want to minimize costs. Which VPC endpoint types should they use for each service?**
 
-- **A)** Interface Endpoints (PrivateLink) for both S3 and DynamoDB — consistent approach
-- **B)** Gateway Endpoints for both S3 and DynamoDB — free of charge
-- **C)** Interface Endpoint for S3, Gateway Endpoint for DynamoDB
-- **D)** NAT Gateway for both services — simple setup
+- A) Interface Endpoints (PrivateLink) for both S3 and DynamoDB — consistent approach
+- B) Gateway Endpoints for both S3 and DynamoDB — free of charge
+- C) Interface Endpoint for S3, Gateway Endpoint for DynamoDB
+- D) NAT Gateway for both services — simple setup
 
 ---
 **✅ Correct Answer: B**
@@ -1207,10 +1207,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q033
 **A security team requires that all RDS database passwords be automatically rotated every 90 days. The application should seamlessly use the latest password without code changes. The solution should require minimal custom development. Which approach BEST meets these requirements?**
 
-- **A)** Write a Lambda function that rotates the password every 90 days using AWS EventBridge scheduler
-- **B)** Use AWS Secrets Manager with the built-in rotation schedule configured for RDS credentials
-- **C)** Store passwords in Parameter Store SecureString and rotate manually every 90 days
-- **D)** Update the RDS password manually and redeploy the application with the new value
+- A) Write a Lambda function that rotates the password every 90 days using AWS EventBridge scheduler
+- B) Use AWS Secrets Manager with the built-in rotation schedule configured for RDS credentials
+- C) Store passwords in Parameter Store SecureString and rotate manually every 90 days
+- D) Update the RDS password manually and redeploy the application with the new value
 
 ---
 **✅ Correct Answer: B**
@@ -1239,10 +1239,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q034
 **A company discovers through a security audit that several S3 buckets have `Block Public Access` disabled. They want to prevent ALL S3 buckets from being made public across their entire AWS account — current and future buckets — with a single configuration. What should they do?**
 
-- **A)** Add a bucket policy to every S3 bucket denying public access
-- **B)** Enable `Block Public Access` settings at the **AWS Account level** for S3
-- **C)** Use AWS Config rule `s3-bucket-public-read-prohibited` with auto-remediation
-- **D)** Set IAM policies to deny `s3:PutBucketPolicy` for all users
+- A) Add a bucket policy to every S3 bucket denying public access
+- B) Enable `Block Public Access` settings at the **AWS Account level** for S3
+- C) Use AWS Config rule `s3-bucket-public-read-prohibited` with auto-remediation
+- D) Set IAM policies to deny `s3:PutBucketPolicy` for all users
 
 ---
 **✅ Correct Answer: B**
@@ -1271,10 +1271,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q035
 **A company uses AWS Config to monitor their resources. They want automatic remediation when Config detects that an S3 bucket has public read access enabled. The remediation should remove public access without manual intervention. What should they configure?**
 
-- **A)** CloudWatch alarm triggered SNS to notify the team
-- **B)** AWS Config Rule + Automatic Remediation action using an SSM Automation document (`AWS-DisableS3BucketPublicReadWrite`)
-- **C)** GuardDuty finding + Lambda function
-- **D)** Daily CloudTrail log analysis script
+- A) CloudWatch alarm triggered SNS to notify the team
+- B) AWS Config Rule + Automatic Remediation action using an SSM Automation document (`AWS-DisableS3BucketPublicReadWrite`)
+- C) GuardDuty finding + Lambda function
+- D) Daily CloudTrail log analysis script
 
 ---
 **✅ Correct Answer: B**
@@ -1302,10 +1302,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q036
 **A security audit reveals that multiple Lambda functions share a single IAM execution role with broad permissions (`*:*`). What is the MOST appropriate remediation using the principle of least privilege?**
 
-- **A)** Keep the shared role but add permission boundaries to limit it
-- **B)** Create a separate, minimal IAM execution role for each Lambda function containing only the specific permissions that function requires
-- **C)** Disable IAM authentication for Lambda and use resource-based policies instead
-- **D)** Add explicit Deny statements to the shared role for services not needed
+- A) Keep the shared role but add permission boundaries to limit it
+- B) Create a separate, minimal IAM execution role for each Lambda function containing only the specific permissions that function requires
+- C) Disable IAM authentication for Lambda and use resource-based policies instead
+- D) Add explicit Deny statements to the shared role for services not needed
 
 ---
 **✅ Correct Answer: B**
@@ -1333,10 +1333,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q037
 **A company has a mobile application with millions of users. Users authenticate through a third-party SAML 2.0 identity provider. After authentication, users need temporary AWS credentials to upload photos to their personal S3 prefix. Which AWS service combination supports this mobile use case?**
 
-- **A)** Create one IAM user per mobile app user
-- **B)** AWS STS `AssumeRoleWithSAML` directly from mobile devices
-- **C)** Amazon Cognito Identity Pools configured with SAML IdP federation, providing temporary credentials per user
-- **D)** IAM Identity Center with SAML 2.0 integration
+- A) Create one IAM user per mobile app user
+- B) AWS STS `AssumeRoleWithSAML` directly from mobile devices
+- C) Amazon Cognito Identity Pools configured with SAML IdP federation, providing temporary credentials per user
+- D) IAM Identity Center with SAML 2.0 integration
 
 ---
 **✅ Correct Answer: C**
@@ -1365,10 +1365,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q038
 **A company's AWS account uses root user credentials occasionally. The security team wants to receive an immediate alert (within minutes) whenever the root user signs into the AWS Management Console. What is the MOST automated and reliable setup?**
 
-- **A)** Review CloudTrail logs daily for root user activity
-- **B)** Enable root user sign-in event in CloudTrail → send to CloudWatch Logs → create metric filter for root ConsoleLogin → CloudWatch Alarm → SNS email notification
-- **C)** Enable GuardDuty and wait for root user findings
-- **D)** Set up daily AWS Config rules to check for root user access
+- A) Review CloudTrail logs daily for root user activity
+- B) Enable root user sign-in event in CloudTrail → send to CloudWatch Logs → create metric filter for root ConsoleLogin → CloudWatch Alarm → SNS email notification
+- C) Enable GuardDuty and wait for root user findings
+- D) Set up daily AWS Config rules to check for root user access
 
 ---
 **✅ Correct Answer: B**
@@ -1398,10 +1398,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q039
 **A company is building a 3-tier web application on AWS. The database tier (RDS) should only accept connections from the application tier (EC2 instances in an Auto Scaling group). As instances scale in and out, the database security group should automatically accommodate new instances without manual updates. What is the BEST security configuration?**
 
-- **A)** Place RDS in a public subnet with security group allowing port 3306 from `0.0.0.0/0`
-- **B)** Place RDS in a private subnet with security group allowing port 3306 only from the application tier's Security Group ID (not IP addresses)
-- **C)** Enable RDS encryption and place in a public subnet
-- **D)** Create a NACL rule on the RDS subnet allowing traffic from app EC2 IP addresses
+- A) Place RDS in a public subnet with security group allowing port 3306 from `0.0.0.0/0`
+- B) Place RDS in a private subnet with security group allowing port 3306 only from the application tier's Security Group ID (not IP addresses)
+- C) Enable RDS encryption and place in a public subnet
+- D) Create a NACL rule on the RDS subnet allowing traffic from app EC2 IP addresses
 
 ---
 **✅ Correct Answer: B**
@@ -1429,10 +1429,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q040
 **A company is implementing the AWS Well-Architected Framework Security Pillar. They want to use the "least privilege" principle for all human users accessing the AWS console. Which THREE practices should they implement? (Select TWO in this question)**
 
-- **A)** Grant `AdministratorAccess` to all developers for flexibility
-- **B)** Use IAM roles with time-limited sessions instead of long-lived IAM user credentials
-- **C)** Implement attribute-based access control (ABAC) using IAM tags to scope permissions
-- **D)** Share a single admin IAM user across the entire team
+- A) Grant `AdministratorAccess` to all developers for flexibility
+- B) Use IAM roles with time-limited sessions instead of long-lived IAM user credentials
+- C) Implement attribute-based access control (ABAC) using IAM tags to scope permissions
+- D) Share a single admin IAM user across the entire team
 
 ---
 **✅ Correct Answer: B and C**
@@ -1463,10 +1463,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q041
 **A web application is hosted on EC2 instances behind a CloudFront distribution. The security team wants to protect against both network-level DDoS attacks AND application-layer attacks. They also want 24/7 DDoS response support from AWS specialists. Which solution meets all requirements?**
 
-- **A)** AWS WAF alone is sufficient for all attack types
-- **B)** AWS Shield Standard (free) provides comprehensive protection automatically
-- **C)** AWS Shield Advanced + AWS WAF + Amazon CloudFront
-- **D)** Network ACLs + Security Groups for comprehensive protection
+- A) AWS WAF alone is sufficient for all attack types
+- B) AWS Shield Standard (free) provides comprehensive protection automatically
+- C) AWS Shield Advanced + AWS WAF + Amazon CloudFront
+- D) Network ACLs + Security Groups for comprehensive protection
 
 ---
 **✅ Correct Answer: C**
@@ -1494,10 +1494,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q042
 **A company wants to ensure that all new EBS volumes attached to EC2 instances are automatically encrypted. They don't want to rely on developers remembering to enable encryption. What is the SIMPLEST enforcement mechanism?**
 
-- **A)** Create an IAM policy denying `ec2:CreateVolume` when encryption is not specified
-- **B)** Enable `EBS encryption by default` in the EC2 account settings for each region
-- **C)** Create an AWS Config rule to detect unencrypted EBS volumes and send alerts
-- **D)** Add a CloudFormation guard to enforce encryption in all templates
+- A) Create an IAM policy denying `ec2:CreateVolume` when encryption is not specified
+- B) Enable `EBS encryption by default` in the EC2 account settings for each region
+- C) Create an AWS Config rule to detect unencrypted EBS volumes and send alerts
+- D) Add a CloudFormation guard to enforce encryption in all templates
 
 ---
 **✅ Correct Answer: B**
@@ -1525,10 +1525,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q043
 **A company uses API Gateway to expose REST APIs for their mobile application. Users authenticate with Amazon Cognito User Pools. After login, users receive a JWT (JSON Web Token). How should they configure API Gateway to validate these JWT tokens on every API request?**
 
-- **A)** Use API Gateway IAM Authorization (AWS Signature V4)
-- **B)** Create a Lambda Authorizer function that validates JWT tokens manually
-- **C)** Configure a Cognito User Pool Authorizer on the API Gateway
-- **D)** Use API Gateway API Keys for authentication
+- A) Use API Gateway IAM Authorization (AWS Signature V4)
+- B) Create a Lambda Authorizer function that validates JWT tokens manually
+- C) Configure a Cognito User Pool Authorizer on the API Gateway
+- D) Use API Gateway API Keys for authentication
 
 ---
 **✅ Correct Answer: C**
@@ -1557,10 +1557,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q044
 **A compliance regulation requires audit logs to be retained for exactly 7 years and must be immutable — they cannot be deleted, modified, or overwritten by any party, including AWS administrators and account root users. Which S3 configuration ensures this?**
 
-- **A)** Enable S3 Versioning with MFA Delete enabled on the bucket
-- **B)** Enable S3 Object Lock in `Compliance` mode with 7-year retention period, applied at the bucket level with default retention
-- **C)** Create an S3 bucket policy with `Deny` on `s3:DeleteObject` and `s3:PutObject`
-- **D)** Use S3 Glacier Deep Archive with lifecycle rules after 1 year
+- A) Enable S3 Versioning with MFA Delete enabled on the bucket
+- B) Enable S3 Object Lock in `Compliance` mode with 7-year retention period, applied at the bucket level with default retention
+- C) Create an S3 bucket policy with `Deny` on `s3:DeleteObject` and `s3:PutObject`
+- D) Use S3 Glacier Deep Archive with lifecycle rules after 1 year
 
 ---
 **✅ Correct Answer: B**
@@ -1589,10 +1589,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q045
 **An application deployed via AWS CodePipeline needs database credentials at deployment time. The security team strictly prohibits storing plaintext secrets in code repositories, environment variables, or configuration files. The credentials must be automatically rotated every 60 days. Which approach BEST meets all requirements?**
 
-- **A)** Store credentials in GitHub Secrets and reference in CodePipeline
-- **B)** Hardcode credentials in `appconfig.yaml` and store in S3
-- **C)** Store credentials in AWS Secrets Manager with a 60-day rotation schedule; application retrieves credentials via API at startup
-- **D)** Use AWS Systems Manager Parameter Store Standard with manual rotation every 60 days
+- A) Store credentials in GitHub Secrets and reference in CodePipeline
+- B) Hardcode credentials in `appconfig.yaml` and store in S3
+- C) Store credentials in AWS Secrets Manager with a 60-day rotation schedule; application retrieves credentials via API at startup
+- D) Use AWS Systems Manager Parameter Store Standard with manual rotation every 60 days
 
 ---
 **✅ Correct Answer: C**
@@ -1620,10 +1620,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q046
 **A company's AWS account has been compromised. The attacker created new IAM users and modified existing resources. The incident response team has been activated. What is the FIRST priority action they should take?**
 
-- **A)** Enable MFA for all existing IAM users immediately
-- **B)** Immediately change the root user password and enable MFA on the root user, then begin investigation
-- **C)** Delete all EC2 instances to stop any ongoing malicious activity
-- **D)** Disable all IAM users to prevent further unauthorized access
+- A) Enable MFA for all existing IAM users immediately
+- B) Immediately change the root user password and enable MFA on the root user, then begin investigation
+- C) Delete all EC2 instances to stop any ongoing malicious activity
+- D) Disable all IAM users to prevent further unauthorized access
 
 ---
 **✅ Correct Answer: B**
@@ -1651,10 +1651,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q047
 **A company needs EC2 instances in a private subnet to access AWS Systems Manager (SSM) APIs to allow Session Manager connections. They want to avoid any internet connectivity or NAT Gateway. What is the MOST appropriate and cost-effective solution?**
 
-- **A)** Set up a NAT Gateway in a public subnet for SSM access
-- **B)** Create VPC Interface Endpoints for `ssm`, `ssmmessages`, and `ec2messages` services
-- **C)** Create a VPC Gateway Endpoint for SSM
-- **D)** Assign public IP addresses to the EC2 instances in the private subnet
+- A) Set up a NAT Gateway in a public subnet for SSM access
+- B) Create VPC Interface Endpoints for `ssm`, `ssmmessages`, and `ec2messages` services
+- C) Create a VPC Gateway Endpoint for SSM
+- D) Assign public IP addresses to the EC2 instances in the private subnet
 
 ---
 **✅ Correct Answer: B**
@@ -1682,10 +1682,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q048
 **An IAM policy has both `Effect: Allow` and `Effect: Deny` for the same action `s3:DeleteObject` on the same resource. The Allow comes from an IAM group policy, and the Deny comes from an inline policy. What is the effective permission?**
 
-- **A)** Allow, because group policies take precedence over inline policies
-- **B)** Allow, because the Allow and Deny cancel each other out
-- **C)** Deny, because explicit Deny always overrides Allow regardless of policy source
-- **D)** Deny, because inline policies have higher priority than managed policies
+- A) Allow, because group policies take precedence over inline policies
+- B) Allow, because the Allow and Deny cancel each other out
+- C) Deny, because explicit Deny always overrides Allow regardless of policy source
+- D) Deny, because inline policies have higher priority than managed policies
 
 ---
 **✅ Correct Answer: C**
@@ -1713,10 +1713,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q049
 **A containerized application runs on Amazon ECS Fargate. The containers need to call AWS DynamoDB and AWS S3. The security team wants each ECS task to have only the permissions it needs. What is the CORRECT mechanism for granting these permissions?**
 
-- **A)** Store AWS access keys as environment variables in the ECS task definition
-- **B)** Create an ECS Task Role (not Task Execution Role) with specific DynamoDB and S3 permissions, and reference it in the task definition
-- **C)** Use the ECS Task Execution Role to grant all required application permissions
-- **D)** Hard-code AWS credentials in the application container image
+- A) Store AWS access keys as environment variables in the ECS task definition
+- B) Create an ECS Task Role (not Task Execution Role) with specific DynamoDB and S3 permissions, and reference it in the task definition
+- C) Use the ECS Task Execution Role to grant all required application permissions
+- D) Hard-code AWS credentials in the application container image
 
 ---
 **✅ Correct Answer: B**
@@ -1743,10 +1743,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q050
 **A company uses multiple AWS security services: GuardDuty, Amazon Inspector, Amazon Macie, and AWS Config. The security team wants a single, unified view of all security findings with compliance status across their entire AWS organization. Which service provides this centralized visibility?**
 
-- **A)** AWS CloudTrail Lake — aggregates all security logs
-- **B)** Amazon CloudWatch — creates unified security dashboards
-- **C)** AWS Security Hub — aggregates findings from multiple security services and provides compliance standards
-- **D)** AWS Config Aggregator — aggregates resource compliance data
+- A) AWS CloudTrail Lake — aggregates all security logs
+- B) Amazon CloudWatch — creates unified security dashboards
+- C) AWS Security Hub — aggregates findings from multiple security services and provides compliance standards
+- D) AWS Config Aggregator — aggregates resource compliance data
 
 ---
 **✅ Correct Answer: C**
@@ -1782,10 +1782,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q051
 **A company needs S3 bucket access restricted to only specific VPC. Which condition key restricts S3 access to traffic originating from a specific VPC?**
 
-- **A)** `aws:SourceIp`
-- **B)** `aws:SourceVpc`
-- **C)** `aws:SourceVpce`
-- **D)** `s3:prefix`
+- A) `aws:SourceIp`
+- B) `aws:SourceVpc`
+- C) `aws:SourceVpce`
+- D) `s3:prefix`
 
 **✅ Correct Answer: B or C**
 
@@ -1802,10 +1802,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q052
 **A company wants to identify unused IAM permissions to reduce the attack surface. Which tool provides `Last Accessed` information per service?**
 
-- **A)** AWS CloudTrail
-- **B)** IAM Access Analyzer with Last Accessed feature
-- **C)** Amazon GuardDuty
-- **D)** AWS Config
+- A) AWS CloudTrail
+- B) IAM Access Analyzer with Last Accessed feature
+- C) Amazon GuardDuty
+- D) AWS Config
 
 **✅ Correct Answer: B**
 
@@ -1820,10 +1820,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q053
 **EC2 instance metadata service (IMDS) is vulnerable to SSRF attacks. What configuration prevents credential theft via SSRF?**
 
-- **A)** Remove IAM role from EC2 instance
-- **B)** Enable IMDSv2 (require session-oriented token-based requests)
-- **C)** Disable metadata service entirely
-- **D)** Use VPC Endpoint for metadata service
+- A) Remove IAM role from EC2 instance
+- B) Enable IMDSv2 (require session-oriented token-based requests)
+- C) Disable metadata service entirely
+- D) Use VPC Endpoint for metadata service
 
 ---
 **✅ Correct Answer: B**
@@ -1839,10 +1839,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q054
 **Which service automatically detects sensitive data such as credit card numbers and social security numbers in S3 buckets?**
 
-- **A)** AWS GuardDuty
-- **B)** AWS Inspector
-- **C)** Amazon Macie
-- **D)** AWS Config
+- A) AWS GuardDuty
+- B) AWS Inspector
+- C) Amazon Macie
+- D) AWS Config
 
 **✅ Correct Answer: C**
 
@@ -1857,10 +1857,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q055
 **A Lambda function must access a KMS-encrypted secret in Secrets Manager. What TWO IAM permissions are required on the Lambda execution role?**
 
-- **A)** `lambda:InvokeFunction` and `kms:Encrypt`
-- **B)** `secretsmanager:GetSecretValue` and `kms:Decrypt`
-- **C)** `secretsmanager:DescribeSecret` and `kms:GenerateDataKey`
-- **D)** `iam:PassRole` and `secretsmanager:GetSecretValue`
+- A) `lambda:InvokeFunction` and `kms:Encrypt`
+- B) `secretsmanager:GetSecretValue` and `kms:Decrypt`
+- C) `secretsmanager:DescribeSecret` and `kms:GenerateDataKey`
+- D) `iam:PassRole` and `secretsmanager:GetSecretValue`
 
 **✅ Correct Answer: B**
 
@@ -1875,10 +1875,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q056
 **A company needs centralized security logging from 20 AWS accounts. Where should logs be aggregated?**
 
-- **A)** Enable CloudWatch Logs in each account separately
-- **B)** Create a dedicated security/logging account with a centralized S3 bucket; all accounts deliver CloudTrail/VPC Flow Logs to it via resource policies
-- **C)** Use CloudTrail in only one account for all accounts
-- **D)** Store logs in RDS for security analysis
+- A) Enable CloudWatch Logs in each account separately
+- B) Create a dedicated security/logging account with a centralized S3 bucket; all accounts deliver CloudTrail/VPC Flow Logs to it via resource policies
+- C) Use CloudTrail in only one account for all accounts
+- D) Store logs in RDS for security analysis
 
 **✅ Correct Answer: B**
 
@@ -1893,10 +1893,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q057
 **An external security auditor needs read-only access to an AWS account. Which AWS managed policy is MOST appropriate?**
 
-- **A)** `AdministratorAccess`
-- **B)** `PowerUserAccess`
-- **C)** `ReadOnlyAccess`
-- **D)** `SecurityAudit`
+- A) `AdministratorAccess`
+- B) `PowerUserAccess`
+- C) `ReadOnlyAccess`
+- D) `SecurityAudit`
 
 **✅ Correct Answer: C (or D)**
 
@@ -1913,10 +1913,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q058
 **What is the difference between `aws:RequestedRegion` and `aws:SourceIp` IAM condition keys?**
 
-- **A)** Both restrict geographic location in the same way
-- **B)** `aws:RequestedRegion` controls which AWS region receives the API call; `aws:SourceIp` controls the requester's IP address
-- **C)** `aws:SourceIp` is for S3 only
-- **D)** `aws:RequestedRegion` is deprecated and should not be used
+- A) Both restrict geographic location in the same way
+- B) `aws:RequestedRegion` controls which AWS region receives the API call; `aws:SourceIp` controls the requester's IP address
+- C) `aws:SourceIp` is for S3 only
+- D) `aws:RequestedRegion` is deprecated and should not be used
 
 **✅ Correct Answer: B**
 
@@ -1931,10 +1931,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q059
 **A company discovered unauthorized IAM users created in their account. What is the correct SEQUENCE of incident response steps?**
 
-- **A)** Delete all IAM users → Change root password → Notify AWS
-- **B)** Immediately revoke all access keys → Change root password + enable MFA → Investigate CloudTrail → Remove unauthorized entities → Review and remediate
-- **C)** Shut down all EC2 instances → Rebuild infrastructure → Change passwords
-- **D)** Contact AWS support first → Wait for AWS to remediate
+- A) Delete all IAM users → Change root password → Notify AWS
+- B) Immediately revoke all access keys → Change root password + enable MFA → Investigate CloudTrail → Remove unauthorized entities → Review and remediate
+- C) Shut down all EC2 instances → Rebuild infrastructure → Change passwords
+- D) Contact AWS support first → Wait for AWS to remediate
 
 **✅ Correct Answer: B**
 
@@ -1949,10 +1949,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q060
 **Which AWS service provides a hardware-based cryptographic module compliant with FIPS 140-2 Level 3, where AWS has NO access to the encryption keys?**
 
-- **A)** AWS KMS with CMK
-- **B)** AWS CloudHSM
-- **C)** AWS Secrets Manager
-- **D)** AWS Certificate Manager (ACM)
+- A) AWS KMS with CMK
+- B) AWS CloudHSM
+- C) AWS Secrets Manager
+- D) AWS Certificate Manager (ACM)
 
 **✅ Correct Answer: B**
 
@@ -1967,10 +1967,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q061
 **A company's S3 bucket must only be accessible via HTTPS, never HTTP. Which bucket policy condition enforces this?**
 
-- **A)** `"Condition": {"Bool": {"aws:SecureTransport": "false"}}` with Effect: Deny
-- **B)** `"Condition": {"Bool": {"s3:x-amz-server-side-encryption": "true"}}` with Effect: Allow
-- **C)** `"Condition": {"StringEquals": {"s3:RequestObjectTag": "HTTPS"}}` with Effect: Allow
-- **D)** `"Condition": {"Bool": {"aws:ViaAWSService": "true"}}` with Effect: Allow
+- A) `"Condition": {"Bool": {"aws:SecureTransport": "false"}}` with Effect: Deny
+- B) `"Condition": {"Bool": {"s3:x-amz-server-side-encryption": "true"}}` with Effect: Allow
+- C) `"Condition": {"StringEquals": {"s3:RequestObjectTag": "HTTPS"}}` with Effect: Allow
+- D) `"Condition": {"Bool": {"aws:ViaAWSService": "true"}}` with Effect: Allow
 
 **✅ Correct Answer: A**
 
@@ -1985,10 +1985,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q062
 **Which type of IAM policy can be attached to multiple users, groups, and roles across multiple accounts?**
 
-- **A)** Inline Policy
-- **B)** Customer Managed Policy
-- **C)** AWS Managed Policy
-- **D)** Resource-Based Policy
+- A) Inline Policy
+- B) Customer Managed Policy
+- C) AWS Managed Policy
+- D) Resource-Based Policy
 
 **✅ Correct Answer: C**
 
@@ -2005,10 +2005,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q063
 **An EC2 instance in a public subnet has a public IP and internet access. After adding a new NACL rule to deny all inbound traffic, can the instance still receive responses to its outbound requests?**
 
-- **A)** Yes — Security Groups are stateful and allow return traffic
-- **B)** No — NACL denies all inbound including return traffic (NACL is stateless)
-- **C)** Yes — Route tables override NACL rules
-- **D)** No — Security Groups become stateless when NACL denies inbound
+- A) Yes — Security Groups are stateful and allow return traffic
+- B) No — NACL denies all inbound including return traffic (NACL is stateless)
+- C) Yes — Route tables override NACL rules
+- D) No — Security Groups become stateless when NACL denies inbound
 
 **✅ Correct Answer: B**
 
@@ -2023,10 +2023,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q064
 **What is the maximum number of IAM roles that can be attached to a single EC2 instance?**
 
-- **A)** 0 — EC2 doesn't support IAM roles
-- **B)** 1 — Only one instance profile (containing one role) per instance
-- **C)** 5 — Default limit
-- **D)** Unlimited
+- A) 0 — EC2 doesn't support IAM roles
+- B) 1 — Only one instance profile (containing one role) per instance
+- C) 5 — Default limit
+- D) Unlimited
 
 **✅ Correct Answer: B**
 
@@ -2041,10 +2041,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q065
 **A company wants GuardDuty findings to automatically create JIRA tickets. What is the correct architecture?**
 
-- **A)** GuardDuty → CloudTrail → Lambda → JIRA
-- **B)** GuardDuty → Amazon EventBridge → Lambda (calls JIRA API) → JIRA ticket created
-- **C)** GuardDuty → SNS → SQS → JIRA
-- **D)** GuardDuty → Config → Lambda → JIRA
+- A) GuardDuty → CloudTrail → Lambda → JIRA
+- B) GuardDuty → Amazon EventBridge → Lambda (calls JIRA API) → JIRA ticket created
+- C) GuardDuty → SNS → SQS → JIRA
+- D) GuardDuty → Config → Lambda → JIRA
 
 **✅ Correct Answer: B**
 
@@ -2059,10 +2059,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q066
 **What does enabling `S3 Block Public Access` at the account level prevent?**
 
-- **A)** Only prevents future buckets from being public
-- **B)** Blocks ALL public access to ALL current and future buckets/objects, overriding any bucket policies or ACLs that grant public access
-- **C)** Only applies to objects, not buckets
-- **D)** Only prevents ACL-based public access, not policy-based
+- A) Only prevents future buckets from being public
+- B) Blocks ALL public access to ALL current and future buckets/objects, overriding any bucket policies or ACLs that grant public access
+- C) Only applies to objects, not buckets
+- D) Only prevents ACL-based public access, not policy-based
 
 **✅ Correct Answer: B**
 
@@ -2077,10 +2077,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q067
 **An application needs to list all S3 buckets and read objects from specific buckets. What is the correct IAM policy structure using least privilege?**
 
-- **A)** `"Action": "*", "Resource": "*"` — simplest approach
-- **B)** `"Action": "s3:ListAllMyBuckets", "Resource": "arn:aws:s3:::*"` AND separately `"Action": ["s3:GetObject", "s3:ListBucket"], "Resource": ["arn:aws:s3:::specific-bucket", "arn:aws:s3:::specific-bucket/*"]`
-- **C)** `"Action": "s3:*", "Resource": "arn:aws:s3:::*"` — grants all S3 permissions
-- **D)** `"Action": "s3:GetObject", "Resource": "*"` only
+- A) `"Action": "*", "Resource": "*"` — simplest approach
+- B) `"Action": "s3:ListAllMyBuckets", "Resource": "arn:aws:s3:::*"` AND separately `"Action": ["s3:GetObject", "s3:ListBucket"], "Resource": ["arn:aws:s3:::specific-bucket", "arn:aws:s3:::specific-bucket/*"]`
+- C) `"Action": "s3:*", "Resource": "arn:aws:s3:::*"` — grants all S3 permissions
+- D) `"Action": "s3:GetObject", "Resource": "*"` only
 
 **✅ Correct Answer: B**
 
@@ -2095,10 +2095,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q068
 **A company uses AWS Config. A Config Rule evaluates as `NON_COMPLIANT` for a resource. What happens next by default?**
 
-- **A)** Config automatically deletes the non-compliant resource
-- **B)** Config records the finding; an SNS notification is sent if configured; no automatic action unless auto-remediation is set up
-- **C)** Config automatically fixes the resource
-- **D)** Config blocks future changes to the resource
+- A) Config automatically deletes the non-compliant resource
+- B) Config records the finding; an SNS notification is sent if configured; no automatic action unless auto-remediation is set up
+- C) Config automatically fixes the resource
+- D) Config blocks future changes to the resource
 
 **✅ Correct Answer: B**
 
@@ -2113,10 +2113,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q069
 **Which AWS service helps you analyze which resources in your account are publicly accessible from the internet or shared with external accounts?**
 
-- **A)** Amazon GuardDuty
-- **B)** AWS IAM Access Analyzer
-- **C)** Amazon Macie
-- **D)** AWS Trusted Advisor
+- A) Amazon GuardDuty
+- B) AWS IAM Access Analyzer
+- C) Amazon Macie
+- D) AWS Trusted Advisor
 
 **✅ Correct Answer: B**
 
@@ -2131,10 +2131,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q070
 **An SCP at the organization root denies `ec2:TerminateInstances`. An IAM administrator in a member account creates a policy that allows `ec2:TerminateInstances`. Can they terminate instances?**
 
-- **A)** Yes — IAM admin has full permissions within the account
-- **B)** No — SCP Deny is absolute and cannot be overridden by IAM policies within member accounts
-- **C)** It depends on whether they have MFA enabled
-- **D)** Yes — Administrators are exempt from SCPs
+- A) Yes — IAM admin has full permissions within the account
+- B) No — SCP Deny is absolute and cannot be overridden by IAM policies within member accounts
+- C) It depends on whether they have MFA enabled
+- D) Yes — Administrators are exempt from SCPs
 
 **✅ Correct Answer: B**
 
@@ -2149,10 +2149,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q071
 **A company wants to store their own encryption key material in AWS KMS rather than having AWS generate it. Which feature allows this?**
 
-- **A)** AWS Managed Key rotation
-- **B)** KMS CMK with custom key material import (External Key Material)
-- **C)** CloudHSM with KMS custom key store
-- **D)** SSE-S3 with customer-provided keys
+- A) AWS Managed Key rotation
+- B) KMS CMK with custom key material import (External Key Material)
+- C) CloudHSM with KMS custom key store
+- D) SSE-S3 with customer-provided keys
 
 **✅ Correct Answer: B or C**
 
@@ -2169,10 +2169,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q072
 **A company uses ECS Fargate. They want to prevent the ECS task from accessing the EC2 instance metadata service (IMDS) to avoid credential confusion attacks. What should they do?**
 
-- **A)** Remove the task IAM role
-- **B)** The ECS task has no access to EC2 IMDS by default in Fargate (Fargate uses its own credential endpoint)
-- **C)** Enable IMDSv2 for ECS tasks
-- **D)** Block the 169.254.169.254 address in Security Groups
+- A) Remove the task IAM role
+- B) The ECS task has no access to EC2 IMDS by default in Fargate (Fargate uses its own credential endpoint)
+- C) Enable IMDSv2 for ECS tasks
+- D) Block the 169.254.169.254 address in Security Groups
 
 **✅ Correct Answer: B**
 
@@ -2187,10 +2187,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q073
 **Which GuardDuty finding indicates that an EC2 instance may be compromised and communicating with command-and-control (C2) infrastructure?**
 
-- **A)** `S3:BucketBlockPublicAccessDisabled`
-- **B)** `UnauthorizedAccess:EC2/MaliciousIPCaller`
-- **C)** `Policy:S3/AccountPublicAccessUnblocked`
-- **D)** `Recon:EC2/PortProbeUnprotectedPort`
+- A) `S3:BucketBlockPublicAccessDisabled`
+- B) `UnauthorizedAccess:EC2/MaliciousIPCaller`
+- C) `Policy:S3/AccountPublicAccessUnblocked`
+- D) `Recon:EC2/PortProbeUnprotectedPort`
 
 **✅ Correct Answer: B**
 
@@ -2205,10 +2205,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q074
 **An application on EC2 needs to call DynamoDB. The SysAdmin creates an IAM user with DynamoDB permissions and stores the access key on the EC2 instance. 6 months later, the team forgets the access key is there. What is the RISK?**
 
-- **A)** No risk — IAM user access keys are safe indefinitely
-- **B)** If the EC2 instance is compromised, the long-lived access key gives attackers permanent DynamoDB access until manually revoked
-- **C)** Access keys automatically expire after 6 months
-- **D)** The IAM user will be automatically deleted after 6 months of inactivity
+- A) No risk — IAM user access keys are safe indefinitely
+- B) If the EC2 instance is compromised, the long-lived access key gives attackers permanent DynamoDB access until manually revoked
+- C) Access keys automatically expire after 6 months
+- D) The IAM user will be automatically deleted after 6 months of inactivity
 
 **✅ Correct Answer: B**
 
@@ -2225,10 +2225,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q075
 **A company wants to enforce that all API calls to AWS from their CI/CD pipeline use the pipeline's IAM role, not individual developer credentials. What should they configure?**
 
-- **A)** Create one shared IAM user for all CI/CD pipelines
-- **B)** Configure CI/CD pipeline to assume a specific IAM role via `sts:AssumeRole` and use the resulting temporary credentials
-- **C)** Embed individual developer credentials in CI/CD pipeline secrets
-- **D)** Use root user credentials for CI/CD pipelines
+- A) Create one shared IAM user for all CI/CD pipelines
+- B) Configure CI/CD pipeline to assume a specific IAM role via `sts:AssumeRole` and use the resulting temporary credentials
+- C) Embed individual developer credentials in CI/CD pipeline secrets
+- D) Use root user credentials for CI/CD pipelines
 
 **✅ Correct Answer: B**
 
@@ -2247,10 +2247,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q076
 **What is the purpose of IAM Permission Boundaries?**
 
-- **A)** Grant permissions to IAM users
-- **B)** Set the maximum permissions an IAM entity can have, even if their identity policies grant more
-- **C)** Replace IAM policies entirely
-- **D)** Control cross-account access
+- A) Grant permissions to IAM users
+- B) Set the maximum permissions an IAM entity can have, even if their identity policies grant more
+- C) Replace IAM policies entirely
+- D) Control cross-account access
 
 **✅ B — Maximum permission ceiling for individual IAM entities. Does NOT grant permissions itself.**
 
@@ -2261,10 +2261,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q077
 **A company uses ACM (AWS Certificate Manager) for TLS certificates on their ALB. The certificate is about to expire. What happens?**
 
-- **A)** ALB stops working immediately when certificate expires
-- **B)** ACM automatically renews public certificates issued by ACM before they expire
-- **C)** The developer must manually renew and re-import the certificate
-- **D)** AWS sends an email but takes no automatic action
+- A) ALB stops working immediately when certificate expires
+- B) ACM automatically renews public certificates issued by ACM before they expire
+- C) The developer must manually renew and re-import the certificate
+- D) AWS sends an email but takes no automatic action
 
 **✅ B — ACM auto-renews public certificates it issues (DNS/email validation).**
 
@@ -2275,10 +2275,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q078
 **Which condition key should be used in S3 bucket policies to require that objects be uploaded only with AES-256 server-side encryption (SSE-S3)?**
 
-- **A)** `s3:x-amz-server-side-encryption: aws:kms`
-- **B)** `s3:x-amz-server-side-encryption: AES256`
-- **C)** `aws:SecureTransport: true`
-- **D)** `s3:x-amz-storage-class: STANDARD`
+- A) `s3:x-amz-server-side-encryption: aws:kms`
+- B) `s3:x-amz-server-side-encryption: AES256`
+- C) `aws:SecureTransport: true`
+- D) `s3:x-amz-storage-class: STANDARD`
 
 **✅ B — `s3:x-amz-server-side-encryption: AES256` for SSE-S3 (vs `aws:kms` for SSE-KMS)**
 
@@ -2289,10 +2289,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q079
 **A Lambda function is being invoked by an S3 event. Which policy type grants S3 permission to invoke Lambda?**
 
-- **A)** Lambda execution role (identity-based policy)
-- **B)** Lambda resource-based policy (function policy)
-- **C)** S3 bucket policy
-- **D)** IAM user policy
+- A) Lambda execution role (identity-based policy)
+- B) Lambda resource-based policy (function policy)
+- C) S3 bucket policy
+- D) IAM user policy
 
 **✅ B — Resource-based policy on Lambda function allows S3 service to invoke it.**
 
@@ -2303,10 +2303,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q080
 **AWS KMS automatically logs all cryptographic API calls. In which service are these logs stored?**
 
-- **A)** Amazon CloudWatch Metrics
-- **B)** AWS CloudTrail
-- **C)** Amazon Macie
-- **D)** AWS Config
+- A) Amazon CloudWatch Metrics
+- B) AWS CloudTrail
+- C) Amazon Macie
+- D) AWS Config
 
 **✅ B — KMS API calls (Encrypt, Decrypt, GenerateDataKey, etc.) = logged in CloudTrail**
 
@@ -2317,10 +2317,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q081
 **A company needs to provide S3 access to an application running on-premises (not EC2). They cannot use IAM roles. What is the MOST secure long-term option?**
 
-- **A)** Use root user credentials
-- **B)** Create an IAM user with S3 permissions, generate long-term access keys, implement regular key rotation (90 days), store in Secrets Manager
-- **C)** Make S3 bucket public
-- **D)** Use pre-signed URLs only
+- A) Use root user credentials
+- B) Create an IAM user with S3 permissions, generate long-term access keys, implement regular key rotation (90 days), store in Secrets Manager
+- C) Make S3 bucket public
+- D) Use pre-signed URLs only
 
 **✅ B — For on-premises workloads, IAM user with carefully managed access keys + rotation is necessary (not ideal but required when roles not available)**
 
@@ -2331,10 +2331,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q082
 **What does `aws:PrincipalOrgID` condition key in a resource-based policy do?**
 
-- **A)** Restricts access to a specific IAM user
-- **B)** Restricts access to identities belonging to a specific AWS Organization ID
-- **C)** Allows access from any AWS account
-- **D)** Restricts access based on geographic region
+- A) Restricts access to a specific IAM user
+- B) Restricts access to identities belonging to a specific AWS Organization ID
+- C) Allows access from any AWS account
+- D) Restricts access based on geographic region
 
 **✅ B — Allows access only from identities that are members of the specified AWS Organization**
 
@@ -2345,10 +2345,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q083
 **Which service helps you meet compliance requirements by providing pre-built compliance checks and generating audit-ready reports?**
 
-- **A)** Amazon GuardDuty
-- **B)** AWS Security Hub with compliance standards (CIS, PCI-DSS, NIST)
-- **C)** Amazon Inspector
-- **D)** AWS Config Rules only
+- A) Amazon GuardDuty
+- B) AWS Security Hub with compliance standards (CIS, PCI-DSS, NIST)
+- C) Amazon Inspector
+- D) AWS Config Rules only
 
 **✅ B — Security Hub includes CIS AWS Foundations, PCI-DSS, and AWS Foundational Security Best Practices standards**
 
@@ -2359,10 +2359,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q084
 **A company uses S3 for backups. They want to protect against accidental deletion while still being able to recover deleted files. Which combination should they enable?**
 
-- **A)** S3 Object Lock Compliance mode only
-- **B)** S3 Versioning + MFA Delete enabled on the bucket
-- **C)** S3 Replication to another account only
-- **D)** S3 Intelligent-Tiering with lifecycle rules
+- A) S3 Object Lock Compliance mode only
+- B) S3 Versioning + MFA Delete enabled on the bucket
+- C) S3 Replication to another account only
+- D) S3 Intelligent-Tiering with lifecycle rules
 
 **✅ B — Versioning preserves deleted file versions; MFA Delete adds extra protection requiring MFA to permanently delete versions**
 
@@ -2373,10 +2373,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q085
 **Which AWS service can be used to prevent data exfiltration by controlling which AWS account can be the destination for S3 replication?**
 
-- **A)** S3 bucket lifecycle rules
-- **B)** AWS Organizations SCP with `aws:ResourceOrgID` condition restricting S3 replication destinations
-- **C)** S3 Transfer Acceleration settings
-- **D)** CloudFront origin restrictions
+- A) S3 bucket lifecycle rules
+- B) AWS Organizations SCP with `aws:ResourceOrgID` condition restricting S3 replication destinations
+- C) S3 Transfer Acceleration settings
+- D) CloudFront origin restrictions
 
 **✅ B — SCP with ResourceOrgID ensures S3 replication can only go to buckets within the same Organization**
 
@@ -2387,10 +2387,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q086
 **A company wants to automatically detect and alert when any IAM policy is created that allows full admin access (`*:*`). Which approach achieves this with minimal setup?**
 
-- **A)** Review IAM policies manually weekly
-- **B)** AWS Config Rule `iam-policy-blacklisted-check` + EventBridge + SNS notification
-- **C)** AWS CloudTrail + Athena query daily
-- **D)** GuardDuty IAM behavior analysis
+- A) Review IAM policies manually weekly
+- B) AWS Config Rule `iam-policy-blacklisted-check` + EventBridge + SNS notification
+- C) AWS CloudTrail + Athena query daily
+- D) GuardDuty IAM behavior analysis
 
 **✅ B — Config managed rule checks for overly permissive policies; EventBridge routes finding to SNS for immediate notification**
 
@@ -2401,10 +2401,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q087
 **A company has a VPC with private subnets. They want EC2 instances to call AWS Systems Manager Parameter Store without internet access. What is needed?**
 
-- **A)** NAT Gateway
-- **B)** VPC Interface Endpoint for `ssm` and `ssm-parameter-store`
-- **C)** VPC Gateway Endpoint for Parameter Store
-- **D)** Internet Gateway
+- A) NAT Gateway
+- B) VPC Interface Endpoint for `ssm` and `ssm-parameter-store`
+- C) VPC Gateway Endpoint for Parameter Store
+- D) Internet Gateway
 
 **✅ B — Parameter Store uses SSM Interface Endpoints (not Gateway Endpoints)**
 
@@ -2415,10 +2415,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q088
 **What is the `aws:CalledVia` condition key used for?**
 
-- **A)** Check the caller's IP address
-- **B)** Check which AWS service made the API call on behalf of a principal (service-to-service calls)
-- **C)** Check the authentication method used
-- **D)** Check if MFA was used
+- A) Check the caller's IP address
+- B) Check which AWS service made the API call on behalf of a principal (service-to-service calls)
+- C) Check the authentication method used
+- D) Check if MFA was used
 
 **✅ B — `aws:CalledVia` identifies which intermediate AWS service called the API (e.g., CloudFormation calling S3)**
 
@@ -2429,10 +2429,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q089
 **A company uses SCP to deny `cloudtrail:DeleteTrail`. A member account administrator attempts to run `aws cloudtrail delete-trail`. What response do they receive?**
 
-- **A)** The command succeeds because they have admin access
-- **B)** `AccessDeniedException` — SCP Deny prevents the action
-- **C)** The trail is deleted but a Config rule detects and re-creates it
-- **D)** A confirmation prompt is shown requiring approval
+- A) The command succeeds because they have admin access
+- B) `AccessDeniedException` — SCP Deny prevents the action
+- C) The trail is deleted but a Config rule detects and re-creates it
+- D) A confirmation prompt is shown requiring approval
 
 **✅ B — SCP explicit Deny returns AccessDeniedException regardless of IAM permissions**
 
@@ -2443,10 +2443,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q090
 **A company needs to ensure their KMS key can only be used by their specific application's EC2 instances (identified by their IAM role). Which KMS key policy condition achieves this?**
 
-- **A)** `"Principal": {"AWS": "arn:aws:iam::account:role/AppRole"}`
-- **B)** `"Condition": {"StringEquals": {"kms:ViaService": "ec2.amazonaws.com"}}`
-- **C)** `"Condition": {"ArnLike": {"aws:PrincipalArn": "arn:aws:iam::account:role/AppRole"}}`
-- **D)** `"Principal": {"AWS": "arn:aws:iam::account:root"}`
+- A) `"Principal": {"AWS": "arn:aws:iam::account:role/AppRole"}`
+- B) `"Condition": {"StringEquals": {"kms:ViaService": "ec2.amazonaws.com"}}`
+- C) `"Condition": {"ArnLike": {"aws:PrincipalArn": "arn:aws:iam::account:role/AppRole"}}`
+- D) `"Principal": {"AWS": "arn:aws:iam::account:root"}`
 
 **✅ Correct Answer: A or C (A is more direct)**
 
@@ -2457,10 +2457,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q091
 **Which mechanism allows an S3 bucket in Account A to be accessed by an EC2 instance in Account B using the EC2 instance's role?**
 
-- **A)** S3 bucket policy in Account A that allows Account B's EC2 instance role ARN
-- **B)** VPC Peering between accounts
-- **C)** Create IAM user in Account A and give to Account B
-- **D)** Make bucket public in Account A
+- A) S3 bucket policy in Account A that allows Account B's EC2 instance role ARN
+- B) VPC Peering between accounts
+- C) Create IAM user in Account A and give to Account B
+- D) Make bucket public in Account A
 
 **✅ A — Cross-account S3 access via resource-based (bucket) policy referencing Account B's role ARN**
 
@@ -2471,10 +2471,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q092
 **A security engineer notices that a Lambda function has `sts:AssumeRole` permission to assume any role (`*`). What is the risk?**
 
-- **A)** No risk — Lambda functions cannot assume roles
-- **B)** The Lambda function can assume any role in the account (privilege escalation), potentially gaining admin access
-- **C)** The function will be blocked by KMS
-- **D)** The Lambda function will be automatically terminated
+- A) No risk — Lambda functions cannot assume roles
+- B) The Lambda function can assume any role in the account (privilege escalation), potentially gaining admin access
+- C) The function will be blocked by KMS
+- D) The Lambda function will be automatically terminated
 
 **✅ B — Wildcard AssumeRole = privilege escalation risk (Lambda can assume admin role)**
 
@@ -2485,10 +2485,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q093
 **What is the recommended approach for storing database connection strings in a containerized ECS application?**
 
-- **A)** Hard-code in the Docker image
-- **B)** Pass as environment variables in plaintext in task definition
-- **C)** Reference AWS Secrets Manager secret ARN in the task definition; ECS injects the secret as an environment variable at task launch
-- **D)** Store in S3 and download at container startup
+- A) Hard-code in the Docker image
+- B) Pass as environment variables in plaintext in task definition
+- C) Reference AWS Secrets Manager secret ARN in the task definition; ECS injects the secret as an environment variable at task launch
+- D) Store in S3 and download at container startup
 
 **✅ C — ECS native Secrets Manager integration: secrets injected at runtime, not stored in image/task definition**
 
@@ -2499,10 +2499,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q094
 **A company wants to audit ALL changes to IAM policies and roles in their account. Which service provides a comprehensive, tamper-evident log?**
 
-- **A)** AWS Config
-- **B)** Amazon GuardDuty
-- **C)** AWS CloudTrail with log file integrity validation enabled
-- **D)** Amazon Macie
+- A) AWS Config
+- B) Amazon GuardDuty
+- C) AWS CloudTrail with log file integrity validation enabled
+- D) Amazon Macie
 
 **✅ C — CloudTrail logs all IAM API calls; log integrity validation detects any tampering**
 
@@ -2513,10 +2513,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q095
 **A company uses AWS WAF. They want to block all traffic except from their known good IP addresses (whitelist). What should they create?**
 
-- **A)** WAF rate-based rule
-- **B)** WAF IP Set with known good IPs + rule that `BLOCK` everything NOT in the IP Set
-- **C)** WAF managed rule group
-- **D)** WAF regex pattern
+- A) WAF rate-based rule
+- B) WAF IP Set with known good IPs + rule that `BLOCK` everything NOT in the IP Set
+- C) WAF managed rule group
+- D) WAF regex pattern
 
 **✅ B — IP Set (allow list) + default rule to BLOCK = whitelist approach**
 
@@ -2527,10 +2527,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q096
 **Which KMS API call is used when a service (like S3) needs to encrypt a large file using envelope encryption?**
 
-- **A)** `kms:Encrypt`
-- **B)** `kms:GenerateDataKey`
-- **C)** `kms:Decrypt`
-- **D)** `kms:CreateKey`
+- A) `kms:Encrypt`
+- B) `kms:GenerateDataKey`
+- C) `kms:Decrypt`
+- D) `kms:CreateKey`
 
 **✅ B — GenerateDataKey returns plaintext + encrypted data key; service uses plaintext key to encrypt data, stores encrypted key alongside data**
 
@@ -2541,10 +2541,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q097
 **A company's root user has both a password and MFA enabled. An attacker obtains the root user password. Can they access the account?**
 
-- **A)** Yes — password alone is sufficient for root access
-- **B)** No — MFA requires a second factor (TOTP code) that the attacker doesn't have
-- **C)** Yes — root user cannot have MFA enabled
-- **D)** It depends on whether CloudTrail is enabled
+- A) Yes — password alone is sufficient for root access
+- B) No — MFA requires a second factor (TOTP code) that the attacker doesn't have
+- C) Yes — root user cannot have MFA enabled
+- D) It depends on whether CloudTrail is enabled
 
 **✅ B — MFA-protected root user requires both password AND MFA code (TOTP)**
 
@@ -2555,10 +2555,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q098
 **A company wants to grant time-limited S3 access to an external vendor without creating IAM users or sharing credentials. The vendor needs to download specific files for 24 hours. Which approach is BEST?**
 
-- **A)** Create a temporary IAM user
-- **B)** Generate S3 pre-signed URLs with 24-hour expiration for specific objects
-- **C)** Make the S3 bucket public for 24 hours
-- **D)** Share the account access keys temporarily
+- A) Create a temporary IAM user
+- B) Generate S3 pre-signed URLs with 24-hour expiration for specific objects
+- C) Make the S3 bucket public for 24 hours
+- D) Share the account access keys temporarily
 
 **✅ B — Pre-signed URLs: time-limited access to specific objects without IAM user or credential sharing**
 
@@ -2569,10 +2569,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q099
 **What is a "confused deputy" attack in the context of AWS cross-service access?**
 
-- **A)** An IAM user impersonating a root user
-- **B)** A situation where a service (acting as a "deputy") is tricked into performing actions on behalf of an unauthorized principal by using its elevated permissions
-- **C)** An attacker bypassing MFA
-- **D)** A DDoS attack on AWS services
+- A) An IAM user impersonating a root user
+- B) A situation where a service (acting as a "deputy") is tricked into performing actions on behalf of an unauthorized principal by using its elevated permissions
+- C) An attacker bypassing MFA
+- D) A DDoS attack on AWS services
 
 **✅ B — Confused Deputy: Service A (trusted) is manipulated to perform actions using its permissions on behalf of malicious Actor B**
 
@@ -2583,10 +2583,10 @@ All other services → Interface Endpoints (PrivateLink) = hourly cost
 ## Q100
 **A company is designing a security strategy. They want to detect, alert, and automatically remediate security violations. Which THREE services work together for this complete security automation pipeline?**
 
-- **A)** Route 53 + CloudFront + S3
-- **B)** Amazon GuardDuty (detect) + Amazon EventBridge (alert/route) + AWS Lambda or SSM Automation (remediate)
-- **C)** AWS Config (detect) + CloudTrail (alert) + EC2 (remediate)
-- **D)** AWS Shield + WAF + ACM
+- A) Route 53 + CloudFront + S3
+- B) Amazon GuardDuty (detect) + Amazon EventBridge (alert/route) + AWS Lambda or SSM Automation (remediate)
+- C) AWS Config (detect) + CloudTrail (alert) + EC2 (remediate)
+- D) AWS Shield + WAF + ACM
 
 **✅ B — GuardDuty→EventBridge→Lambda/SSM = complete automated security response pipeline**
 
