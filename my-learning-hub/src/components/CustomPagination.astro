@@ -242,6 +242,17 @@ function classifyLesson(href: string, courseName: string) {
     }
   }
 
+  // AWS Cloud Practitioner (CLF-C02) Track
+  if (courseName === 'AWS Cloud Practitioner (CLF-C02)' || normHref.includes('/aws-cloud-practitioner/')) {
+    return {
+      sectionKey: 'aws_clf',
+      sectionTitle: 'AWS Cloud Practitioner (CLF-C02) Blueprint',
+      sectionIcon: '🎓',
+      badge: 'CLF-C02',
+      subTag: 'Beginner → Advanced'
+    };
+  }
+
   // AWS SAA Mock Exam Track
   if (courseName === 'AWS SAA Mock Exam' || normHref.includes('/aws-mock-exam/')) {
     return {

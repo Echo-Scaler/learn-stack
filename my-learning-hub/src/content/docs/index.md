@@ -347,5 +347,17 @@ Master modern software engineering, cloud architecture, and high-income language
 <span style="color:#0ea5e9; font-weight:700;">Start DevOps Guide ↗</span>
 </div>
 </a>
+
+<a href="/aws-cloud-practitioner/00_overview/" class="catalog-card card-highlight-aws">
+<div>
+<span class="catalog-card-tag tag-aws">Track 17 • AWS Foundational Blueprint <span class="tag-badge-new" style="background:#f59e0b;">CLF-C02</span></span>
+<h3>AWS Cloud Practitioner (CLF-C02) Master Blueprint</h3>
+<p>Beginner မှ Advanced Production အထိ Cloud Concepts, Shared Responsibility, IAM, VPC, Compute/Storage/DB, Bedrock GenAI, Billing/Support Plans နှင့် 30-Q Mock Exam (မြန်မာဘာသာ Step-by-Step အပြည့်အစုံ)။</p>
+</div>
+<div class="catalog-card-footer">
+<span>14 In-Depth Steps &amp; 30-Q Mock Exam</span>
+<span class="footer-action-aws">Start CLF-C02 ↗</span>
+</div>
+</a>
 </div>
 </div>

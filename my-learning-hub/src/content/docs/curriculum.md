@@ -271,6 +271,27 @@ description: Overview of all 15 tracks, 546+ lessons, chapter breakdown, and com
 
 ---
 
+## 🎓 0. AWS Cloud Practitioner (CLF-C02) Complete Master Blueprint
+- **စုစုပေါင်း အခန်းရေ**: ၁၄ ခန်း (Beginner → Intermediate → Advanced Real-Work & Exam Mastery)
+- **အဆင့်**: Beginner မှ Production Cloud Foundations အထိ (မြန်မာဘာသာ Step-by-Step ရှင်းလင်းချက်)
+- **အဓိက ခေါင်းစဉ်များ**:
+  1. [Course Master Overview: CLF-C02 Blueprint & Roadmap](/aws-cloud-practitioner/00_overview/)
+  2. [Step 01: Cloud Concepts, IaaS/PaaS/SaaS & Cloud Economics](/aws-cloud-practitioner/01_cloud_concepts_and_economics/)
+  3. [Step 02: AWS Global Infrastructure, Well-Architected & CAF](/aws-cloud-practitioner/02_global_infrastructure_and_well_architected/)
+  4. [Step 03: Shared Responsibility Model & IAM Mastery](/aws-cloud-practitioner/03_iam_and_shared_responsibility/)
+  5. [Step 04: Cloud Security, Encryption, Shield/WAF & Compliance](/aws-cloud-practitioner/04_security_compliance_and_governance/)
+  6. [Step 05: Compute Services, Load Balancing & Auto Scaling](/aws-cloud-practitioner/05_compute_services_and_scaling/)
+  7. [Step 06: Storage Services & Data Migration (S3, EBS, EFS, Snow)](/aws-cloud-practitioner/06_storage_services_and_data_transfer/)
+  8. [Step 07: Databases, Caching & Analytics (RDS, Aurora, DynamoDB, Redshift)](/aws-cloud-practitioner/07_database_and_analytics_services/)
+  9. [Step 08: Networking & Content Delivery (VPC, SG/NACL, Route 53, CloudFront)](/aws-cloud-practitioner/08_networking_and_content_delivery/)
+  10. [Step 09: Monitoring, IaC, DevOps & App Integration (CloudWatch/Trail, SQS/SNS)](/aws-cloud-practitioner/09_monitoring_devops_and_integration/)
+  11. [Step 10: AI/ML, Generative AI (Amazon Bedrock), IoT & Modern Services](/aws-cloud-practitioner/10_ai_ml_iot_and_modern_services/)
+  12. [Step 11: Billing, Pricing Models, Cost Management & Support Plans](/aws-cloud-practitioner/11_billing_pricing_and_support_plans/)
+  13. [Step 12: End-to-End Real-Work Production Blueprint](/aws-cloud-practitioner/12_real_work_end_to_end_blueprint/)
+  14. [Step 13: CLF-C02 Exam Cheatsheet & 30-Question Mock Exam](/aws-cloud-practitioner/13_clf_c02_exam_master_quiz_and_cheatsheet/)
+
+---
+
 ## ☁️ 11. All in One Feature of SAA Track
 - **စုစုပေါင်း အခန်းရေ**: AWS Core Compute, Storage, Database, Networking, AI, Security, Scaling, Integration, Migration & Analytics Services ၅၀ ခု
 - **အဆင့်**: AWS SAA-C03 Real-World Production Architecture (မြန်မာဘာသာ အသေးစိတ် ရှင်းလင်းချက်)

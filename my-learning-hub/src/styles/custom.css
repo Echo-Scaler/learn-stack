@@ -143,9 +143,10 @@ html[data-theme="dark"][data-sector="japanese-kanji"] {
   --sl-sector-card-bg: rgba(251, 113, 133, 0.08);
 }
 
-/* 4. AWS Cloud & AWS SAA */
+/* 4. AWS Cloud & AWS SAA & AWS Cloud Practitioner */
 html[data-sector="aws"],
-html[data-sector="aws-saa"] {
+html[data-sector="aws-saa"],
+html[data-sector="aws-cloud-practitioner"] {
   --sl-sector-primary: #f59e0b;
   --sl-sector-link: #d97706;
   --sl-sector-link-hover: #b45309;
@@ -156,7 +157,9 @@ html[data-sector="aws-saa"] {
 :root[data-theme="dark"] html[data-sector="aws"],
 html[data-theme="dark"][data-sector="aws"],
 :root[data-theme="dark"] html[data-sector="aws-saa"],
-html[data-theme="dark"][data-sector="aws-saa"] {
+html[data-theme="dark"][data-sector="aws-saa"],
+:root[data-theme="dark"] html[data-sector="aws-cloud-practitioner"],
+html[data-theme="dark"][data-sector="aws-cloud-practitioner"] {
   --sl-sector-primary: #fbbf24;
   --sl-sector-link: #fbbf24;
   --sl-sector-link-hover: #fde68a;

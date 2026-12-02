@@ -16,6 +16,11 @@
       "permanent": true
     },
     {
+      "source": "/aws-cloud-practitioner",
+      "destination": "/aws-cloud-practitioner/00_overview/",
+      "permanent": false
+    },
+    {
       "source": "/aws",
       "destination": "/aws/00_overview/",
       "permanent": false

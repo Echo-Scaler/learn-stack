@@ -172,8 +172,19 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
                     <span class="col-header-icon">☁️</span>
                     <span class="col-header-text">AWS &amp; ARCHITECTURE</span>
                   </div>
-                  <span class="col-header-pill">5 TRACKS</span>
+                  <span class="col-header-pill">6 TRACKS</span>
                 </div>
+
+                <a href="/aws-cloud-practitioner/00_overview/" class="course-menu-item item-aws">
+                  <div class="item-icon-box aws-bg">🎓</div>
+                  <div class="item-text">
+                    <div class="item-title-row">
+                      <span class="item-title">AWS Cloud Practitioner</span>
+                      <span class="item-badge badge-aws">14 Steps</span>
+                    </div>
+                    <span class="item-desc">CLF-C02 Blueprint &amp; Real Work</span>
+                  </div>
+                </a>
 
                 <a href="/aws/00_overview/" class="course-menu-item item-aws">
                   <div class="item-icon-box aws-bg">☁️</div>
@@ -436,6 +447,15 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
             <span class="mobile-sub-line"></span>
           </div>
 
+          <a href="/aws-cloud-practitioner/00_overview/" class="mobile-card-item mobile-item-aws">
+            <span class="mobile-card-icon aws-bg">🎓</span>
+            <div class="mobile-card-info">
+              <span class="mobile-card-title">AWS Cloud Practitioner (CLF-C02)</span>
+              <span class="mobile-card-sub">14 Steps • Beginner to Production Blueprint</span>
+            </div>
+            <span class="mobile-card-badge badge-aws">14 Steps</span>
+          </a>
+
           <a href="/aws/00_overview/" class="mobile-card-item mobile-item-aws">
             <span class="mobile-card-icon aws-bg">☁️</span>
             <div class="mobile-card-info">
@@ -676,6 +696,18 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
             <span class="modal-subgroup-line"></span>
           </div>
 
+          <a href="/aws-cloud-practitioner/00_overview/" class="track-select-card card-featured-aws">
+            <div class="card-icon-part">🎓</div>
+            <div class="card-info-part">
+              <div class="card-top-row">
+                <span class="card-name">AWS Cloud Practitioner (CLF-C02)</span>
+                <span class="badge-new-pulse" style="background:#f59e0b; color:#fff;">14 STEPS • NEW</span>
+              </div>
+              <p class="card-sub">Complete Master Blueprint • Beginner to Advanced Real-Work Examples, IAM, VPC, Billing &amp; 30-Q Mock Exam</p>
+            </div>
+            <div class="card-action-part" style="color:#f59e0b;">Start CLF →</div>
+          </a>
+
           <a href="/aws/00_overview/" class="track-select-card card-featured-aws">
             <div class="card-icon-part">☁️</div>
             <div class="card-info-part">
@@ -873,7 +905,7 @@ import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
 <script is:inline>
   (function() {
     function detectSector() {
-      var m = window.location.pathname.match(/\/(japanese-grammar|japanese-vocab|japanese-kanji|aws-ec2|aws-saa|aws-mock-exam|aws|php|javascript|laravel|mysql|devops|eccube|toeic|java|git|linux|networking|domain-knowledge|devops-guide)\b/);
+      var m = window.location.pathname.match(/\/(japanese-grammar|japanese-vocab|japanese-kanji|aws-cloud-practitioner|aws-ec2|aws-saa|aws-mock-exam|aws|php|javascript|laravel|mysql|devops|eccube|toeic|java|git|linux|networking|domain-knowledge|devops-guide)\b/);
       if (m) {
         document.documentElement.setAttribute('data-sector', m[1]);
       } else {
