@@ -532,7 +532,7 @@ description: Overview of all 15 tracks, 546+ lessons, chapter breakdown, and com
 ---
 
 ## 🛒 17. E-Commerce, CMS & POS Domain Knowledge Track
-- **စုစုပေါင်း အခန်းရေ**: ၂၃ ခန်း (Master Blueprint + ၂၂ ခုသော အထူးပြု Domain Sectors)
+- **စုစုပေါင်း အခန်းရေ**: ၂၈ ခန်း (Master Blueprint + ၂၇ ခုသော အထူးပြု Domain Sectors)
 - **အဆင့်**: Intermediate မှ Senior Full-Stack & Solutions Architect အထိ
 - **လေ့လာရန်ကြာချိန်**: ၃ ပတ် မှ ၅ ပတ်
 - **အဓိက ခေါင်းစဉ်များ**:
@@ -562,5 +562,11 @@ description: Overview of all 15 tracks, 546+ lessons, chapter breakdown, and com
     - [Sector 20: POS Employee, Shifts & Multi-Branch Management (RBAC & Audit)](/domain-knowledge/20_pos_employee_shift_and_store_management/)
     - [Sector 21: POS Business Rules, Database Architecture & ERD Entities](/domain-knowledge/21_pos_business_rules_database_and_architecture/)
     - [Sector 22: Top 10 POS Production Failures & Laravel Solutions](/domain-knowledge/22_pos_production_issues_and_laravel_solutions/)
+  - **Part 4: Enterprise Operations & Omnichannel Sync (WMS, ERP, OMS, CRM, Analytics & Marketing)**:
+    - [Sector 23: WMS (Warehouse Management System — Bin Hierarchy, FEFO/FIFO & Stock Sync)](/domain-knowledge/23_wms_warehouse_management_and_operations/)
+    - [Sector 24: ERP (Enterprise Resource Planning — Financial Sync, Double-Entry & COGS Valuation)](/domain-knowledge/24_erp_financial_sync_and_inventory_valuation/)
+    - [Sector 25: Distributed OMS (Order Management — Smart Routing, Split Shipments & BOPIS/BORIS)](/domain-knowledge/25_oms_distributed_order_routing_and_sync/)
+    - [Sector 26: CRM (Unified Customer 360, Identity Resolution, B2B Accounts & Loyalty Ledger)](/domain-knowledge/26_crm_unified_customer_360_and_lifecycle/)
+    - [Sector 27: Analytics, BI & Marketing Attribution (Star Schema, Net Margin, MER & CAPI Sync)](/domain-knowledge/27_analytics_marketing_attribution_and_bi_sync/)
 
 </div>
