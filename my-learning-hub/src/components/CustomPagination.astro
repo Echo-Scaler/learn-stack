@@ -1197,6 +1197,51 @@ function classifyLesson(href: string, courseName: string) {
         subTag: 'Laravel Solutions'
       };
     }
+    if (clean.includes('23_wms_warehouse')) {
+      return {
+        sectionKey: 'domain_sec23',
+        sectionTitle: 'Sector 23: WMS (Warehouse Management System)',
+        sectionIcon: '🏭',
+        badge: 'WMS OPERATIONS',
+        subTag: 'Bins, FEFO & Sync'
+      };
+    }
+    if (clean.includes('24_erp_financial')) {
+      return {
+        sectionKey: 'domain_sec24',
+        sectionTitle: 'Sector 24: ERP Financial Sync & COGS Valuation',
+        sectionIcon: '🏢',
+        badge: 'ERP FINANCE',
+        subTag: 'GL, COGS & Outbox'
+      };
+    }
+    if (clean.includes('25_oms_distributed')) {
+      return {
+        sectionKey: 'domain_sec25',
+        sectionTitle: 'Sector 25: Distributed OMS & Omnichannel Routing',
+        sectionIcon: '🔀',
+        badge: 'DISTRIBUTED OMS',
+        subTag: 'DOM Routing & Split'
+      };
+    }
+    if (clean.includes('26_crm_unified')) {
+      return {
+        sectionKey: 'domain_sec26',
+        sectionTitle: 'Sector 26: CRM Unified Customer 360 & Loyalty',
+        sectionIcon: '🤝',
+        badge: 'CRM 360',
+        subTag: 'Golden Record & RFM'
+      };
+    }
+    if (clean.includes('27_analytics_marketing')) {
+      return {
+        sectionKey: 'domain_sec27',
+        sectionTitle: 'Sector 27: Analytics, BI & Marketing Attribution',
+        sectionIcon: '📈',
+        badge: 'BI & ATTRIBUTION',
+        subTag: 'Star Schema & CAPI'
+      };
+    }
   }
 
   // 11. DevOps Engineer Guide Track (14-Step Roadmap & Real-World Labs)
@@ -2047,18 +2092,27 @@ const cleanCurrentTitle = currentEnrichedLesson ? currentEnrichedLesson.cleanTit
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 34px;
-    height: 34px;
-    padding: 0 0.45rem;
+    min-width: 38px;
+    height: 38px;
+    padding: 0 0.5rem;
     border-radius: 8px;
     background: var(--sl-color-hairline, #f1f5f9);
     color: var(--sl-color-gray-2, #334155);
     font-size: 0.82rem;
     font-weight: 600;
+    font-variant-numeric: tabular-nums;
     text-decoration: none !important;
     transition: all 0.15s ease;
     user-select: none;
     flex-shrink: 0;
+  }
+
+  @media (max-width: 640px) {
+    .page-pill {
+      min-width: 44px;
+      height: 44px;
+      font-size: 0.86rem;
+    }
   }
 
   .page-pill:hover:not(.ellipsis):not(.disabled) {

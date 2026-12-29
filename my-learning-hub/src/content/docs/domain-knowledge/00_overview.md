@@ -1,67 +1,67 @@
 ---
 title: "Domain Knowledge Master Blueprint & Course Syllabus"
-description: "E-Commerce စနစ်၊ Enterprise CMS စနစ်နှင့် Point of Sale (POS) စနစ်တို့၏ ဗိသုကာများ၊ လုပ်ငန်းစဉ်များနှင့် ၂၂ ခုသော သင်ခန်းစာများ စုစည်းမှု"
+description: "E-Commerce စနစ်၊ Enterprise CMS စနစ်၊ Point of Sale (POS) နှင့် WMS/ERP/OMS/CRM/Analytics Omnichannel Sync တို့၏ ဗိသုကာများနှင့် ၂၇ ခုသော သင်ခန်းစာများ စုစည်းမှု"
 ---
 
-# 🏛️ Domain Engineering Mastery: E-Commerce, CMS & POS
+# 🏛️ Domain Engineering Mastery: E-Commerce, CMS, POS & Enterprise Operations
 
 Production-grade Senior Engineer နှင့် Solutions Architect တစ်ယောက် ဖြစ်လာရန်အတွက် Framework နှင့် Programming Syntax သိရုံဖြင့် မလုံလောက်ပါ။ စီးပွားရေးလုပ်ငန်းများ၏ သဘောသဘာဝအလိုက် ကွဲပြားသော **Domain Business Logic**၊ **Data Integrity စည်းမျဉ်းများ** နှင့် **Concurrency စိန်ခေါ်မှုများ** ကို နားလည်ထားရပါမည်။
 
-ဤ Course တွင် ခေတ်မီ Software Engineering ၏ အဓိက **Enterprise Domains (3 Core Tracks - စုစုပေါင်း ၂၂ ခန်း)** ကို အဆင့်ဆင့် ခွဲခြားလေ့လာနိုင်အောင် စနစ်တကျ ပြုစုထားပါသည်။
+ဤ Course တွင် ခေတ်မီ Software Engineering ၏ အဓိက **Enterprise Domains (4 Core Tracks - စုစုပေါင်း ၂၇ ခန်း)** ကို အဆင့်ဆင့် ခွဲခြားလေ့လာနိုင်အောင် စနစ်တကျ ပြုစုထားပါသည်။
 
 ---
 
 ## 📊 Course Overview & Statistics
 
 <div class="devlab-stats-grid not-content" style="border: var(--devlab-border); border-radius: 12px; margin: 1.5rem 0;">
-  <div class="stat-cell">
-    <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #f59e0b;">10 Sectors</div>
-    <div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">Part 1: E-Commerce Track</div>
-  </div>
-  <div class="stat-cell">
-    <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #10b981;">4 Sectors</div>
-    <div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">Part 2: Enterprise CMS Track</div>
-  </div>
-  <div class="stat-cell">
-    <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #a855f7;">8 Sectors</div>
-    <div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">Part 3: Point of Sale (POS)</div>
-  </div>
-  <div class="stat-cell">
-    <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #3b82f6;">22 Total Sectors</div>
-    <div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">100% Production Genba Focus</div>
-  </div>
+<div class="stat-cell">
+<div class="stat-number" style="font-size: 1.65rem; font-weight: 800; color: #f59e0b;">10 Sectors</div>
+<div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">Part 1: E-Commerce Track</div>
+</div>
+<div class="stat-cell">
+<div class="stat-number" style="font-size: 1.65rem; font-weight: 800; color: #10b981;">4 Sectors</div>
+<div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">Part 2: Enterprise CMS Track</div>
+</div>
+<div class="stat-cell">
+<div class="stat-number" style="font-size: 1.65rem; font-weight: 800; color: #a855f7;">8 Sectors</div>
+<div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">Part 3: Point of Sale (POS)</div>
+</div>
+<div class="stat-cell">
+<div class="stat-number" style="font-size: 1.65rem; font-weight: 800; color: #0ea5e9;">5 Sectors</div>
+<div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">Part 4: WMS, ERP, OMS, CRM &amp; BI</div>
+</div>
 </div>
 
 <!-- Fast Navigation Jump Bar -->
 <div class="domain-track-nav not-content">
-  <a href="#domain-1-e-commerce-mastery" class="domain-nav-item active-ecom">
-    <span class="domain-nav-icon">🛒</span>
-    <span class="domain-nav-text">
-      <strong>Domain 1: E-Commerce Track</strong>
-      <small>Sectors 01 - 10 (10 Chapters)</small>
-    </span>
-  </a>
-  <a href="#domain-2-enterprise-cms-mastery" class="domain-nav-item active-cms">
-    <span class="domain-nav-icon">📝</span>
-    <span class="domain-nav-text">
-      <strong>Domain 2: Enterprise CMS Track</strong>
-      <small>Sectors 11 - 14 (4 Chapters)</small>
-    </span>
-  </a>
-  <a href="#domain-3-point-of-sale-pos-mastery" class="domain-nav-item active-pos">
-    <span class="domain-nav-icon">📟</span>
-    <span class="domain-nav-text">
-      <strong>Domain 3: Point of Sale (POS) Track</strong>
-      <small>Sectors 15 - 22 (8 Chapters)</small>
-    </span>
-  </a>
-  <a href="#domain-comparison-matrix" class="domain-nav-item active-matrix">
-    <span class="domain-nav-icon">⚖️</span>
-    <span class="domain-nav-text">
-      <strong>Domain Comparison Matrix</strong>
-      <small>3-Domain Architecture Differences</small>
-    </span>
-  </a>
+<a href="#domain-1-e-commerce-mastery" class="domain-nav-item active-ecom">
+<span class="domain-nav-icon">🛒</span>
+<span class="domain-nav-text">
+<strong>Domain 1: E-Commerce Track</strong>
+<small>Sectors 01 - 10 (10 Chapters)</small>
+</span>
+</a>
+<a href="#domain-2-enterprise-cms-mastery" class="domain-nav-item active-cms">
+<span class="domain-nav-icon">📝</span>
+<span class="domain-nav-text">
+<strong>Domain 2: Enterprise CMS Track</strong>
+<small>Sectors 11 - 14 (4 Chapters)</small>
+</span>
+</a>
+<a href="#domain-3-point-of-sale-pos-mastery" class="domain-nav-item active-pos">
+<span class="domain-nav-icon">📟</span>
+<span class="domain-nav-text">
+<strong>Domain 3: Point of Sale (POS) Track</strong>
+<small>Sectors 15 - 22 (8 Chapters)</small>
+</span>
+</a>
+<a href="#domain-4-enterprise-operations-and-sync" class="domain-nav-item active-matrix">
+<span class="domain-nav-icon">🏭</span>
+<span class="domain-nav-text">
+<strong>Domain 4: WMS, ERP, OMS, CRM &amp; BI</strong>
+<small>Sectors 23 - 27 (5 Chapters • NEW)</small>
+</span>
+</a>
 </div>
 
 ---
@@ -144,6 +144,24 @@ Developer များ အလွယ်ကူဆုံး ခွဲခြား�
 
 ---
 
+<span id="domain-4-enterprise-operations-and-sync"></span>
+
+## 🏭 Domain 4: Enterprise Operations & Omnichannel Sync (Sectors 23 မှ 27)
+
+Retail POS ဆိုင်ခွဲများ၊ B2B Wholesale နှင့် Online E-Commerce Store များအားလုံးကြားတွင် **Inventory (Stock)**, **Sales & COGS (ငွေကြေးနှင့် ကုန်ကျစရိတ်)**, **Order Routing**, **Customer Identity**, နှင့် **Marketing Attribution** များကို တစ်ပြေးညီ Sync လုပ်ဆောင်ရသော Enterprise Back-Office Architecture ဖြစ်ပါသည်။
+
+### 📋 Enterprise Operations & Omnichannel Sync Syllabus (အခန်းလိုက် မာတိကာ)
+
+| Sector | သင်ခန်းစာ ခေါင်းစဉ် | သီးသန့် လေ့လာရန် Link | အဓိက လေ့လာရမည့် အချက်များ |
+| :---: | :--- | :--- | :--- |
+| **23** | **WMS (Warehouse Management System)** | [Sector 23 သင်ခန်းစာ](/domain-knowledge/23_wms_warehouse_management_and_operations/) | 4-Level Bin Hierarchy, ATP Stock Formula, FEFO/FIFO Picking, Cycle Counting, Append-Only Stock Ledger နှင့် Retail/B2B/Online Sync |
+| **24** | **ERP (Financial Sync & COGS Valuation)** | [Sector 24 သင်ခန်းစာ](/domain-knowledge/24_erp_financial_sync_and_inventory_valuation/) | Double-Entry Journal Entries, Deferred Revenue, Landed Cost, WAC/FIFO COGS, Outbox Sync Queue နှင့် 3-Way Match Reconciliation |
+| **25** | **Distributed OMS (Omnichannel Routing)** | [Sector 25 သင်ခန်းစာ](/domain-knowledge/25_oms_distributed_order_routing_and_sync/) | Smart Order Routing (DOM), Split Shipments, BOPIS/BORIS/Ship-from-Store, Commercial vs Fulfillment Split နှင့် Cancel Race Conditions |
+| **26** | **CRM (Unified Customer 360 & Loyalty)** | [Sector 26 သင်ခန်းစာ](/domain-knowledge/26_crm_unified_customer_360_and_lifecycle/) | Identity Resolution (Golden Record), B2C vs B2B Account Hierarchy, Loyalty Points Ledger, RFM Segmentation နှင့် Consent Governance |
+| **27** | **Analytics, BI & Marketing Attribution** | [Sector 27 သင်ခန်းစာ](/domain-knowledge/27_analytics_marketing_attribution_and_bi_sync/) | Medallion ELT + Star Schema (`gold_fact_order_lines`), Contribution Margin, MER, LTV:CAC, Server-Side CAPI နှင့် Offline POS/B2B Conversion Sync |
+
+---
+
 <span id="career-study-roadmap"></span>
 
 ## 🎯 Developer တစ်ယောက်အတွက် လေ့လာမှု အကြံပြုချက် (Career Study Roadmap)
@@ -156,3 +174,5 @@ Developer များ အလွယ်ကူဆုံး ခွဲခြား�
    - [Sector 11: CMS Architecture & Editorial Workflow](/domain-knowledge/11_cms_architecture_and_core_concepts/) မှ [Sector 14: Top 10 CMS Problems & Laravel Guide](/domain-knowledge/14_cms_production_troubleshooting_and_laravel_guide/) အထိ လေ့လာပါ။ (အဓိက Focus: Editorial Workflows, DAM S3 Pipelines, Optimistic Lock, CDN Edge Caching)။
 3. **Retail, Dining & Restaurant POS Backend Engineer ဖြစ်လိုပါက**:
    - [Sector 15: POS Sales & Order Management](/domain-knowledge/15_pos_sales_and_order_management/) မှ [Sector 22: Top 10 POS Production Failures & Laravel Solutions](/domain-knowledge/22_pos_production_issues_and_laravel_solutions/) အထိ လေ့လာပါ။ (အဓိက Focus: Split Tender, Shift Opening/Closing Floats, Restaurant Floor & KDS/KOT, Recipe BOM Deductions)။
+4. **Omnichannel Enterprise Architect (Retail + B2B + Online Sync) ဖြစ်လိုပါက**:
+   - [Sector 23: WMS](/domain-knowledge/23_wms_warehouse_management_and_operations/) မှ [Sector 27: Analytics & Marketing Attribution](/domain-knowledge/27_analytics_marketing_attribution_and_bi_sync/) အထိ လေ့လာပါ။ (အဓိက Focus: Bin-Level ATP Sync, ERP Double-Entry & COGS, Distributed OMS Routing, Customer 360 Golden Record, Star Schema Contribution Margin)။

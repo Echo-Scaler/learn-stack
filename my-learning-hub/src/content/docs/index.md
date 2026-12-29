@@ -5,359 +5,534 @@ template: splash
 editUrl: false
 ---
 
-<div class="devlab-hero-wrapper not-content">
-<div class="devlab-hero">
-<div class="hero-left">
-<div class="hero-glyph">✦</div>
-<h1 class="hero-title">
-Full stack<br class="hero-br-pc"/>
-engineering &amp;<br class="hero-br-pc"/>
-language hub
+<div class="ls-hero-shell not-content">
+<div class="ls-hero-grid">
+<div class="ls-hero-copy">
+<div class="ls-eyebrow">
+<span class="ls-eyebrow-pulse"></span>
+<span>2026 LEARNING STUDIO &bull; 643+ PRODUCTION LESSONS</span>
+</div>
+<h1 class="ls-hero-title">
+Build senior-grade<br class="hero-br-pc" />
+<span class="ls-gradient-text">engineering &amp; language</span><br class="hero-br-pc" />
+mastery.
 </h1>
-<p class="hero-desc">
-Master modern software engineering, cloud architecture, and high-income language certifications (Japanese JLPT N1 &amp; TOEIC 800+) with comprehensive, production-grade resources.
+<p class="ls-hero-desc">
+Structured, hands-on curriculum for Full-Stack Backend, AWS Cloud &amp; DevOps, EC-CUBE 4 Enterprise, and high-income certifications (JLPT N1 &amp; TOEIC 800+) — written in clear English &amp; Burmese.
 </p>
-<div class="hero-actions">
-<a href="/#programs" class="btn-black" onclick="document.getElementById('programs')?.scrollIntoView({behavior:'smooth'})">LEARN NOW</a>
-<a href="/roadmaps/" class="btn-video">
-<div class="btn-video-avatar">▶</div>
-<span>STUDY ROADMAP</span>
+<div class="ls-hero-actions">
+<a href="#programs" class="ls-btn-primary" onclick="document.getElementById('programs')?.scrollIntoView({behavior:'smooth'}); return false;">
+<span>Explore 18 Tracks</span>
+<span aria-hidden="true">↓</span>
+</a>
+<a href="/roadmaps/" class="ls-btn-secondary">
+<span class="ls-btn-play" aria-hidden="true">▶</span>
+<span>Career Roadmaps</span>
 </a>
 </div>
-<div class="hero-guarantee">
-<span class="asterisk-red">✱</span>
-<span>643+ Production lessons, AWS Real Labs, Japanese N1 Mastery &amp; senior IQ architecture</span>
+<div class="ls-resume-card" id="lsResumeCard">
+<div class="ls-resume-left">
+<span class="ls-resume-badge" id="lsResumeBadge">QUICK START</span>
+<div class="ls-resume-title" id="lsResumeTitle">Pick a track or resume your last lesson</div>
+<div class="ls-resume-meta" id="lsResumeMeta">0 of 643+ lessons explored &bull; Progress saves automatically</div>
+</div>
+<a href="/php/00_overview/" class="ls-resume-cta" id="lsResumeLink">Start PHP →</a>
 </div>
 </div>
+<div class="ls-hero-studio">
+<div class="ls-studio-card">
+<div class="ls-studio-header">
+<div class="ls-studio-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+<span class="ls-studio-label">INTERACTIVE PATH EXPLORER</span>
+<span class="ls-studio-pill">18 TRACKS</span>
+</div>
+<div class="ls-studio-tabs" role="tablist" aria-label="Learning focus areas">
+<button type="button" class="ls-studio-tab is-active" role="tab" aria-selected="true" data-path-tab="backend">💻 Backend &amp; DB</button>
+<button type="button" class="ls-studio-tab" role="tab" aria-selected="false" data-path-tab="cloud">☁️ Cloud &amp; DevOps</button>
+<button type="button" class="ls-studio-tab" role="tab" aria-selected="false" data-path-tab="languages">⛩️ N1 &amp; TOEIC</button>
+</div>
+<div class="ls-studio-panel is-active" data-path-panel="backend">
+<div class="ls-panel-kpi-row">
+<div class="ls-kpi-box">
+<span class="ls-kpi-val">315+</span>
+<span class="ls-kpi-lbl">Lessons</span>
+</div>
+<div class="ls-kpi-box">
+<span class="ls-kpi-val">6 Tracks</span>
+<span class="ls-kpi-lbl">Core to Enterprise</span>
+</div>
+<div class="ls-kpi-box">
+<span class="ls-kpi-val">100%</span>
+<span class="ls-kpi-lbl">Real-Work Focus</span>
+</div>
+</div>
+<div class="ls-path-steps">
+<a href="/php/00_overview/" class="ls-path-step">
+<span class="ls-step-icon">🐘</span>
+<div class="ls-step-info">
+<strong>PHP 8.x &amp; GoF Patterns</strong>
+<span>24 Chapters &bull; OOP, MVC &amp; Caching</span>
+</div>
+<span class="ls-step-arrow">→</span>
+</a>
+<a href="/laravel/00_overview/" class="ls-path-step">
+<span class="ls-step-icon">🔺</span>
+<div class="ls-step-info">
+<strong>Laravel Enterprise &amp; MySQL HA</strong>
+<span>41 Chapters &bull; IoC, InnoDB &amp; Queues</span>
+</div>
+<span class="ls-step-arrow">→</span>
+</a>
+<a href="/eccube/00_overview/" class="ls-path-step">
+<span class="ls-step-icon">🛍️</span>
+<div class="ls-step-info">
+<strong>EC-CUBE 4 &amp; Java Spring Boot</strong>
+<span>237 Lessons &bull; Japan E-Com &amp; JVM</span>
+</div>
+<span class="ls-step-arrow">→</span>
+</a>
+</div>
+<a href="/php/00_overview/" class="ls-panel-launch">Launch Backend Path →</a>
+</div>
+<div class="ls-studio-panel" data-path-panel="cloud">
+<div class="ls-panel-kpi-row">
+<div class="ls-kpi-box">
+<span class="ls-kpi-val">190+</span>
+<span class="ls-kpi-lbl">Labs &amp; Guides</span>
+</div>
+<div class="ls-kpi-box">
+<span class="ls-kpi-val">7 Tracks</span>
+<span class="ls-kpi-lbl">Linux to K8s</span>
+</div>
+<div class="ls-kpi-box">
+<span class="ls-kpi-val">SAA-C03</span>
+<span class="ls-kpi-lbl">65-Q Mock Exam</span>
+</div>
+</div>
+<div class="ls-path-steps">
+<a href="/linux/00_overview/" class="ls-path-step">
+<span class="ls-step-icon">🐧</span>
+<div class="ls-step-info">
+<strong>Linux Server &amp; Git Enterprise</strong>
+<span>29 Labs &bull; systemd, Nginx &amp; Rebase</span>
+</div>
+<span class="ls-step-arrow">→</span>
+</a>
+<a href="/devops/00_overview/" class="ls-path-step">
+<span class="ls-step-icon">🐳</span>
+<div class="ls-step-info">
+<strong>Docker, Kubernetes &amp; CI/CD</strong>
+<span>60 Chapters &bull; Helm, IaC &amp; GitOps</span>
+</div>
+<span class="ls-step-arrow">→</span>
+</a>
+<a href="/aws/00_overview/" class="ls-path-step">
+<span class="ls-step-icon">☁️</span>
+<div class="ls-step-info">
+<strong>AWS CLF-C02 &amp; SAA Real Labs</strong>
+<span>105+ Modules &bull; VPC, ECS &amp; Bedrock</span>
+</div>
+<span class="ls-step-arrow">→</span>
+</a>
+</div>
+<a href="/devops-guide/00_overview/" class="ls-panel-launch">Launch Cloud &amp; DevOps Path →</a>
+</div>
+<div class="ls-studio-panel" data-path-panel="languages">
+<div class="ls-panel-kpi-row">
+<div class="ls-kpi-box">
+<span class="ls-kpi-val">570+</span>
+<span class="ls-kpi-lbl">N1 Vocab</span>
+</div>
+<div class="ls-kpi-box">
+<span class="ls-kpi-val">106+</span>
+<span class="ls-kpi-lbl">TOEIC Tests</span>
+</div>
+<div class="ls-kpi-box">
+<span class="ls-kpi-val">N1 / 800+</span>
+<span class="ls-kpi-lbl">Target Score</span>
+</div>
+</div>
+<div class="ls-path-steps">
+<a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="ls-path-step">
+<span class="ls-step-icon">⛩️</span>
+<div class="ls-step-info">
+<strong>JLPT N1 Grammar &amp; Star Questions</strong>
+<span>10 Modules &bull; Romaji + Burmese Keys</span>
+</div>
+<span class="ls-step-arrow">→</span>
+</a>
+<a href="/japanese-vocab/01_high_frequency_verbs/" class="ls-path-step">
+<span class="ls-step-icon">📖</span>
+<div class="ls-step-info">
+<strong>N1 Vocab (570+) &amp; Kanji Radicals</strong>
+<span>20 Modules &bull; 四字熟語 &amp; IT Lexicon</span>
+</div>
+<span class="ls-step-arrow">→</span>
+</a>
+<a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="ls-path-step">
+<span class="ls-step-icon">🎯</span>
+<div class="ls-step-info">
+<strong>TOEIC 800+ 10-Week Mastery</strong>
+<span>75+ Practice Tests &amp; 10s Grammar</span>
+</div>
+<span class="ls-step-arrow">→</span>
+</a>
+</div>
+<a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="ls-panel-launch">Launch Language Path →</a>
+</div>
+</div>
+</div>
+</div>
+<div class="ls-proof-strip">
+<div class="ls-proof-item">
+<span class="ls-proof-num">643+</span>
+<span class="ls-proof-lbl">Production Lessons</span>
+</div>
+<div class="ls-proof-item">
+<span class="ls-proof-num">18</span>
+<span class="ls-proof-lbl">Structured Tracks</span>
+</div>
+<div class="ls-proof-item">
+<span class="ls-proof-num">192+</span>
+<span class="ls-proof-lbl">Deep-Dive Topics</span>
+</div>
+<div class="ls-proof-item">
+<span class="ls-proof-num">EN &bull; MM &bull; JP</span>
+<span class="ls-proof-lbl">Bilingual Explanations</span>
+</div>
+</div>
+</div>
 
-<div class="hero-right">
-<svg class="hero-art-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M 60 80 L 150 160 L 250 90 L 340 180" stroke="#18181b" stroke-width="2.5" stroke-linecap="round"/>
-<path d="M 150 160 L 100 280 L 220 330" stroke="#18181b" stroke-width="2.5" stroke-linecap="round"/>
-<rect x="50" y="70" width="28" height="28" rx="4" fill="#18181b"/>
-<rect x="136" y="146" width="28" height="28" rx="4" fill="#18181b"/>
-<rect x="236" y="76" width="28" height="28" rx="4" fill="#18181b"/>
-<rect x="326" y="166" width="28" height="28" rx="4" fill="#18181b"/>
-<rect x="86" y="266" width="28" height="28" rx="4" fill="#18181b"/>
-
-<polygon points="200,90 280,90 240,165" fill="#ef4444"/>
-
-<path d="M 390 70 C 430 80 460 120 440 160 C 470 190 440 240 400 230 C 370 250 330 220 340 180 C 310 140 340 90 390 70 Z" fill="#dbeafe" opacity="0.8"/>
-
-<g transform="rotate(-15 260 270)">
-<rect x="100" y="220" width="280" height="95" rx="47.5" fill="#4a8fa3"/>
-<circle cx="315" cy="267.5" r="34" fill="#ffffff"/>
-</g>
-
-<path d="M 40 280 C 70 330 90 420 80 480 C 30 490 0 450 0 380 C 0 320 20 270 40 280 Z" fill="#ef4444"/>
-
-<g transform="translate(140, 310)">
-<path d="M 70 0 L 140 140 L 95 130 L 105 210 L 65 210 L 65 130 L 0 140 Z" fill="#18181b"/>
-<circle cx="50" cy="80" r="1.5" fill="#ffffff" opacity="0.4"/>
-<circle cx="70" cy="70" r="1.5" fill="#ffffff" opacity="0.4"/>
-<circle cx="60" cy="110" r="1.5" fill="#ffffff" opacity="0.4"/>
-<circle cx="85" cy="100" r="1.5" fill="#ffffff" opacity="0.4"/>
-<circle cx="45" cy="120" r="1.5" fill="#ffffff" opacity="0.4"/>
-</g>
-
-<g transform="translate(390, 400)">
-<circle cx="0" cy="0" r="16" fill="#cbd5e1"/>
-<circle cx="0" cy="-24" r="5" fill="#cbd5e1"/>
-<circle cx="17" cy="-17" r="5" fill="#cbd5e1"/>
-<circle cx="24" cy="0" r="5" fill="#cbd5e1"/>
-<circle cx="17" cy="17" r="5" fill="#cbd5e1"/>
-<circle cx="0" cy="24" r="5" fill="#cbd5e1"/>
-<circle cx="-17" cy="17" r="5" fill="#cbd5e1"/>
-<circle cx="-24" cy="0" r="5" fill="#cbd5e1"/>
-<circle cx="-17" cy="-17" r="5" fill="#cbd5e1"/>
-</g>
-
-<g transform="translate(460, 360)">
-<circle cx="0" cy="0" r="16" fill="#cbd5e1"/>
-<circle cx="0" cy="-24" r="5" fill="#cbd5e1"/>
-<circle cx="17" cy="-17" r="5" fill="#cbd5e1"/>
-<circle cx="24" cy="0" r="5" fill="#cbd5e1"/>
-<circle cx="17" cy="17" r="5" fill="#cbd5e1"/>
-<circle cx="0" cy="24" r="5" fill="#cbd5e1"/>
-<circle cx="-17" cy="17" r="5" fill="#cbd5e1"/>
-<circle cx="-24" cy="0" r="5" fill="#cbd5e1"/>
-<circle cx="-17" cy="-17" r="5" fill="#cbd5e1"/>
-</g>
+<section class="ls-catalog-section not-content" id="programs">
+<div class="ls-catalog-header">
+<div>
+<span class="ls-section-kicker">CURATED CURRICULUM</span>
+<h2 class="ls-catalog-heading">Engineering &amp; Certification Programs</h2>
+<p class="ls-catalog-sub">Filter by discipline or search any skill to jump straight into hands-on lessons.</p>
+</div>
+<div class="ls-catalog-controls">
+<div class="ls-filter-tabs" role="tablist" aria-label="Filter programs by category">
+<button type="button" class="ls-filter-tab is-active" data-cat="all">All <span class="ls-tab-count">18</span></button>
+<button type="button" class="ls-filter-tab" data-cat="backend">Backend &amp; DB <span class="ls-tab-count">5</span></button>
+<button type="button" class="ls-filter-tab" data-cat="cloud">Cloud &amp; DevOps <span class="ls-tab-count">7</span></button>
+<button type="button" class="ls-filter-tab" data-cat="commerce">E-Commerce <span class="ls-tab-count">2</span></button>
+<button type="button" class="ls-filter-tab" data-cat="languages">JLPT N1 &amp; TOEIC <span class="ls-tab-count">4</span></button>
+</div>
+<div class="ls-track-search-wrap">
+<svg class="ls-track-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="11" cy="11" r="8"></circle>
+<line x1="21" y1="21" x2="16.65" y2="16.65"></line>
 </svg>
-</div>
-</div>
-
-<div class="devlab-stats-grid">
-<div class="stat-cell">
-<div class="avatars-group">
-<div class="avatar-circle">LS</div>
-<div class="avatar-circle">Dev</div>
-<div class="avatar-circle">Pro</div>
-</div>
-<div class="stat-number">643+</div>
-<div class="stat-label">Production Lessons</div>
-</div>
-<div class="stat-cell">
-<div class="stat-number">192+</div>
-<div class="stat-label">In-Depth Topics</div>
-</div>
-<div class="stat-cell">
-<div class="stat-number">15 Tracks</div>
-<div class="stat-label">Beginner to Senior Level</div>
-</div>
-<div class="stat-cell">
-<div class="tech-brands-list">
-<span style="color:#eab308; font-weight:700;">Linux</span>
-<span>•</span>
-<span>PHP</span>
-<span>•</span>
-<span>Laravel</span>
-<span>•</span>
-<span>MySQL</span>
-<span>•</span>
-<span style="color:#ea580c; font-weight:700;">Java</span>
-<span>•</span>
-<span style="color:#f05032; font-weight:700;">Git</span>
-<span>•</span>
-<span>Docker</span>
-<span>•</span>
-<span style="color:#f59e0b; font-weight:700;">AWS</span>
-<span>•</span>
-<span style="color:#0284c7; font-weight:700;">Network</span>
+<input type="search" id="lsTrackFilterInput" class="ls-track-search-input" placeholder="Filter tracks (e.g. AWS, Laravel, N1)..." aria-label="Filter tracks" />
 </div>
 </div>
 </div>
+<div class="ls-bento-grid" id="lsBentoGrid">
+<a href="/php/00_overview/" class="ls-bento-card accent-php" data-category="backend" data-keywords="php oop mvc gof design patterns backend caching">
+<div class="ls-card-top">
+<span class="ls-card-icon">🐘</span>
+<span class="ls-card-pill">Track 01 &bull; Backend</span>
 </div>
-
-<div class="catalog-section not-content" id="programs">
-<div class="catalog-header-wrap">
-<div>
-<h2 class="catalog-heading">Engineering &amp; Certification Programs</h2>
-<p class="catalog-sub">Select your learning path from beginner syntax to enterprise architecture &amp; language mastery.</p>
-</div>
-<div class="track-filter-bar">
-<a href="/devops-guide/00_overview/" class="track-pill" style="border-color:#0ea5e9; color:#0ea5e9;">🚀 DevOps Guide (14 Steps)</a>
-<a href="/linux/00_overview/" class="track-pill track-pill-linux">🐧 Linux (22 Labs)</a>
-<a href="/git/00_overview/" class="track-pill track-pill-git">🐙 Git &amp; GitHub (7 Ch)</a>
-<a href="/java/00_overview/" class="track-pill track-pill-java">☕ Java (20 Ch)</a>
-<a href="/php/00_overview/" class="track-pill track-pill-php">🐘 PHP (24 Ch)</a>
-<a href="/javascript/00_overview/" class="track-pill track-pill-js">⚡ JavaScript (13 Ch)</a>
-<a href="/laravel/00_overview/" class="track-pill track-pill-laravel">🔺 Laravel (20 Ch)</a>
-<a href="/mysql/00_overview/" class="track-pill track-pill-mysql">🗄️ MySQL (21 Ch)</a>
-<a href="/devops/00_overview/" class="track-pill track-pill-devops">🐳 Docker &amp; DevOps (46 Ch)</a>
-<a href="/aws/00_overview/" class="track-pill track-pill-aws">☁️ AWS Labs (41 Labs)</a>
-<a href="/networking/00_overview/" class="track-pill track-pill-net">🌐 Networking (12 Modules)</a>
-<a href="/eccube/00_overview/" class="track-pill track-pill-eccube">🛍️ EC-CUBE 4 (217 Ch)</a>
-<a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="track-pill track-pill-grammar">⛩️ N1 Grammar (10 Lessons)</a>
-<a href="/japanese-vocab/01_high_frequency_verbs/" class="track-pill track-pill-vocab">📖 N1 Vocab (570+ Words)</a>
-<a href="/japanese-kanji/00_n1_kanji_overview_and_strategy/" class="track-pill track-pill-kanji">🈸 N1 Kanji (10 Modules)</a>
-<a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="track-pill track-pill-toeic">🎯 TOEIC 800+ (106 Ch)</a>
-</div>
-</div>
-
-<div class="catalog-grid">
-<a href="/php/00_overview/" class="catalog-card card-highlight-php">
-<div>
-<span class="catalog-card-tag tag-php">Track 01 • Backend</span>
 <h3>PHP Core &amp; Design Patterns</h3>
 <p>PHP 8.x Syntax၊ OOP Architecture၊ MVC Pattern၊ PDO Database နှင့် GoF Design Patterns (Singleton, Factory, Repository, Strategy) များ။</p>
-</div>
-<div class="catalog-card-footer">
-<span>24 Chapters (3 Sections)</span>
-<span class="footer-action-php">Start Program ↗</span>
+<div class="ls-card-footer">
+<span class="ls-card-meta">24 Chapters &bull; 3 Sections</span>
+<span class="ls-card-cta">Start Program ↗</span>
 </div>
 </a>
-
-<a href="/javascript/00_overview/" class="catalog-card card-highlight-js">
-<div>
-<span class="catalog-card-tag tag-js">Track 02 • Frontend &amp; Runtime</span>
+<a href="/javascript/00_overview/" class="ls-bento-card accent-js" data-category="backend" data-keywords="javascript js es6 v8 event loop closures promises async frontend">
+<div class="ls-card-top">
+<span class="ls-card-icon">⚡</span>
+<span class="ls-card-pill">Track 02 &bull; Runtime</span>
+</div>
 <h3>Modern JavaScript (ES6+ to V8)</h3>
 <p>V8 Engine Architecture၊ Event Loop၊ Closures၊ Promises၊ Async/Await၊ DOM Events နှင့် Memory Optimization နည်းဗျူဟာများ။</p>
-</div>
-<div class="catalog-card-footer">
-<span>13 Chapters (2 Sections)</span>
-<span class="footer-action-js">Start Program ↗</span>
+<div class="ls-card-footer">
+<span class="ls-card-meta">13 Chapters &bull; 2 Sections</span>
+<span class="ls-card-cta">Start Program ↗</span>
 </div>
 </a>
-
-<a href="/laravel/00_overview/" class="catalog-card card-highlight-laravel">
-<div>
-<span class="catalog-card-tag tag-laravel">Track 03 • Framework</span>
+<a href="/laravel/00_overview/" class="ls-bento-card accent-laravel" data-category="backend" data-keywords="laravel php framework eloquent ioc sanctum redis queues api">
+<div class="ls-card-top">
+<span class="ls-card-icon">🔺</span>
+<span class="ls-card-pill">Track 03 &bull; Framework</span>
+</div>
 <h3>Laravel Enterprise Architecture</h3>
 <p>Request Lifecycle၊ Service Container၊ Eloquent Relationships၊ Sanctum API၊ Async Queues၊ Redis Caching နှင့် AWS Integration။</p>
-</div>
-<div class="catalog-card-footer">
-<span>20 Chapters (3 Sections)</span>
-<span class="footer-action-laravel">Start Program ↗</span>
+<div class="ls-card-footer">
+<span class="ls-card-meta">20 Chapters &bull; 3 Sections</span>
+<span class="ls-card-cta">Start Program ↗</span>
 </div>
 </a>
-
-<a href="/mysql/00_overview/" class="catalog-card card-highlight-mysql">
-<div>
-<span class="catalog-card-tag tag-mysql">Track 04 • Database</span>
+<a href="/mysql/00_overview/" class="ls-bento-card accent-mysql" data-category="backend" data-keywords="mysql sql database innodb indexing explain acid partitioning replication">
+<div class="ls-card-top">
+<span class="ls-card-icon">🗄️</span>
+<span class="ls-card-pill">Track 04 &bull; Database</span>
+</div>
 <h3>MySQL Production Database</h3>
 <p>InnoDB Engine၊ B-Tree Indexing Deep Dive၊ EXPLAIN Plans၊ ACID Isolation Levels၊ Partitioning နှင့် Replication Clustering။</p>
-</div>
-<div class="catalog-card-footer">
-<span>21 Chapters (3 Sections)</span>
-<span class="footer-action-mysql">Start Program ↗</span>
+<div class="ls-card-footer">
+<span class="ls-card-meta">21 Chapters &bull; 3 Sections</span>
+<span class="ls-card-cta">Start Program ↗</span>
 </div>
 </a>
-
-<a href="/eccube/00_overview/" class="catalog-card card-highlight-eccube">
-<div>
-<span class="catalog-card-tag tag-eccube">Track 05 • E-Commerce CMS</span>
+<a href="/eccube/00_overview/" class="ls-bento-card accent-eccube" data-category="commerce" data-keywords="eccube ec-cube symfony doctrine ecommerce japan cms database plugins">
+<div class="ls-card-top">
+<span class="ls-card-icon">🛍️</span>
+<span class="ls-card-pill">Track 05 &bull; E-Commerce</span>
+</div>
 <h3>EC-CUBE 4 Special Enterprise</h3>
 <p>Japan No.1 E-Commerce CMS Architecture (Symfony + Doctrine)၊ Database Internals၊ 40 Client Tasks နှင့် 17 Client Requirements မော်ဂျူးများ။</p>
-</div>
-<div class="catalog-card-footer">
-<span>217 Lessons (5 Sections)</span>
-<span class="footer-action-eccube">Start Program ↗</span>
+<div class="ls-card-footer">
+<span class="ls-card-meta">217 Lessons &bull; 5 Sections</span>
+<span class="ls-card-cta">Start Program ↗</span>
 </div>
 </a>
-
-<a href="/devops/00_overview/" class="catalog-card card-highlight-devops">
-<div>
-<span class="catalog-card-tag tag-devops">Track 06 • DevOps &amp; Cloud</span>
+<a href="/devops/00_overview/" class="ls-bento-card accent-devops" data-category="cloud" data-keywords="docker kubernetes k8s helm devops containers compose cloud">
+<div class="ls-card-top">
+<span class="ls-card-icon">🐳</span>
+<span class="ls-card-pill">Track 06 &bull; DevOps</span>
+</div>
 <h3>Docker &amp; DevOps Cloud Mastery</h3>
 <p>Multi-stage Builds၊ Docker Compose Orchestration၊ Production LEMP Stack၊ Kubernetes (Pods, Ingress, Helm) နှင့် AWS Deployment။</p>
-</div>
-<div class="catalog-card-footer">
-<span>46 Chapters (2 Sections)</span>
-<span class="footer-action-devops">Start Program ↗</span>
+<div class="ls-card-footer">
+<span class="ls-card-meta">46 Chapters &bull; 2 Sections</span>
+<span class="ls-card-cta">Start Program ↗</span>
 </div>
 </a>
-
-<a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="catalog-card card-highlight-toeic">
-<div>
-<span class="catalog-card-tag tag-toeic">Track 07 • Language Exam</span>
+<a href="/toeic/00_study_plan_roadmap/01_score_breakdown_and_strategy/" class="ls-bento-card accent-toeic" data-category="languages" data-keywords="toeic english exam 800 grammar vocabulary reading listening">
+<div class="ls-card-top">
+<span class="ls-card-icon">🎯</span>
+<span class="ls-card-pill">Track 07 &bull; English Exam</span>
+</div>
 <h3>TOEIC Exam Preparation Hub</h3>
 <p>၁၀ ပတ်အတွင်း အမှတ် ၈၀၀ ကျော်ရယူနိုင်မည့် Study Roadmap၊ ၁၀ စက္ကန့် သဒ္ဒါ လျှို့ဝှက်ချက်များ၊ Essential Vocab 800 နှင့် Real Exam Simulations။</p>
-</div>
-<div class="catalog-card-footer">
-<span>106 Tests &amp; Guides (8 Sections)</span>
-<span class="footer-action-toeic">Start Program ↗</span>
+<div class="ls-card-footer">
+<span class="ls-card-meta">106 Tests &amp; Guides</span>
+<span class="ls-card-cta">Start Program ↗</span>
 </div>
 </a>
-
-<a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="catalog-card card-highlight-japanese">
-<div>
-<span class="catalog-card-tag tag-japanese">Track 08 • Japanese N1 Grammar <span class="tag-badge-new">NEW</span></span>
+<a href="/japanese-grammar/00_n1_overview_and_strategy/01_n1_exam_structure_and_study_guide/" class="ls-bento-card accent-japanese" data-category="languages" data-keywords="japanese jlpt n1 grammar romaji star questions">
+<div class="ls-card-top">
+<span class="ls-card-icon">⛩️</span>
+<span class="ls-card-pill">Track 08 &bull; JLPT N1 <span class="ls-mini-badge">NEW</span></span>
+</div>
 <h3>Japanese N1 Grammar Mastery Hub</h3>
-<p>JLPT N1 အဆင့်မြင့် သဒ္ဒါ (၁၀၀ ကျော်)၊ ကာလဆက်စပ်မှု၊ အကြောင်းပြချက်၊ ကန့်သတ်ချက်၊ ဆန့်ကျင်ဘက်၊ ပြင်းထန်စိတ်ခံစားမှု၊ မဖြစ်မနေတာဝန်နှင့် ရှေးဟောင်းပုံစံများ (မြန်မာလို ရှင်းလင်းချက် + Romaji + စာမေးပွဲစစ်မေးခွန်းများ)။</p>
-</div>
-<div class="catalog-card-footer">
-<span>10 Modules &amp; Real Exams</span>
-<span class="footer-action-japanese">Start Grammar ↗</span>
+<p>JLPT N1 အဆင့်မြင့် သဒ္ဒါ (၁၀၀ ကျော်)၊ ကာလဆက်စပ်မှု၊ အကြောင်းပြချက်၊ ကန့်သတ်ချက်၊ ဆန့်ကျင်ဘက်နှင့် ရှေးဟောင်းပုံစံများ (မြန်မာလို + Romaji)။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">10 Modules &amp; Real Exams</span>
+<span class="ls-card-cta">Start Grammar ↗</span>
 </div>
 </a>
-
-<a href="/japanese-vocab/01_high_frequency_verbs/" class="catalog-card card-highlight-vocab">
-<div>
-<span class="catalog-card-tag tag-vocab">Track 09 • Japanese N1 Vocabulary <span class="tag-badge-new" style="background:#0284c7;">570+ WORDS</span></span>
+<a href="/japanese-vocab/01_high_frequency_verbs/" class="ls-bento-card accent-vocab" data-category="languages" data-keywords="japanese jlpt n1 vocabulary vocab verbs nouns idioms it lexicon">
+<div class="ls-card-top">
+<span class="ls-card-icon">📖</span>
+<span class="ls-card-pill">Track 09 &bull; 570+ Words</span>
+</div>
 <h3>Japanese N1 Vocabulary 570+ Mastery</h3>
-<p>မရှိမဖြစ် ကြိယာ၊ နာမ်၊ နာမဝိသေသန၊ ကြိယာဝိသေသန၊ လေးလုံးစပ်စကားပုံ (四字熟語 ၅၀)၊ အသံတုအမူအရာပြ (၅၀)၊ အဓိပ္ပာယ်တူ ထောင်ချောက်များနှင့် IT/စီးပွားရေး ဝေါဟာရများ (Romaji + မြန်မာလို အသေးစိတ်)။</p>
-</div>
-<div class="catalog-card-footer">
-<span>10 Modules (570+ Vocabs)</span>
-<span class="footer-action-vocab">Start Vocab ↗</span>
-</div>
-</a>
-
-<a href="/aws/00_overview/" class="catalog-card card-highlight-aws">
-<div>
-<span class="catalog-card-tag tag-aws">Track 10 • Cloud Architecture &amp; DevOps <span class="tag-badge-new" style="background:#f59e0b;">REAL LABS</span></span>
-<h3>AWS Cloud &amp; Solutions Architect Mastery</h3>
-<p>Production Cloud Architecture၊ VPC၊ IAM၊ EC2၊ ALB၊ RDS Aurora၊ ECS Fargate၊ Lambda Serverless၊ Terraform CI/CD၊ SAA-C03 Real-World Scenarios နှင့် ဂျပန် IT လုပ်ငန်းခွင်သုံး 障害対応 Runbooks များ (မြန်မာဘာသာ လက်တွေ့ Lab အပြည့်အစုံ)။</p>
-</div>
-<div class="catalog-card-footer">
-<span>41 Chapters &amp; SAA-C03 Exams (3 Sections)</span>
-<span class="footer-action-aws">Start AWS Labs ↗</span>
+<p>မရှိမဖြစ် ကြိယာ၊ နာမ်၊ နာမဝိသေသန၊ လေးလုံးစပ်စကားပုံ (四字熟語 ၅၀)၊ အသံတုအမူအရာပြ (၅၀) နှင့် IT/စီးပွားရေး ဝေါဟာရများ။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">10 Modules &bull; 570+ Words</span>
+<span class="ls-card-cta">Start Vocab ↗</span>
 </div>
 </a>
-
-<a href="/japanese-kanji/00_n1_kanji_overview_and_strategy/" class="catalog-card card-highlight-kanji">
-<div>
-<span class="catalog-card-tag tag-kanji">Track 11 • Japanese N1 Kanji <span class="tag-badge-new" style="background:#e11d48;">N1 KANJI</span></span>
-<h3>Japanese N1 Kanji &amp; Readings Mastery</h3>
-<p>JLPT N1 အဆင့် မဖြစ်မနေသိထားရမည့် ခက်ခဲသော Kanji များ၊ Radicals (部首)၊ စာလုံးတူထောင်ချောက်များ၊ အထူးအသံထွက်များ (当て字)၊ လေးလုံးစပ်စကားပုံ (四字熟語) နှင့် ဂျပန် IT လုပ်ငန်းခွင်သုံး Kanji များကို Romaji နှင့် မြန်မာလို စနစ်တကျ လက်တွေ့လေ့ကျင့်ခန်းများဖြင့် ရှင်းလင်းထားခြင်း။</p>
+<a href="/aws/00_overview/" class="ls-bento-card accent-aws" data-category="cloud" data-keywords="aws cloud saa solutions architect vpc ec2 ecs rds lambda terraform labs">
+<div class="ls-card-top">
+<span class="ls-card-icon">☁️</span>
+<span class="ls-card-pill">Track 10 &bull; Real Labs</span>
 </div>
-<div class="catalog-card-footer">
-<span>10 In-Depth Modules</span>
-<span class="footer-action-kanji">Start Kanji ↗</span>
-</div>
-</a>
-
-<a href="/networking/00_overview/" class="catalog-card" style="border: 1px solid rgba(14, 165, 233, 0.35);">
-<div>
-<span class="catalog-card-tag" style="background: rgba(14, 165, 233, 0.15); color: #0284c7; border: 1px solid rgba(14, 165, 233, 0.3);">Track 12 • Networking &amp; Automation <span class="tag-badge-new" style="background:#0284c7;">NEW</span></span>
-<h3>Enterprise Networking &amp; Cloud Automation</h3>
-<p>ကွန်ရက်အခြေခံ (IP, TCP/UDP, DNS, HTTP/S, NAT, SG, NACL, IAM)၊ OSI 7 Layers၊ Subnetting (CIDR/VLSM Math)၊ AWS VPC Multi-Tier Architecture နှင့် Terraform IaC အလိုအလျောက် တည်ဆောက်ခြင်း လမ်းညွှန်။</p>
-</div>
-<div class="catalog-card-footer">
-<span>12 Dedicated Modules (45 Lessons &amp; Labs)</span>
-<span style="color:#0284c7; font-weight:700;">Start Networking ↗</span>
+<h3>AWS Cloud &amp; Solutions Architect</h3>
+<p>Production Cloud Architecture၊ VPC၊ IAM၊ EC2၊ ALB၊ RDS Aurora၊ ECS Fargate၊ Lambda Serverless၊ Terraform CI/CD နှင့် ဂျပန် IT Runbooks များ။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">41 Labs &amp; SAA-C03 Exams</span>
+<span class="ls-card-cta">Start AWS Labs ↗</span>
 </div>
 </a>
-
-<a href="/java/00_overview/" class="catalog-card card-highlight-java">
-<div>
-<span class="catalog-card-tag tag-java">Track 13 • Enterprise Backend <span class="tag-badge-new" style="background:#ea580c;">ENTERPRISE</span></span>
-<h3>Java Enterprise Architecture &amp; Spring Boot</h3>
-<p>JVM Memory Internals၊ OOP Masterclass၊ Concurrency၊ GoF Patterns၊ HikariCP နှင့် 5-Level Developer Curriculum (Core, SQL/JPA, Spring Boot, Pro Tools, Production/Docker) (မြန်မာဘာသာ အပြည့်အစုံ)။</p>
+<a href="/japanese-kanji/00_n1_kanji_overview_and_strategy/" class="ls-bento-card accent-kanji" data-category="languages" data-keywords="japanese jlpt n1 kanji radicals ateji readings">
+<div class="ls-card-top">
+<span class="ls-card-icon">🈸</span>
+<span class="ls-card-pill">Track 11 &bull; N1 Kanji</span>
 </div>
-<div class="catalog-card-footer">
-<span>20 In-Depth Modules (4 Sections)</span>
-<span class="footer-action-java">Start Java ↗</span>
+<h3>Japanese N1 Kanji &amp; Readings</h3>
+<p>JLPT N1 အဆင့် ခက်ခဲသော Kanji များ၊ Radicals (部首)၊ စာလုံးတူထောင်ချောက်များ၊ အထူးအသံထွက်များ (当て字) နှင့် ဂျပန် IT လုပ်ငန်းခွင်သုံး Kanji များ။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">10 In-Depth Modules</span>
+<span class="ls-card-cta">Start Kanji ↗</span>
 </div>
 </a>
-
-<a href="/git/00_overview/" class="catalog-card card-highlight-git">
-<div>
-<span class="catalog-card-tag tag-git" style="color:#f05032; font-weight:700;">Track 14 • DevOps &amp; Engineering <span class="tag-badge-new" style="background:#f05032; color:#fff;">VERSION CONTROL</span></span>
+<a href="/networking/00_overview/" class="ls-bento-card accent-net" data-category="cloud" data-keywords="networking cidr vlsm subnetting tcp udp dns vpc terraform automation">
+<div class="ls-card-top">
+<span class="ls-card-icon">🌐</span>
+<span class="ls-card-pill">Track 12 &bull; Networking</span>
+</div>
+<h3>Enterprise Networking &amp; IaC</h3>
+<p>ကွန်ရက်အခြေခံ (IP, TCP/UDP, DNS, HTTP/S, NAT, SG, NACL, IAM)၊ OSI 7 Layers၊ Subnetting (CIDR/VLSM Math) နှင့် Terraform VPC Automation။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">12 Modules &bull; 45 Labs</span>
+<span class="ls-card-cta">Start Networking ↗</span>
+</div>
+</a>
+<a href="/java/00_overview/" class="ls-bento-card accent-java" data-category="backend" data-keywords="java spring boot jvm concurrency jpa backend enterprise">
+<div class="ls-card-top">
+<span class="ls-card-icon">☕</span>
+<span class="ls-card-pill">Track 13 &bull; Enterprise</span>
+</div>
+<h3>Java Enterprise &amp; Spring Boot</h3>
+<p>JVM Memory Internals၊ OOP Masterclass၊ Concurrency၊ GoF Patterns၊ HikariCP နှင့် 5-Level Developer Curriculum (Core, SQL/JPA, Spring Boot)။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">20 Modules &bull; 4 Sections</span>
+<span class="ls-card-cta">Start Java ↗</span>
+</div>
+</a>
+<a href="/git/00_overview/" class="ls-bento-card accent-git" data-category="cloud" data-keywords="git github rebase reflog commits version control devops">
+<div class="ls-card-top">
+<span class="ls-card-icon">🐙</span>
+<span class="ls-card-pill">Track 14 &bull; Version Control</span>
+</div>
 <h3>Git &amp; GitHub Enterprise Mastery</h3>
-<p>Git Object Internals (Blobs/Trees/Commits)၊ Atomic Commits (git add -p)၊ Interactive Rebase (-i)၊ Merge Conflicts Resolution၊ Trunk-Based vs GitFlow နှင့် git reflog Disaster Recovery (မြန်မာဘာသာ အပြည့်အစုံ)။</p>
-</div>
-<div class="catalog-card-footer">
-<span>7 In-Depth Modules (3 Sections)</span>
-<span style="color:#f05032; font-weight:700;">Start Git ↗</span>
+<p>Git Object Internals (Blobs/Trees/Commits)၊ Atomic Commits (git add -p)၊ Interactive Rebase (-i)၊ Trunk-Based vs GitFlow နှင့် git reflog Recovery။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">7 Modules &bull; 3 Sections</span>
+<span class="ls-card-cta">Start Git ↗</span>
 </div>
 </a>
+<a href="/linux/00_overview/" class="ls-bento-card accent-linux" data-category="cloud" data-keywords="linux server systemd nginx ssh bash firewall labs devops">
+<div class="ls-card-top">
+<span class="ls-card-icon">🐧</span>
+<span class="ls-card-pill">Track 15 &bull; 22 Labs</span>
+</div>
+<h3>Linux Server Engineering</h3>
+<p>Filesystem Hierarchy Standard၊ systemd Services၊ Storage &amp; Mounts၊ UFW Firewalls၊ Nginx SSL Reverse Proxy နှင့် Bash Automation Labs။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">22 Production Labs</span>
+<span class="ls-card-cta">Start Linux ↗</span>
+</div>
+</a>
+<a href="/devops-guide/00_overview/" class="ls-bento-card accent-devops" data-category="cloud" data-keywords="devops guide roadmap ci cd terraform ansible monitoring kubernetes">
+<div class="ls-card-top">
+<span class="ls-card-icon">🚀</span>
+<span class="ls-card-pill">Track 16 &bull; 14 Steps</span>
+</div>
+<h3>DevOps Engineer Master Guide</h3>
+<p>Linux Fundamentals, Networking, Git, Bash Automation, Docker, CI/CD Actions, AWS Production Architecture, Terraform IaC, Ansible &amp; K8s။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">14 Modules &amp; 4 Capstones</span>
+<span class="ls-card-cta">Start Guide ↗</span>
+</div>
+</a>
+<a href="/aws-cloud-practitioner/00_overview/" class="ls-bento-card accent-aws" data-category="cloud" data-keywords="aws cloud practitioner clf-c02 foundational blueprint iam billing mock exam">
+<div class="ls-card-top">
+<span class="ls-card-icon">🎓</span>
+<span class="ls-card-pill">Track 17 &bull; CLF-C02</span>
+</div>
+<h3>AWS Cloud Practitioner Blueprint</h3>
+<p>Beginner မှ Advanced Production အထိ Cloud Concepts, Shared Responsibility, IAM, VPC, Bedrock GenAI, Billing Plans နှင့် 30-Q Mock Exam။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">14 Steps &amp; 30-Q Exam</span>
+<span class="ls-card-cta">Start CLF-C02 ↗</span>
+</div>
+</a>
+<a href="/domain-knowledge/00_overview/" class="ls-bento-card accent-domain" data-category="commerce" data-keywords="domain knowledge ecommerce cms pos restaurant oms wms erp crm analytics marketing attribution bi sync">
+<div class="ls-card-top">
+<span class="ls-card-icon">🛒</span>
+<span class="ls-card-pill">Track 18 &bull; Architecture</span>
+</div>
+<h3>E-Commerce, CMS, POS &amp; ERP/WMS</h3>
+<p>E-Commerce, CMS, Restaurant POS နှင့် Retail/B2B/Online ချိတ်ဆက်မှု (WMS, ERP COGS Sync, Distributed OMS, CRM 360 &amp; Analytics/Marketing BI)။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">27 Deep-Dive Chapters</span>
+<span class="ls-card-cta">Start Domain ↗</span>
+</div>
+</a>
+</div>
+<div class="ls-empty-state" id="lsEmptyState" hidden>
+<div class="ls-empty-icon">🔍</div>
+<h3>No matching tracks found</h3>
+<p>Try a different keyword like "AWS", "Laravel", "Docker", or "N1".</p>
+<button type="button" class="ls-empty-reset" id="lsResetFilterBtn">Show All 18 Tracks</button>
+</div>
+</section>
 
-<a href="/linux/00_overview/" class="catalog-card card-highlight-linux">
-<div>
-<span class="catalog-card-tag tag-linux" style="color:#eab308; font-weight:700;">Track 15 • Server Engineering <span class="tag-badge-new" style="background:#eab308; color:#000;">22 LABS</span></span>
-<h3>Linux Server Engineering Roadmap (22 Hands-on Labs)</h3>
-<p>Filesystem Hierarchy Standard၊ systemd Services၊ Storage &amp; Mounts၊ UFW Firewalls၊ Nginx SSL Reverse Proxy၊ Bash Automation နှင့် Mid/Advanced/Pro Real-Work Production Labs (မြန်မာဘာသာ အပြည့်အစုံ)။</p>
-</div>
-<div class="catalog-card-footer">
-<span>22 In-Depth Production Labs (9 Phases)</span>
-<span style="color:#eab308; font-weight:700;">Start Linux ↗</span>
-</div>
-</a>
+<script is:inline>
+(function() {
+  try {
+    var rawLast = localStorage.getItem('learnstack_last_lesson');
+    var visited = JSON.parse(localStorage.getItem('learnstack_visited') || '[]');
+    var badge = document.getElementById('lsResumeBadge');
+    var title = document.getElementById('lsResumeTitle');
+    var meta = document.getElementById('lsResumeMeta');
+    var link = document.getElementById('lsResumeLink');
+    if (rawLast && badge && title && meta && link) {
+      var last = JSON.parse(rawLast);
+      if (last && last.path) {
+        badge.textContent = 'CONTINUE LEARNING';
+        title.textContent = last.title || 'Resume your last lesson';
+        meta.textContent = visited.length + ' of 643+ lessons explored • Saved locally';
+        link.setAttribute('href', last.path);
+        link.textContent = 'Resume →';
+      }
+    }
+  } catch (e) {}
 
-<a href="/devops-guide/00_overview/" class="catalog-card" style="border-color: rgba(14, 165, 233, 0.4);">
-<div>
-<span class="catalog-card-tag" style="color:#0ea5e9; font-weight:700;">Track 16 • DevOps &amp; Cloud Infrastructure <span class="tag-badge-new" style="background:#0ea5e9; color:#fff;">14 STEPS</span></span>
-<h3>DevOps Engineer Master Guide (14 Steps &amp; Real Labs)</h3>
-<p>Linux Fundamentals, Networking, Git, Bash Automation, Docker, CI/CD Actions, AWS Production Architecture, Terraform IaC, Ansible, Monitoring &amp; K8s (မြန်မာဘာသာ အပြည့်အစုံ)။</p>
-</div>
-<div class="catalog-card-footer">
-<span>14 Modules, 4 Capstones &amp; Interview Prep</span>
-<span style="color:#0ea5e9; font-weight:700;">Start DevOps Guide ↗</span>
-</div>
-</a>
+  var pathTabs = document.querySelectorAll('[data-path-tab]');
+  var pathPanels = document.querySelectorAll('[data-path-panel]');
+  pathTabs.forEach(function(tab) {
+    tab.addEventListener('click', function() {
+      var target = tab.getAttribute('data-path-tab');
+      pathTabs.forEach(function(t) {
+        var active = t === tab;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      pathPanels.forEach(function(p) {
+        p.classList.toggle('is-active', p.getAttribute('data-path-panel') === target);
+      });
+    });
+  });
 
-<a href="/aws-cloud-practitioner/00_overview/" class="catalog-card card-highlight-aws">
-<div>
-<span class="catalog-card-tag tag-aws">Track 17 • AWS Foundational Blueprint <span class="tag-badge-new" style="background:#f59e0b;">CLF-C02</span></span>
-<h3>AWS Cloud Practitioner (CLF-C02) Master Blueprint</h3>
-<p>Beginner မှ Advanced Production အထိ Cloud Concepts, Shared Responsibility, IAM, VPC, Compute/Storage/DB, Bedrock GenAI, Billing/Support Plans နှင့် 30-Q Mock Exam (မြန်မာဘာသာ Step-by-Step အပြည့်အစုံ)။</p>
-</div>
-<div class="catalog-card-footer">
-<span>14 In-Depth Steps &amp; 30-Q Mock Exam</span>
-<span class="footer-action-aws">Start CLF-C02 ↗</span>
-</div>
-</a>
-</div>
-</div>
+  var filterTabs = document.querySelectorAll('.ls-filter-tab');
+  var searchInput = document.getElementById('lsTrackFilterInput');
+  var cards = document.querySelectorAll('.ls-bento-card');
+  var emptyState = document.getElementById('lsEmptyState');
+  var resetBtn = document.getElementById('lsResetFilterBtn');
+  var activeCat = 'all';
+
+  function applyCatalogFilter() {
+    var q = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+    var visibleCount = 0;
+    cards.forEach(function(card) {
+      var cat = card.getAttribute('data-category') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + (card.textContent || '');
+      var matchesCat = activeCat === 'all' || cat === activeCat;
+      var matchesQuery = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = matchesCat && matchesQuery;
+      card.style.display = show ? '' : 'none';
+      if (show) visibleCount++;
+    });
+    if (emptyState) {
+      emptyState.hidden = visibleCount > 0;
+    }
+  }
+
+  filterTabs.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      activeCat = btn.getAttribute('data-cat') || 'all';
+      filterTabs.forEach(function(b) { b.classList.toggle('is-active', b === btn); });
+      applyCatalogFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyCatalogFilter);
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function() {
+      activeCat = 'all';
+      if (searchInput) searchInput.value = '';
+      filterTabs.forEach(function(b) { b.classList.toggle('is-active', b.getAttribute('data-cat') === 'all'); });
+      applyCatalogFilter();
+    });
+  }
+})();
+</script>
