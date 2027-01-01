@@ -163,6 +163,15 @@ function classifyLesson(href: string, courseName: string) {
         subTag: 'Client Tasks'
       };
     }
+    if (normHref.includes('/11_symfony_composer_upgrade_mastery/')) {
+      return {
+        sectionKey: 'eccube_symfony_upgrade',
+        sectionTitle: '6. Symfony, Composer & Version Upgrades',
+        sectionIcon: '⚙️',
+        badge: 'SYMFONY & COMPOSER',
+        subTag: 'Upgrades & Auth/DI'
+      };
+    }
     if (normHref.includes('/09_template_design/')) {
       return {
         sectionKey: 'eccube_twig',
@@ -1242,6 +1251,27 @@ function classifyLesson(href: string, courseName: string) {
         subTag: 'Star Schema & CAPI'
       };
     }
+    if (clean.includes('28_aws_architecture_mindset')) {
+      return { sectionKey: 'domain_sec28', sectionTitle: 'Sector 28: AWS Architect Mindset & Capacity Math', sectionIcon: '🧭', badge: 'AWS MINDSET', subTag: 'NFRs & 6 Situations' };
+    }
+    if (clean.includes('29_aws_security_waf')) {
+      return { sectionKey: 'domain_sec29', sectionTitle: 'Sector 29: AWS Security (VPC, WAF, OAC & PCI)', sectionIcon: '🛡️', badge: 'AWS SECURITY', subTag: 'WAF, OAC & AI ACL' };
+    }
+    if (clean.includes('30_aws_finops')) {
+      return { sectionKey: 'domain_sec30', sectionTitle: 'Sector 30: AWS Fee & FinOps Optimization', sectionIcon: '💰', badge: 'AWS FINOPS', subTag: 'NAT, Egress & pgvector' };
+    }
+    if (clean.includes('31_aws_data_updates')) {
+      return { sectionKey: 'domain_sec31', sectionTitle: 'Sector 31: Data Updates, Caching & Flash Sale', sectionIcon: '⚡', badge: 'DATA & CACHE', subTag: 'Redis, SQS & Outbox' };
+    }
+    if (clean.includes('32_aws_compute')) {
+      return { sectionKey: 'domain_sec32', sectionTitle: 'Sector 32: Compute, Media & SES Email', sectionIcon: '⚙️', badge: 'COMPUTE & SES', subTag: 'ECS, Lambda & S3' };
+    }
+    if (clean.includes('33_aws_ai_rag')) {
+      return { sectionKey: 'domain_sec33', sectionTitle: 'Sector 33: AWS AI, Bedrock & Vector Search', sectionIcon: '🧠', badge: 'AWS AI & RAG', subTag: 'pgvector & Semantic Cache' };
+    }
+    if (clean.includes('34_aws_observability')) {
+      return { sectionKey: 'domain_sec34', sectionTitle: 'Sector 34: Observability, DR & Runbooks', sectionIcon: '🚨', badge: 'OPS & DR', subTag: 'Alarms, RTO/RPO & Fixes' };
+    }
   }
 
   // 11. DevOps Engineer Guide Track (14-Step Roadmap & Real-World Labs)
@@ -1310,6 +1340,84 @@ function classifyLesson(href: string, courseName: string) {
       return { sectionKey: 'devops_glossary', sectionTitle: 'DevOps Technical Glossary', sectionIcon: '📖', badge: 'GLOSSARY', subTag: '60+ Tech Terms' };
     }
     return { sectionKey: 'devops_general', sectionTitle: 'DevOps Engineer Master Guide', sectionIcon: '🚀', badge: 'DEVOPS', subTag: 'DevOps Guide' };
+  }
+
+  // 12. API Design & Implementation Track (REST, gRPC, GraphQL, WebSockets, Webhooks)
+  if (courseName === 'API Design & Implementation' || normHref.includes('/api/')) {
+    if (clean.includes('00_overview') || clean.includes('01_api_design_process')) {
+      return { sectionKey: 'api_foundations', sectionTitle: 'Section 1: API Design Process & Architecture', sectionIcon: '🧭', badge: 'PROCESS & ARCH', subTag: 'Contract-First & Security' };
+    }
+    if (clean.includes('02_rest_api') || clean.includes('03_rest_api')) {
+      return { sectionKey: 'api_rest', sectionTitle: 'Section 2: REST API Design & Production', sectionIcon: '🌐', badge: 'REST API', subTag: 'OpenAPI, Idempotency & ETag' };
+    }
+    if (clean.includes('04_grpc') || clean.includes('05_grpc')) {
+      return { sectionKey: 'api_grpc', sectionTitle: 'Section 3: gRPC & Protocol Buffers', sectionIcon: '⚡', badge: 'gRPC', subTag: 'HTTP/2, Protobuf & Mesh' };
+    }
+    if (clean.includes('06_graphql') || clean.includes('07_graphql')) {
+      return { sectionKey: 'api_graphql', sectionTitle: 'Section 4: GraphQL API & DataLoader', sectionIcon: '◈', badge: 'GRAPHQL', subTag: 'SDL, N+1 & Pagination' };
+    }
+    if (clean.includes('08_websockets') || clean.includes('09_webhooks')) {
+      return { sectionKey: 'api_realtime_events', sectionTitle: 'Section 5: WebSockets, SSE & Webhooks', sectionIcon: '🔔', badge: 'REALTIME & EVENTS', subTag: 'WSS, SSE, Redis & HMAC' };
+    }
+    if (clean.includes('10_ai_apis') || clean.includes('11_system_architecture')) {
+      return { sectionKey: 'api_ai_arch', sectionTitle: 'Section 6: AI/MCP APIs & System Architecture', sectionIcon: '🧠', badge: 'AI & ARCHITECTURE', subTag: 'MCP, RAG, Capacity & SLO' };
+    }
+    return { sectionKey: 'api_general', sectionTitle: 'API 設計・実装 (API Design)', sectionIcon: '🔌', badge: 'API', subTag: 'API Engineering' };
+  }
+
+  // 13. Junior AI Developer Track
+  if (courseName === 'Junior AI Developer' || normHref.includes('/junior-ai/')) {
+    if (clean.includes('00_overview') || clean.includes('00a_absolute_beginner') || clean.includes('00b_ai_ml_llm')) {
+      return { sectionKey: 'junior_ai_roadmap', sectionTitle: 'Junior AI Roadmap & Zero-to-One Concepts', sectionIcon: '🤖', badge: 'CONCEPTS & SETUP', subTag: 'Python, AI, LLM & RAG' };
+    }
+    if (clean.includes('01_data_and_ml')) {
+      return { sectionKey: 'junior_ai_ml', sectionTitle: 'Pillar 1: Data & ML Foundations', sectionIcon: '📊', badge: 'DATA & ML', subTag: 'Leakage, Metrics & Baseline' };
+    }
+    if (clean.includes('02_llm_apis')) {
+      return { sectionKey: 'junior_ai_llm', sectionTitle: 'Pillar 2: LLMs, RAG & Evals', sectionIcon: '🧠', badge: 'LLM & RAG', subTag: 'Chunking, Evals & Retries' };
+    }
+    if (clean.includes('03_ai_engineering')) {
+      return { sectionKey: 'junior_ai_eng', sectionTitle: 'Pillar 3: AI Engineering & Docker', sectionIcon: '⚙️', badge: 'ENGINEERING', subTag: 'FastAPI, Pytest & Docker' };
+    }
+    if (clean.includes('04_engineering_judgment') || clean.includes('05_required_portfolio') || clean.includes('08_working_as_junior_ai')) {
+      return { sectionKey: 'junior_ai_career', sectionTitle: 'Pillar 4: Judgment, Projects & JP Career', sectionIcon: '🏆', badge: 'CAREER & JAPAN', subTag: 'Trade-offs, 3 Projects & JP' };
+    }
+    if (clean.includes('06_real_work_ai') || clean.includes('07_python_async')) {
+      return { sectionKey: 'junior_ai_ops', sectionTitle: 'Pillar 5: MLOps, Async Streaming & Debugging', sectionIcon: '🚀', badge: 'MLOPS & DEBUG', subTag: 'K-Fold, SSE & Cost Math' };
+    }
+    return { sectionKey: 'junior_ai_general', sectionTitle: 'Junior AI Developer Mastery', sectionIcon: '🤖', badge: 'JUNIOR AI', subTag: 'AI Engineering' };
+  }
+
+  // 13. Network Engineer (Junior -> Mid Level)
+  if (courseName === 'Network Engineer (Junior → Mid)' || normHref.includes('/network-engineer/')) {
+    if (clean.includes('00_overview')) {
+      return { sectionKey: 'neteng_overview', sectionTitle: 'Master Roadmap & Role Matrix', sectionIcon: '🗺️', badge: 'ROADMAP', subTag: 'Junior → Mid' };
+    }
+    if (clean.includes('01_step1')) {
+      return { sectionKey: 'neteng_s1', sectionTitle: 'Step 1: Fundamentals & IP Addressing', sectionIcon: '🌐', badge: 'STEP 1', subTag: 'OSI, CIDR, ARP/DHCP/DNS' };
+    }
+    if (clean.includes('02_step2')) {
+      return { sectionKey: 'neteng_s2', sectionTitle: 'Step 2: Switching & LAN (Layer 2)', sectionIcon: '🔀', badge: 'STEP 2', subTag: 'VLAN, STP, LACP & PoE' };
+    }
+    if (clean.includes('03_step3')) {
+      return { sectionKey: 'neteng_s3', sectionTitle: 'Step 3: Routing & Path Selection (L3)', sectionIcon: '🧭', badge: 'STEP 3', subTag: 'OSPF, BGP, SVI & HSRP' };
+    }
+    if (clean.includes('04_step4')) {
+      return { sectionKey: 'neteng_s4', sectionTitle: 'Step 4: Network Security & Edge', sectionIcon: '🛡️', badge: 'STEP 4', subTag: 'NAT, ACL, VPN & AAA' };
+    }
+    if (clean.includes('05_step5')) {
+      return { sectionKey: 'neteng_s5', sectionTitle: 'Step 5: Operations & Troubleshooting', sectionIcon: '🔧', badge: 'STEP 5', subTag: 'Wireshark, SNMP & Change' };
+    }
+    if (clean.includes('06_step6')) {
+      return { sectionKey: 'neteng_s6', sectionTitle: 'Step 6: Wi-Fi, Cloud & Automation', sectionIcon: '⚡', badge: 'STEP 6', subTag: '802.1X, VPC & Netmiko' };
+    }
+    if (clean.includes('07_real_work')) {
+      return { sectionKey: 'neteng_labs', sectionTitle: 'Real-Work Tickets & Q&A Labs', sectionIcon: '🎯', badge: 'REAL WORK', subTag: '7 Q&A Cases' };
+    }
+    if (clean.includes('08_mid_level')) {
+      return { sectionKey: 'neteng_mid', sectionTitle: 'Mid-Level Extras (MLAG, QoS, BGP & SD-WAN)', sectionIcon: '🏗️', badge: 'MID LEVEL', subTag: 'vPC, QoS, BGP & RFO' };
+    }
+    return { sectionKey: 'neteng_general', sectionTitle: 'Network Engineer (Junior → Mid)', sectionIcon: '🔌', badge: 'NETWORKING', subTag: 'Enterprise Net' };
   }
 
   // Default fallback
@@ -2057,7 +2165,7 @@ const cleanCurrentTitle = currentEnrichedLesson ? currentEnrichedLesson.cleanTit
 
   .progress-fill {
     height: 100%;
-    background: linear-gradient(90deg, var(--sl-sector-primary, #ff5b00), var(--sl-sector-link-hover, #ff8a00));
+    background: var(--sl-sector-primary, #4338ca);
     border-radius: 9999px;
     transition: width 0.3s ease;
   }
@@ -2116,15 +2224,13 @@ const cleanCurrentTitle = currentEnrichedLesson ? currentEnrichedLesson.cleanTit
   }
 
   .page-pill:hover:not(.ellipsis):not(.disabled) {
-    background: var(--sl-sector-primary, #ff5b00);
+    background: var(--sl-sector-primary, #4338ca);
     color: #ffffff !important;
-    transform: translateY(-1px);
   }
 
   .page-pill.active {
-    background: var(--sl-sector-primary, #ff5b00);
+    background: var(--sl-sector-primary, #4338ca);
     color: #ffffff !important;
-    box-shadow: 0 2px 10px var(--sl-sector-glow, rgba(255, 91, 0, 0.35));
   }
 
   .page-pill.ellipsis {
@@ -2168,9 +2274,8 @@ const cleanCurrentTitle = currentEnrichedLesson ? currentEnrichedLesson.cleanTit
   }
 
   .lesson-card:hover:not(.disabled-card) {
-    border-color: var(--sl-sector-primary, #ff5b00);
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px var(--sl-sector-glow, rgba(0, 0, 0, 0.08));
+    border-color: var(--sl-sector-primary, #4338ca);
+    box-shadow: 0 4px 12px rgba(24, 24, 27, 0.08);
   }
 
   .next-card {
@@ -2184,8 +2289,8 @@ const cleanCurrentTitle = currentEnrichedLesson ? currentEnrichedLesson.cleanTit
   }
 
   .complete-card {
-    background: linear-gradient(135deg, var(--sl-sector-card-bg, rgba(255, 91, 0, 0.06)), rgba(255, 138, 0, 0.02));
-    border-color: var(--sl-sector-primary, #ff5b00);
+    background: var(--sl-sector-card-bg, rgba(67, 56, 202, 0.05));
+    border-color: var(--sl-sector-primary, #4338ca);
   }
 
   .card-arrow {
