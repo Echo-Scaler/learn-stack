@@ -1,13 +1,13 @@
 ---
-title: "Domain Knowledge Master Blueprint & Course Syllabus"
-description: "E-Commerce စနစ်၊ Enterprise CMS စနစ်၊ Point of Sale (POS) နှင့် WMS/ERP/OMS/CRM/Analytics Omnichannel Sync တို့၏ ဗိသုကာများနှင့် ၂၇ ခုသော သင်ခန်းစာများ စုစည်းမှု"
+title: "Domain Knowledge & Cloud Architecture Master Blueprint"
+description: "E-Commerce စနစ်၊ Enterprise CMS စနစ်၊ Point of Sale (POS)၊ WMS/ERP/OMS/CRM/Analytics Sync နှင့် AWS Cloud & AI Architecture (34 Chapters) စုစည်းမှု"
 ---
 
-# 🏛️ Domain Engineering Mastery: E-Commerce, CMS, POS & Enterprise Operations
+# 🏛️ Domain Engineering & AWS Cloud Architecture Mastery
 
-Production-grade Senior Engineer နှင့် Solutions Architect တစ်ယောက် ဖြစ်လာရန်အတွက် Framework နှင့် Programming Syntax သိရုံဖြင့် မလုံလောက်ပါ။ စီးပွားရေးလုပ်ငန်းများ၏ သဘောသဘာဝအလိုက် ကွဲပြားသော **Domain Business Logic**၊ **Data Integrity စည်းမျဉ်းများ** နှင့် **Concurrency စိန်ခေါ်မှုများ** ကို နားလည်ထားရပါမည်။
+Production-grade Senior Engineer နှင့် Solutions Architect တစ်ယောက် ဖြစ်လာရန်အတွက် Framework နှင့် Programming Syntax သိရုံဖြင့် မလုံလောက်ပါ။ စီးပွားရေးလုပ်ငန်းများ၏ သဘောသဘာဝအလိုက် ကွဲပြားသော **Domain Business Logic**၊ **Data Integrity စည်းမျဉ်းများ**၊ **Concurrency စိန်ခေါ်မှုများ** နှင့် **AWS Cloud & AI Architecture (Security, FinOps, Scaling & RAG)** တို့ကို နားလည်ထားရပါမည်။
 
-ဤ Course တွင် ခေတ်မီ Software Engineering ၏ အဓိက **Enterprise Domains (4 Core Tracks - စုစုပေါင်း ၂၇ ခန်း)** ကို အဆင့်ဆင့် ခွဲခြားလေ့လာနိုင်အောင် စနစ်တကျ ပြုစုထားပါသည်။
+ဤ Course တွင် ခေတ်မီ Software Engineering ၏ အဓိက **Enterprise Domains & AWS Cloud Architecture (5 Core Tracks - စုစုပေါင်း ၃၄ ခန်း)** ကို အဆင့်ဆင့် ခွဲခြားလေ့လာနိုင်အောင် စနစ်တကျ ပြုစုထားပါသည်။
 
 ---
 
@@ -29,6 +29,10 @@ Production-grade Senior Engineer နှင့် Solutions Architect တစ်�
 <div class="stat-cell">
 <div class="stat-number" style="font-size: 1.65rem; font-weight: 800; color: #0ea5e9;">5 Sectors</div>
 <div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">Part 4: WMS, ERP, OMS, CRM &amp; BI</div>
+</div>
+<div class="stat-cell">
+<div class="stat-number" style="font-size: 1.65rem; font-weight: 800; color: #6366f1;">7 Sectors</div>
+<div class="stat-label" style="font-size: 0.85rem; color: var(--sl-color-gray-3);">Part 5: AWS Cloud &amp; AI Archi</div>
 </div>
 </div>
 
@@ -59,7 +63,14 @@ Production-grade Senior Engineer နှင့် Solutions Architect တစ်�
 <span class="domain-nav-icon">🏭</span>
 <span class="domain-nav-text">
 <strong>Domain 4: WMS, ERP, OMS, CRM &amp; BI</strong>
-<small>Sectors 23 - 27 (5 Chapters • NEW)</small>
+<small>Sectors 23 - 27 (5 Chapters)</small>
+</span>
+</a>
+<a href="#domain-5-aws-cloud-and-ai-architecture" class="domain-nav-item active-ecom">
+<span class="domain-nav-icon">☁️</span>
+<span class="domain-nav-text">
+<strong>Domain 5: AWS Cloud &amp; AI Archi</strong>
+<small>Sectors 28 - 34 (7 Chapters • NEW)</small>
 </span>
 </a>
 </div>
@@ -162,6 +173,26 @@ Retail POS ဆိုင်ခွဲများ၊ B2B Wholesale နှင့်
 
 ---
 
+<span id="domain-5-aws-cloud-and-ai-architecture"></span>
+
+## ☁️ Domain 5: AWS Cloud & AI Architecture Mastery (Sectors 28 မှ 34)
+
+CMS, E-Commerce နှင့် AI/RAG Search စနစ်များကို AWS Cloud ပေါ်တွင် တည်ဆောက်သည့်အခါ **မည်သို့ စဉ်းစားဆုံးဖြတ်ရမည်နည်း (Mental Model & Capacity Math)**၊ **Security (WAF, OAC, PCI)**၊ **Fee/FinOps (Hidden Traps & 60% Savings)**၊ **Data Updates & Flash Sale Concurrency**၊ **Compute/Media/SES**၊ **Bedrock/pgvector AI Search** နှင့် **Observability/DR/Incident Runbooks** တို့ကို အခန်း (၇) ခန်း ခွဲ၍ အသေးစိတ် လေ့လာရမည့် သီးသန့် AWS Architecture Track ဖြစ်ပါသည်။
+
+### 📋 AWS Cloud & AI Architecture Syllabus (အခန်းလိုက် မာတိကာ)
+
+| Sector | သင်ခန်းစာ ခေါင်းစဉ် | သီးသန့် လေ့လာရန် Link | အဓိက လေ့လာရမည့် အချက်များ |
+| :---: | :--- | :--- | :--- |
+| **28** | **AWS Architect Mindset & Capacity Planning** | [Sector 28 သင်ခန်းစာ](/domain-knowledge/28_aws_architecture_mindset_and_capacity_planning/) | Constraints Before Services, DAU → QPS/Bandwidth/RAM Math, 6 Real-World Situations (Startup, E-Com, Flash Sale, Multi-Region, CMS, SaaS) |
+| **29** | **AWS Security (VPC, WAF, OAC, IAM & PCI)** | [Sector 29 သင်ခန်းစာ](/domain-knowledge/29_aws_security_waf_vpc_iam_and_compliance/) | 5-Layer VPC Isolation, CloudFront + WAF Bot Control, S3 OAC, Secrets Manager, PCI-DSS Webhooks & AI ACL Pre-filtering |
+| **30** | **AWS Fee & FinOps (Hidden Cost Traps)** | [Sector 30 သင်ခန်းစာ](/domain-knowledge/30_aws_finops_cost_optimization_and_billing_traps/) | 7 Hidden Bill Traps (NAT `$0.045/GB`, Egress, OpenSearch `$700` vs `pgvector` `$0`, Log Retention), Graviton `arm64`, Before/After Bill Math |
+| **31** | **Data Updates, Caching & Flash Sale Sync** | [Sector 31 သင်ခန်းစာ](/domain-knowledge/31_aws_data_updates_caching_and_flash_sale_concurrency/) | CMS `stale-while-revalidate`, Selective Invalidation, Cache Stampede Mutex, Read-Your-Own-Writes, RDS Proxy, Redis+SQS Flash Sale & Outbox |
+| **32** | **Compute Selection, Media & SES Email** | [Sector 32 သင်ခန်းစာ](/domain-knowledge/32_aws_compute_containers_serverless_and_mediapipelines/) | EC2 vs App Runner vs ECS Fargate vs EKS vs Lambda, S3 Pre-signed Media Pipeline (`OOMKilled` fix), Amazon SES + Bounce Suppression & EventBridge Cron |
+| **33** | **AWS AI, Bedrock, RAG & Vector Search** | [Sector 33 သင်ခန်းစာ](/domain-knowledge/33_aws_ai_rag_bedrock_and_vector_architecture/) | `pgvector` vs OpenSearch sizing, Hybrid Search (HNSW + BM25 + RRF), Bedrock SSE Streaming, Redis Semantic Cache (60–80% Token Save) & Model Routing |
+| **34** | **Observability, DR & Incident Runbooks** | [Sector 34 သင်ခန်းစာ](/domain-knowledge/34_aws_observability_dr_and_production_incidents/) | Structured JSON Logs, CloudWatch 4 Golden Alarms, AWS Budgets, Backup vs Pilot Light vs Warm Standby vs Multi-Region & Production Runbooks |
+
+---
+
 <span id="career-study-roadmap"></span>
 
 ## 🎯 Developer တစ်ယောက်အတွက် လေ့လာမှု အကြံပြုချက် (Career Study Roadmap)
@@ -174,5 +205,5 @@ Retail POS ဆိုင်ခွဲများ၊ B2B Wholesale နှင့်
    - [Sector 11: CMS Architecture & Editorial Workflow](/domain-knowledge/11_cms_architecture_and_core_concepts/) မှ [Sector 14: Top 10 CMS Problems & Laravel Guide](/domain-knowledge/14_cms_production_troubleshooting_and_laravel_guide/) အထိ လေ့လာပါ။ (အဓိက Focus: Editorial Workflows, DAM S3 Pipelines, Optimistic Lock, CDN Edge Caching)။
 3. **Retail, Dining & Restaurant POS Backend Engineer ဖြစ်လိုပါက**:
    - [Sector 15: POS Sales & Order Management](/domain-knowledge/15_pos_sales_and_order_management/) မှ [Sector 22: Top 10 POS Production Failures & Laravel Solutions](/domain-knowledge/22_pos_production_issues_and_laravel_solutions/) အထိ လေ့လာပါ။ (အဓိက Focus: Split Tender, Shift Opening/Closing Floats, Restaurant Floor & KDS/KOT, Recipe BOM Deductions)။
-4. **Omnichannel Enterprise Architect (Retail + B2B + Online Sync) ဖြစ်လိုပါက**:
-   - [Sector 23: WMS](/domain-knowledge/23_wms_warehouse_management_and_operations/) မှ [Sector 27: Analytics & Marketing Attribution](/domain-knowledge/27_analytics_marketing_attribution_and_bi_sync/) အထိ လေ့လာပါ။ (အဓိက Focus: Bin-Level ATP Sync, ERP Double-Entry & COGS, Distributed OMS Routing, Customer 360 Golden Record, Star Schema Contribution Margin)။
+4. **Omnichannel & AWS Cloud Architect (Retail + B2B + Online + AWS) ဖြစ်လိုပါက**:
+   - [Sector 23: WMS](/domain-knowledge/23_wms_warehouse_management_and_operations/) မှ [Sector 34: Observability & DR](/domain-knowledge/34_aws_observability_dr_and_production_incidents/) အထိ လေ့လာပါ။ (အဓိက Focus: Bin-Level ATP Sync, ERP COGS, Distributed OMS, AWS Security, FinOps, Flash Sale Concurrency & AI/RAG Architecture)။

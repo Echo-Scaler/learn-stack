@@ -22,7 +22,7 @@ Structured, hands-on curriculum for Full-Stack Backend, AWS Cloud &amp; DevOps, 
 </p>
 <div class="ls-hero-actions">
 <a href="#programs" class="ls-btn-primary" onclick="document.getElementById('programs')?.scrollIntoView({behavior:'smooth'}); return false;">
-<span>Explore 18 Tracks</span>
+<span>Explore 20 Tracks</span>
 <span aria-hidden="true">↓</span>
 </a>
 <a href="/roadmaps/" class="ls-btn-secondary">
@@ -44,7 +44,7 @@ Structured, hands-on curriculum for Full-Stack Backend, AWS Cloud &amp; DevOps, 
 <div class="ls-studio-header">
 <div class="ls-studio-dots" aria-hidden="true"><span></span><span></span><span></span></div>
 <span class="ls-studio-label">INTERACTIVE PATH EXPLORER</span>
-<span class="ls-studio-pill">18 TRACKS</span>
+<span class="ls-studio-pill">20 TRACKS</span>
 </div>
 <div class="ls-studio-tabs" role="tablist" aria-label="Learning focus areas">
 <button type="button" class="ls-studio-tab is-active" role="tab" aria-selected="true" data-path-tab="backend">💻 Backend &amp; DB</button>
@@ -212,9 +212,9 @@ Structured, hands-on curriculum for Full-Stack Backend, AWS Cloud &amp; DevOps, 
 </div>
 <div class="ls-catalog-controls">
 <div class="ls-filter-tabs" role="tablist" aria-label="Filter programs by category">
-<button type="button" class="ls-filter-tab is-active" data-cat="all">All <span class="ls-tab-count">18</span></button>
-<button type="button" class="ls-filter-tab" data-cat="backend">Backend &amp; DB <span class="ls-tab-count">5</span></button>
-<button type="button" class="ls-filter-tab" data-cat="cloud">Cloud &amp; DevOps <span class="ls-tab-count">7</span></button>
+<button type="button" class="ls-filter-tab is-active" data-cat="all">All <span class="ls-tab-count">21</span></button>
+<button type="button" class="ls-filter-tab" data-cat="backend">Backend &amp; DB <span class="ls-tab-count">7</span></button>
+<button type="button" class="ls-filter-tab" data-cat="cloud">Cloud &amp; DevOps <span class="ls-tab-count">8</span></button>
 <button type="button" class="ls-filter-tab" data-cat="commerce">E-Commerce <span class="ls-tab-count">2</span></button>
 <button type="button" class="ls-filter-tab" data-cat="languages">JLPT N1 &amp; TOEIC <span class="ls-tab-count">4</span></button>
 </div>
@@ -437,11 +437,47 @@ Structured, hands-on curriculum for Full-Stack Backend, AWS Cloud &amp; DevOps, 
 <span class="ls-card-icon">🛒</span>
 <span class="ls-card-pill">Track 18 &bull; Architecture</span>
 </div>
-<h3>E-Commerce, CMS, POS &amp; ERP/WMS</h3>
-<p>E-Commerce, CMS, Restaurant POS နှင့် Retail/B2B/Online ချိတ်ဆက်မှု (WMS, ERP COGS Sync, Distributed OMS, CRM 360 &amp; Analytics/Marketing BI)။</p>
+<h3>E-Commerce, CMS, POS, ERP/WMS &amp; AWS Cloud</h3>
+<p>E-Commerce, CMS, POS, WMS, ERP, OMS, CRM, Analytics/BI နှင့် AWS Cloud Architecture (Security, FinOps, Data Sync &amp; AI Search)။</p>
 <div class="ls-card-footer">
-<span class="ls-card-meta">27 Deep-Dive Chapters</span>
+<span class="ls-card-meta">34 Deep-Dive Chapters</span>
 <span class="ls-card-cta">Start Domain ↗</span>
+</div>
+</a>
+<a href="/api/00_overview/" class="ls-bento-card accent-php" data-category="backend" data-keywords="api rest grpc graphql websockets webhooks openapi protobuf idempotency">
+<div class="ls-card-top">
+<span class="ls-card-icon">🔌</span>
+<span class="ls-card-pill">Track 19 &bull; API Design</span>
+</div>
+<h3>API 設計・実装 (REST, gRPC, GraphQL, WS, Webhooks &amp; AI)</h3>
+<p>Basic မှ Mid/Senior Real-Work အထိ REST, gRPC, GraphQL, WebSockets/SSE, Webhooks, AI/MCP APIs နှင့် Capacity/Resilience Architecture များ။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">12 Chapters &bull; 6 Sections</span>
+<span class="ls-card-cta">Start API ↗</span>
+</div>
+</a>
+<a href="/network-engineer/00_overview/" class="ls-bento-card accent-net" data-category="cloud" data-keywords="network engineer ccna vlan stp ospf bgp hsrp nat acl vpn wireshark wifi netmiko">
+<div class="ls-card-top">
+<span class="ls-card-icon">🔌</span>
+<span class="ls-card-pill">Track 20 &bull; Network Eng</span>
+</div>
+<h3>Network Engineer (Junior → Mid Level)</h3>
+<p>CCNA &amp; Real-Work IT: OSI/IP Subnetting, VLAN/STP/LACP, OSPF/BGP/HSRP, NAT/ACL/VPN, Wireshark, Wi-Fi 802.1X, Cloud VPC &amp; Python Netmiko။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">9 Chapters &bull; 6 Steps + Mid Labs</span>
+<span class="ls-card-cta">Start Network Eng ↗</span>
+</div>
+</a>
+<a href="/junior-ai/00_overview/" class="ls-bento-card accent-eccube" data-category="backend" data-keywords="junior ai developer ml llm rag evals fastapi docker portfolio interview red flags">
+<div class="ls-card-top">
+<span class="ls-card-icon">🤖</span>
+<span class="ls-card-pill">Track 21 &bull; AI Career</span>
+</div>
+<h3>Junior AI Developer Mastery</h3>
+<p>Data &amp; ML (Leakage/Metrics), LLMs/RAG + Evals, FastAPI/Docker, Engineering Judgment (Red Flags) နှင့် အလုပ်လျှောက်ရန် Portfolio Projects ၃ ခု။</p>
+<div class="ls-card-footer">
+<span class="ls-card-meta">11 Chapters &bull; 8-Week Plan</span>
+<span class="ls-card-cta">Start Junior AI ↗</span>
 </div>
 </a>
 </div>
@@ -449,7 +485,7 @@ Structured, hands-on curriculum for Full-Stack Backend, AWS Cloud &amp; DevOps, 
 <div class="ls-empty-icon">🔍</div>
 <h3>No matching tracks found</h3>
 <p>Try a different keyword like "AWS", "Laravel", "Docker", or "N1".</p>
-<button type="button" class="ls-empty-reset" id="lsResetFilterBtn">Show All 18 Tracks</button>
+<button type="button" class="ls-empty-reset" id="lsResetFilterBtn">Show All 20 Tracks</button>
 </div>
 </section>
 

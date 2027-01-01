@@ -7,25 +7,34 @@ description: "ဂျပန်နိုင်ငံ နံပါတ် ၁ Open S
 
 ဂျပန်နိုင်ငံ E-Commerce ဈေးကွက်တွင် ရေပန်းအစားဆုံး ဖြစ်သော **EC-CUBE 4 (4.2 / 4.3+)** ကို အခြေခံမှစ၍ ဂျပန် Client တိုက်ရိုက်လုပ်ငန်းခွင် (Genba) များတွင် အမှန်တကယ် ရေးသားရသော ကုဒ်များ၊ စနစ်ဗိသုကာများ၊ ဒေတာဘေ့စ်ဖွဲ့စည်းပုံများနှင့် Client တောင်းဆိုချက်များကို စနစ်တကျ သင်ယူလေ့လာနိုင်သော အထူးပြု သင်ရိုးဖြစ်ပါသည်။
 
+> [!TIP]
+> **🆕 Section 6 (Symfony, Version Upgrade & Composer Mastery — ၄ ခန်း)** ကို အသစ်ထည့်သွင်းထားပါသည်!
+> 1. [📦 01. Composer Basics (`composer.json` vs `composer.lock` & Targeted Update)](/eccube/11_symfony_composer_upgrade_mastery/01_composer_basics_json_vs_lock_and_commands/)
+> 2. [🔧 02. Composer Conflict Resolution (PHP 7.4→8.2 / Symfony 5.4→6.4) & Patching](/eccube/11_symfony_composer_upgrade_mastery/02_composer_dependency_conflict_resolution_and_patching/)
+> 3. [🚀 03. PHP & Symfony Version Upgrade Impact Analysis & Compatibility Fixes](/eccube/11_symfony_composer_upgrade_mastery/03_php_and_symfony_version_upgrade_impact_and_fixes/)
+> 4. [🔐 04. Symfony Auth, Session (`SameSite`, Redis) & Service Decoration](/eccube/11_symfony_composer_upgrade_mastery/04_symfony_auth_session_and_service_calls_deep_dive/)
+
 ---
 
-## 🗺️ သင်ရိုးညွှန်းတမ်း မဟာဗျူဟာ မြေပုံ (5 Major Core Sections)
+## 🗺️ သင်ရိုးညွှန်းတမ်း မဟာဗျူဟာ မြေပုံ (6 Major Core Sections)
 
 ```mermaid
 graph TD
-    EC[EC-CUBE 4 Enterprise Hub - စုစုပေါင်း ၂၁၅ ခန်း]
+    EC[EC-CUBE 4 Enterprise Hub - စုစုပေါင်း ၂၁၉ ခန်း]
     
     EC --> S1["🏗️ Section 1: Architecture & Core Basics<br/>(၂၅ ခန်း)"]
     EC --> S2["🗄️ Section 2: Work Tasks & Database Internals<br/>(၈ ခန်း)"]
     EC --> S3["💼 Section 3: 40 Real-World Client Tasks<br/>(၄၂ ခန်း)"]
     EC --> S4["🎨 Section 4: Twig & Template Design<br/>(၁၃ ခန်း)"]
     EC --> S5["📋 Section 5: Client Requirements Master Hub<br/>(၁၂၇ ခန်း - မော်ဂျူး ၁၇ ခု)"]
+    EC --> S6["⚙️ Section 6: Symfony, Composer & Upgrades<br/>(၄ ခန်း - NEW)"]
     
     S1 --> S1_Sub["Symfony Framework, DI, Routing,<br/>Doctrine ORM, Plugin Dev"]
     S2 --> S2_Sub["Product/Order/Shipping/Payment Lifecycle,<br/>PurchaseFlow & ERD"]
     S3 --> S3_Sub["Display Product Code, Custom Fees,<br/>Tax Calculations, CSV Tuning"]
     S4 --> S4_Sub["Twig Inheritance, Layout Frames,<br/>Block Customization, Responsive UI"]
     S5 --> S5_Sub["Order, Payment, Shipping, Search/Filter,<br/>Favorite/Wishlist, Marketing, Security"]
+    S6 --> S6_Sub["Composer Conflict Resolution, PHP/Symfony Upgrade,<br/>Auth/Session & Service Decoration"]
 ```
 
 ---
@@ -103,6 +112,17 @@ EC-CUBE ၏ Twig Template Engine၊ Layout Manager၊ Frame Block စနစ်�
   15. [🔒 Security Hardening](/eccube/requirements/07_security/readme/)
   16. [⚡ Performance Tuning](/eccube/requirements/performance/readme/)
   17. [📑 Customization Reference List](/eccube/requirements/customization-list/readme/)
+
+---
+
+### ⚙️ ၆။ Section 6: Symfony Engineering, Version Upgrades & Composer Mastery (၄ ခန်း)
+ဂျပန် Genba လုပ်ငန်းခွင်တွင် အမေးအများဆုံး ဖြစ်သော **Symfonyを用いた開発経験**, **認証・セッション処理やサービス呼び出しの調査・改修**, **PHP/Symfony バージョンアップに伴う影響調査・互換性改修** နှင့် **Composerを用いた依存関係の調整経験** များကို Basic မှ Advanced 100% Real-Work Level အထိ လေ့လာရန်:
+- 🔗 **စတင်လေ့လာရန်**: [01. Composer Basics: composer.json vs composer.lock & Safe Commands](/eccube/11_symfony_composer_upgrade_mastery/01_composer_basics_json_vs_lock_and_commands/)
+- **ပါဝင်သော သင်ခန်းစာ ၄ ခန်း**:
+  1. [📦 01. Composer Basics: `composer.json` vs `composer.lock`, Targeted Updates & Merge Conflicts](/eccube/11_symfony_composer_upgrade_mastery/01_composer_basics_json_vs_lock_and_commands/)
+  2. [🔧 02. Composer Conflict Resolution (PHP 7.4→8.2 / Symfony 5.4→6.4) & `cweagans/composer-patches`](/eccube/11_symfony_composer_upgrade_mastery/02_composer_dependency_conflict_resolution_and_patching/)
+  3. [🚀 03. PHP & Symfony Version Upgrade: Impact Analysis (`SYMFONY_DEPRECATIONS_HELPER`, PHPStan, Rector) & Code Fixes](/eccube/11_symfony_composer_upgrade_mastery/03_php_and_symfony_version_upgrade_impact_and_fixes/)
+  4. [🔐 04. Symfony Auth (`AbstractAuthenticator`), Session (`SameSite`, Redis) & Service Decoration](/eccube/11_symfony_composer_upgrade_mastery/04_symfony_auth_session_and_service_calls_deep_dive/)
 
 ---
 

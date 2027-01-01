@@ -531,8 +531,8 @@ description: Overview of all 15 tracks, 546+ lessons, chapter breakdown, and com
 
 ---
 
-## 🛒 17. E-Commerce, CMS & POS Domain Knowledge Track
-- **စုစုပေါင်း အခန်းရေ**: ၂၈ ခန်း (Master Blueprint + ၂၇ ခုသော အထူးပြု Domain Sectors)
+## 🛒 17. Domain Knowledge & AWS Cloud Architecture Track (E-Commerce, CMS, POS, Sync & AWS)
+- **စုစုပေါင်း အခန်းရေ**: ၃၅ ခန်း (Master Blueprint + ၃၄ ခုသော အထူးပြု Domain & AWS Cloud Sectors)
 - **အဆင့်**: Intermediate မှ Senior Full-Stack & Solutions Architect အထိ
 - **လေ့လာရန်ကြာချိန်**: ၃ ပတ် မှ ၅ ပတ်
 - **အဓိက ခေါင်းစဉ်များ**:
@@ -568,5 +568,13 @@ description: Overview of all 15 tracks, 546+ lessons, chapter breakdown, and com
     - [Sector 25: Distributed OMS (Order Management — Smart Routing, Split Shipments & BOPIS/BORIS)](/domain-knowledge/25_oms_distributed_order_routing_and_sync/)
     - [Sector 26: CRM (Unified Customer 360, Identity Resolution, B2B Accounts & Loyalty Ledger)](/domain-knowledge/26_crm_unified_customer_360_and_lifecycle/)
     - [Sector 27: Analytics, BI & Marketing Attribution (Star Schema, Net Margin, MER & CAPI Sync)](/domain-knowledge/27_analytics_marketing_attribution_and_bi_sync/)
+  - **Part 5: AWS Cloud & AI Architecture Mastery (Sectors 28 - 34)**:
+    - [Sector 28: AWS Architect Mindset, NFRs & Capacity Planning](/domain-knowledge/28_aws_architecture_mindset_and_capacity_planning/)
+    - [Sector 29: AWS Security Architecture (VPC, WAF, OAC, IAM & PCI-DSS)](/domain-knowledge/29_aws_security_waf_vpc_iam_and_compliance/)
+    - [Sector 30: AWS Fee & FinOps Mastery (Hidden Cost Traps & Optimization)](/domain-knowledge/30_aws_finops_cost_optimization_and_billing_traps/)
+    - [Sector 31: Data Updates, Caching & Flash Sale Concurrency on AWS](/domain-knowledge/31_aws_data_updates_caching_and_flash_sale_concurrency/)
+    - [Sector 32: AWS Compute Selection, Media & SES Email Pipelines](/domain-knowledge/32_aws_compute_containers_serverless_and_mediapipelines/)
+    - [Sector 33: AWS AI, Bedrock, RAG & Vector Search Architecture](/domain-knowledge/33_aws_ai_rag_bedrock_and_vector_architecture/)
+    - [Sector 34: AWS Observability, Disaster Recovery & Incident Runbooks](/domain-knowledge/34_aws_observability_dr_and_production_incidents/)
 
 </div>
