@@ -2,6 +2,12 @@ node_modules/
 dist/
 .vercel/
 .DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
 my-learning-hub/dist/
 my-learning-hub/node_modules/
 my-learning-hub/.astro/
+my-learning-hub/public/pagefind/

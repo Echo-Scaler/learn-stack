@@ -4,6 +4,17 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
+  ],
   "redirects": [
     {
       "source": "/(.*)\\.md",
@@ -14,6 +25,16 @@
       "source": "/aws/01_networking_and_security/:match*",
       "destination": "/networking/01_networking_and_security/:match*",
       "permanent": true
+    },
+    {
+      "source": "/api",
+      "destination": "/api/00_overview/",
+      "permanent": false
+    },
+    {
+      "source": "/junior-ai",
+      "destination": "/junior-ai/00_overview/",
+      "permanent": false
     },
     {
       "source": "/aws-cloud-practitioner",
